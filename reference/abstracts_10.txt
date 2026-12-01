@@ -1,0 +1,315 @@
+Human motion capture data has been widely used in data-driven character
+animation. In order to generate realistic, natural-looking motions, most
+data-driven approaches require considerable efforts of pre-processing,
+including motion segmentation and annotation. Existing (semi-) automatic
+solutions either require hand-crafted features for motion segmentation or do
+not produce the semantic annotations required for motion synthesis and building
+large-scale motion databases. In addition, human labeled annotation data
+suffers from inter- and intra-labeler inconsistencies by design. We propose a
+semi-automatic framework for semantic segmentation of motion capture data based
+on supervised machine learning techniques. It first transforms a motion capture
+sequence into a ``motion image'' and applies a convolutional neural network for
+image segmentation. Dilated temporal convolutions enable the extraction of
+temporal information from a large receptive field. Our model outperforms two
+state-of-the-art models for action segmentation, as well as a popular network
+for sequence modeling. Most of all, our method is very robust under noisy and
+inaccurate training labels and thus can handle human errors during the labeling
+process.
+
+Robot perception systems need to perform reliable image segmentation in
+real-time on noisy, raw perception data. State-of-the-art segmentation
+approaches use large CNN models and carefully constructed datasets; however,
+these models focus on accuracy at the cost of real-time inference. Furthermore,
+the standard semantic segmentation datasets are not large enough for training
+CNNs without augmentation and are not representative of noisy, uncurated robot
+perception data. We propose improving the performance of real-time segmentation
+frameworks on robot perception data by transferring features learned from
+synthetic segmentation data. We show that pretraining real-time segmentation
+architectures with synthetic segmentation data instead of ImageNet improves
+fine-tuning performance by reducing the bias learned in pretraining and closing
+the \textit{transfer gap} as a result. Our experiments show that our real-time
+robot perception models pretrained on synthetic data outperform those
+pretrained on ImageNet for every scale of fine-tuning data examined. Moreover,
+the degree to which synthetic pretraining outperforms ImageNet pretraining
+increases as the availability of robot data decreases, making our approach
+attractive for robotics domains where dataset collection is hard and/or
+expensive.
+
+3D image segmentation is one of the most important and ubiquitous problems in
+medical image processing. It provides detailed quantitative analysis for
+accurate disease diagnosis, abnormal detection, and classification. Currently
+deep learning algorithms are widely used in medical image segmentation, most
+algorithms trained models with full annotated datasets. However, obtaining
+medical image datasets is very difficult and expensive, and full annotation of
+3D medical image is a monotonous and time-consuming work. Partially labelling
+informative slices in 3D images will be a great relief of manual annotation.
+Sample selection strategies based on active learning have been proposed in the
+field of 2D image, but few strategies focus on 3D images. In this paper, we
+propose a sparse annotation strategy based on attention-guided active learning
+for 3D medical image segmentation. Attention mechanism is used to improve
+segmentation accuracy and estimate the segmentation accuracy of each slice. The
+comparative experiments with three different strategies using datasets from the
+developing human connectome project (dHCP) show that, our strategy only needs
+15% to 20% annotated slices in brain extraction task and 30% to 35% annotated
+slices in tissue segmentation task to achieve comparative results as full
+annotation.
+
+Granular materials do not flow homogeneously like fluids when submitted to
+external stress,but often form rigid regions that are separated by narrow shear
+bands where the material yields and flows. This shear localization impacts
+their apparent rheology, which makes it difficult to infer a constitutive
+behaviour from conventional rheometric measurements. Moreover, they present a
+dilatant behaviour, which makes their study in classical fixedvolume geometries
+difficult. These features led to perform extensive studies with inclined plane
+flows, which were of crucial importance for the development and the validation
+of the $\mu(I)$ rheology. Our aim is to develop a method to characterize
+granular materials with rheometrical tools. Using unusual rheometry
+measurements in an annular shear cell adapted from Boyer et al. (2011), dense
+granular flows are studied. A focus is placed on the comparison between the
+present results and the $\mu(I)$-rheology.
+
+The main obstacle to weakly supervised semantic image segmentation is the
+difficulty of obtaining pixel-level information from coarse image-level
+annotations. Most methods based on image-level annotations use localization
+maps obtained from the classifier, but these only focus on the small
+discriminative parts of objects and do not capture precise boundaries.
+FickleNet explores diverse combinations of locations on feature maps created by
+generic deep neural networks. It selects hidden units randomly and then uses
+them to obtain activation scores for image classification. FickleNet implicitly
+learns the coherence of each location in the feature maps, resulting in a
+localization map which identifies both discriminative and other parts of
+objects. The ensemble effects are obtained from a single network by selecting
+random hidden unit pairs, which means that a variety of localization maps are
+generated from a single image. Our approach does not require any additional
+training steps and only adds a simple layer to a standard convolutional neural
+network; nevertheless it outperforms recent comparable techniques on the Pascal
+VOC 2012 benchmark in both weakly and semi-supervised settings.
+
+Distributed processing over networks relies on in-network processing and
+cooperation among neighboring agents. Cooperation is beneficial when agents
+share a common objective. However, in many applications agents may belong to
+different clusters that pursue different objectives. Then, indiscriminate
+cooperation will lead to undesired results. In this work, we propose an
+adaptive clustering and learning scheme that allows agents to learn which
+neighbors they should cooperate with and which other neighbors they should
+ignore. In doing so, the resulting algorithm enables the agents to identify
+their clusters and to attain improved learning and estimation accuracy over
+networks. We carry out a detailed mean-square analysis and assess the error
+probabilities of Types I and II, i.e., false alarm and mis-detection, for the
+clustering mechanism. Among other results, we establish that these
+probabilities decay exponentially with the step-sizes so that the probability
+of correct clustering can be made arbitrarily close to one.
+
+We demonstrate that a self-complementary checkerboard-like metasurface works
+as a broadband coherent perfect absorber (CPA) when symmetrically illuminated
+by two counter-propagating incident waves. A theoretical analysis based on wave
+interference and results of numerical simulations of the proposed metasurface
+are provided. In addition, we experimentally demonstrate the proposed CPA in
+the terahertz regime by using a time-domain spectroscopy technique. We observe
+that the metasurface can work as a CPA below its lowest diffraction frequency.
+The size of the absorptive areas of the proposed CPA can be much smaller than
+the incident wavelength. Unlike conventional CPAs, the presented one
+simultaneously achieves the broadband operation and energy concentration of
+electromagnetic waves at the deep-subwavelength scale.
+
+Energy minimization algorithms, such as graph cuts, enable the computation of
+the MAP solution under certain probabilistic models such as Markov random
+fields. However, for many computer vision problems, the MAP solution under the
+model is not the ground truth solution. In many problem scenarios, the system
+has access to certain statistics of the ground truth. For instance, in image
+segmentation, the area and boundary length of the object may be known. In these
+cases, we want to estimate the most probable solution that is consistent with
+such statistics, i.e., satisfies certain equality or inequality constraints.
+  The above constrained energy minimization problem is NP-hard in general, and
+is usually solved using Linear Programming formulations, which relax the
+integrality constraints. This paper proposes a novel method that finds the
+discrete optimal solution of such problems by maximizing the corresponding
+Lagrangian dual. This method can be applied to any constrained energy
+minimization problem whose unconstrained version is polynomial time solvable,
+and can handle multiple, equality or inequality, and linear or non-linear
+constraints. We demonstrate the efficacy of our method on the
+foreground/background image segmentation problem, and show that it produces
+impressive segmentation results with less error, and runs more than 20 times
+faster than the state-of-the-art LP relaxation based approaches.
+
+In this paper, we develop a new weakly-supervised learning algorithm to learn
+to segment cancerous regions in histopathology images. Our work is under a
+multiple instance learning framework (MIL) with a new formulation, deep weak
+supervision (DWS); we also propose an effective way to introduce constraints to
+our neural networks to assist the learning process. The contributions of our
+algorithm are threefold: (1) We build an end-to-end learning system that
+segments cancerous regions with fully convolutional networks (FCN) in which
+image-to-image weakly-supervised learning is performed. (2) We develop a deep
+week supervision formulation to exploit multi-scale learning under weak
+supervision within fully convolutional networks. (3) Constraints about positive
+instances are introduced in our approach to effectively explore additional
+weakly-supervised information that is easy to obtain and enjoys a significant
+boost to the learning process. The proposed algorithm, abbreviated as DWS-MIL,
+is easy to implement and can be trained efficiently. Our system demonstrates
+state-of-the-art results on large-scale histopathology image datasets and can
+be applied to various applications in medical imaging beyond histopathology
+images such as MRI, CT, and ultrasound images.
+
+We study the problem of scheduling $n$ independent moldable tasks on $m$
+processors that arises in large-scale parallel computations. When tasks are
+monotonic, the best known result is a $(\frac{3}{2}+\epsilon)$-approximation
+algorithm for makespan minimization with a complexity linear in $n$ and
+polynomial in $\log{m}$ and $\frac{1}{\epsilon}$ where $\epsilon$ is
+arbitrarily small. We propose a new perspective of the existing speedup models:
+the speedup of a task $T_{j}$ is linear when the number $p$ of assigned
+processors is small (up to a threshold $\delta_{j}$) while it presents
+monotonicity when $p$ ranges in $[\delta_{j}, k_{j}]$; the bound $k_{j}$
+indicates an unacceptable overhead when parallelizing on too many processors.
+The generality of this model is proved to be between the classic monotonic and
+linear-speedup models. For any given integer $\delta\geq 5$, let $u=\left\lceil
+\sqrt[2]{\delta} \right\rceil-1\geq 2$. In this paper, we propose a
+$\frac{1}{\theta(\delta)} (1+\epsilon)$-approximation algorithm for makespan
+minimization where $\theta(\delta) = \frac{u+1}{u+2}\left( 1- \frac{k}{m}
+\right)$ ($m\gg k$). As a by-product, we also propose a
+$\theta(\delta)$-approximation algorithm for throughput maximization with a
+common deadline.
+
+Few layer graphene systems such as Bernal stacked bilayer and rhombohedral
+(ABC-) stacked trilayer offer the unique possibility to open an electric field
+tunable energy gap. To date, this energy gap has been experimentally confirmed
+in optical spectroscopy. Here we report the first direct observation of the
+electric field tunable energy gap in electronic transport experiments on doubly
+gated suspended ABC-trilayer graphene. From a systematic study of the
+non-linearities in current \textit{versus} voltage characteristics and the
+temperature dependence of the conductivity we demonstrate that thermally
+activated transport over the energy-gap dominates the electrical response of
+these transistors. The estimated values for energy gap from the temperature
+dependence and from the current voltage characteristics follow the
+theoretically expected electric field dependence with critical exponent $3/2$.
+These experiments indicate that high quality few-layer graphene are suitable
+candidates for exploring novel tunable THz light sources and detectors.
+
+The problem of image segmentation is known to become particularly challenging
+in the case of partial occlusion of the object(s) of interest, background
+clutter, and the presence of strong noise. To overcome this problem, the
+present paper introduces a novel approach segmentation through the use of
+"weak" shape priors. Specifically, in the proposed method, an segmenting active
+contour is constrained to converge to a configuration at which its geometric
+parameters attain their empirical probability densities closely matching the
+corresponding model densities that are learned based on training samples. It is
+shown through numerical experiments that the proposed shape modeling can be
+regarded as "weak" in the sense that it minimally influences the segmentation,
+which is allowed to be dominated by data-related forces. On the other hand, the
+priors provide sufficient constraints to regularize the convergence of
+segmentation, while requiring substantially smaller training sets to yield less
+biased results as compared to the case of PCA-based regularization methods. The
+main advantages of the proposed technique over some existing alternatives is
+demonstrated in a series of experiments.
+
+We consider the problem of finding positive solutions of the problem $\Delta
+u - \lambda u +u^5 = 0$ in a bounded, smooth domain $\Omega$ in $\mathbb{R}^3$,
+under zero Neumann boundary conditions. Here $\lambda$ is a positive number. We
+analyze the role of Green's function of $-\Delta +\lambda$ in the presence of
+solutions exhibiting single bubbling behavior at one point of the domain when
+$\lambda$ is regarded as a parameter. As a special case of our results, we find
+and characterize a positive value $\lambda_*$ such that if
+$\lambda-\lambda^*>0$ is sufficiently small, then this problem is solvable by a
+solution $u_\lambda$ which blows-up by bubbling at a certain interior point of
+$\Omega$ as $\lambda \downarrow \lambda_*$.
+
+In this paper we develop a family of preconditioners for the linear algebraic
+systems arising from the arbitrary Lagrangian-Eulerian discretization of some
+fluid-structure interaction models. After the time discretization, we formulate
+the fluid-structure interaction equations as saddle point problems and prove
+the uniform well-posedness. Then we discretize the space dimension by finite
+element methods and prove their uniform well-posedness by two different
+approaches under appropriate assumptions. The uniform well-posedness makes it
+possible to design robust preconditioners for the discretized fluid-structure
+interaction systems. Numerical examples are presented to show the robustness
+and efficiency of these preconditioners.
+
+We consider an important task of effective and efficient semantic image
+segmentation. In particular, we adapt a powerful semantic segmentation
+architecture, called RefineNet, into the more compact one, suitable even for
+tasks requiring real-time performance on high-resolution inputs. To this end,
+we identify computationally expensive blocks in the original setup, and propose
+two modifications aimed to decrease the number of parameters and floating point
+operations. By doing that, we achieve more than twofold model reduction, while
+keeping the performance levels almost intact. Our fastest model undergoes a
+significant speed-up boost from 20 FPS to 55 FPS on a generic GPU card on
+512x512 inputs with solid 81.1% mean iou performance on the test set of PASCAL
+VOC, while our slowest model with 32 FPS (from original 17 FPS) shows 82.7%
+mean iou on the same dataset. Alternatively, we showcase that our approach is
+easily mixable with light-weight classification networks: we attain 79.2% mean
+iou on PASCAL VOC using a model that contains only 3.3M parameters and performs
+only 9.3B floating point operations.
+
+In microscopic mechanical systems interactions between elastic structures are
+often mediated by the hydrodynamics of a solvent fluid. At microscopic scales
+the elastic structures are also subject to thermal fluctuations. Stochastic
+numerical methods are developed based on multigrid which allow for the
+efficient computation of both the hydrodynamic interactions in the presence of
+walls and the thermal fluctuations. The presented stochastic multigrid approach
+provides efficient real-space numerical methods for generating the required
+stochastic driving fields with long-range correlations consistent with
+statistical mechanics. The presented approach also allows for the use of
+spatially adaptive meshes in resolving the hydrodynamic interactions. Numerical
+results are presented which show the methods perform in practice with a
+computational complexity of O(N log(N)).
+
+Automatic histopathology image segmentation is crucial to disease analysis.
+Limited available labeled data hinders the generalizability of trained models
+under the fully supervised setting. Semi-supervised learning (SSL) based on
+generative methods has been proven to be effective in utilizing diverse image
+characteristics. However, it has not been well explored what kinds of generated
+images would be more useful for model training and how to use such images. In
+this paper, we propose a new data guided generative method for histopathology
+image segmentation by leveraging the unlabeled data distributions. First, we
+design an image generation module. Image content and style are disentangled and
+embedded in a clustering-friendly space to utilize their distributions. New
+images are synthesized by sampling and cross-combining contents and styles.
+Second, we devise an effective data selection policy for judiciously sampling
+the generated images: (1) to make the generated training set better cover the
+dataset, the clusters that are underrepresented in the original training set
+are covered more; (2) to make the training process more effective, we identify
+and oversample the images of "hard cases" in the data for which annotated
+training data may be scarce. Our method is evaluated on glands and nuclei
+datasets. We show that under both the inductive and transductive settings, our
+SSL method consistently boosts the performance of common segmentation models
+and attains state-of-the-art results.
+
+AIMS:The aim of this paper is to study the characteristics of the stellar
+populations and the metallicity distribution in the Galactic bulge. We study
+the entire stellar population, but also retrieve information using only the red
+clump stars. METHODS: To study the characteristics of the stellar populations
+and the metallicity distribution in the Galactic bulge, we compared the output
+of the galaxy model TRILEGAL, which implements the Binney et al. (1997) bulge
+model, with observations from 2MASS and OGLE-II. A minimisation procedure has
+been set up to retrieve the best fitting model with different stellar
+populations and metallicity distributions. RESULTS: Using the TRILEGAL code we
+find that the best model resembling the characteristics of the Galactic bulge
+is a model with the distance to the Galactic centre $R_0 =
+8.7\pm^{0.57}_{0.43}$ kpc, the major axis ratios of the bar $1:\eta:\zeta = 1 :
+0.68\pm_{0.19}^{0.05} : 0.31\pm_{0.04}^{0.06}$, and the angle between the
+Sun-centre line and the bar $\phi = 15\deg\pm_{12.7}^{13.3}$. Using these
+parameters the best model is found for a burst of 8 Gyr, although it is almost
+indistinguishable from models with ages of 9 and 10 Gyr. The metallicity
+distribution found is consistent with metallicity distributions in the
+literature based on spectroscopic results.
+
+The design of neural network architectures is an important component for
+achieving state-of-the-art performance with machine learning systems across a
+broad array of tasks. Much work has endeavored to design and build
+architectures automatically through clever construction of a search space
+paired with simple learning algorithms. Recent progress has demonstrated that
+such meta-learning methods may exceed scalable human-invented architectures on
+image classification tasks. An open question is the degree to which such
+methods may generalize to new domains. In this work we explore the construction
+of meta-learning techniques for dense image prediction focused on the tasks of
+scene parsing, person-part segmentation, and semantic image segmentation.
+Constructing viable search spaces in this domain is challenging because of the
+multi-scale representation of visual information and the necessity to operate
+on high resolution imagery. Based on a survey of techniques in dense image
+prediction, we construct a recursive search space and demonstrate that even
+with efficient random search, we can identify architectures that outperform
+human-invented architectures and achieve state-of-the-art performance on three
+dense prediction tasks including 82.7\% on Cityscapes (street scene parsing),
+71.3\% on PASCAL-Person-Part (person-part segmentation), and 87.9\% on PASCAL
+VOC 2012 (semantic image segmentation). Additionally, the resulting
+architecture is more computationally efficient, requiring half the parameters
+and half the computational cost as previous state of the art systems.

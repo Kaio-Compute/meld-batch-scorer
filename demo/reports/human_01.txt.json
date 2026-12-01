@@ -1,0 +1,27 @@
+{
+  "file": "human_01.txt",
+  "model": {
+    "revision": "ddfc9c789b8c8d0f92d3774265316d418c96dc67",
+    "version": "v83"
+  },
+  "words": 234,
+  "n_tokens": 344,
+  "truncated": false,
+  "document": {
+    "score": -5.005,
+    "verdict": "no signal",
+    "threshold_source": "meld student_essay",
+    "family_hint": "others",
+    "task_hint": "generate"
+  },
+  "calibration": {
+    "source": "reference",
+    "n_window_docs": 40,
+    "n_heldout_docs": 40,
+    "cut_any": 0.0,
+    "cut_strong": 0.0
+  },
+  "spans": [],
+  "page_starts": null,
+  "text": "Convolutional neural networks (CNNs) have been the de facto standard for nowadays 3D medical image segmentation. The convolutional operations used in these networks, however, inevitably have limitations in modeling the long-range dependency due to their inductive bias of locality and weight sharing. Although Transformer was born to address this issue, it suffers from extreme computational and spatial complexities in processing high-resolution 3D feature maps. In this paper, we propose a novel framework that efficiently bridges a {\\bf Co}nvolutional neural network and a {\\bf Tr}ansformer {\\bf (CoTr)} for accurate 3D medical image segmentation. Under this framework, the CNN is constructed to extract feature representations and an efficient deformable Transformer (DeTrans) is built to model the long-range dependency on the extracted feature maps. Different from the vanilla Transformer which treats all image positions equally, our DeTrans pays attention only to a small set of key positions by introducing the deformable self-attention mechanism. Thus, the computational and spatial complexities of DeTrans have been greatly reduced, making it possible to process the multi-scale and high-resolution feature maps, which are usually of paramount importance for image segmentation. We conduct an extensive evaluation on the Multi-Atlas Labeling Beyond the Cranial Vault (BCV) dataset that covers 11 major human organs. The results indicate that our CoTr leads to a substantial performance improvement over other CNN-based, transformer-based, and hybrid methods on the 3D multi-organ segmentation task. Code is available at \\def\\UrlFont{\\rm\\small\\ttfamily} \\url{https://github.com/YtongXie/CoTr}"
+}

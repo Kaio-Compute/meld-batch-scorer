@@ -1,0 +1,289 @@
+Neutron stars have long been regarded as extra-terrestrial laboratories from
+which we can learn about extreme energy density matter at low temperatures. In
+this article, I highlight some of the recent advances made in astrophysical
+observations and related theory. Although the focus is on the much needed
+information on masses and radii of several individual neutron stars, the need
+for additional knowledge about the many facets of neutron stars is stressed.
+The extent to which quark matter can be present in neutron stars is summarized
+with emphasis on the requirement of non-perturbative treatments. Some
+longstanding and new questions, answers to which will advance our current
+status of knowledge, are posed.
+
+We propose an algorithm for separating the foreground (mainly text and line
+graphics) from the smoothly varying background in screen content images. The
+proposed method is designed based on the assumption that the background part of
+the image is smoothly varying and can be represented by a linear combination of
+a few smoothly varying basis functions, while the foreground text and graphics
+create sharp discontinuity and cannot be modeled by this smooth representation.
+The algorithm separates the background and foreground using a least absolute
+deviation method to fit the smooth model to the image pixels. This algorithm
+has been tested on several images from HEVC standard test sequences for screen
+content coding, and is shown to have superior performance over other popular
+methods, such as k-means clustering based segmentation in DjVu and shape
+primitive extraction and coding (SPEC) algorithm. Such background/foreground
+segmentation are important pre-processing steps for text extraction and
+separate coding of background and foreground for compression of screen content
+images.
+
+By representing a quantum state and its evolution with the majorana stars on
+the Bloch sphere, the Majorana representation (MR) provide us an intuitive way
+to study a physical system with SU(2) symmetry. In this work, based on coherent
+states, we propose a method to establish generalization of MR for a general
+symmetry. By choosing a generalized coherent state as a reference state, we
+give a more general MR for both finite and infinite systems and the
+corresponding star equations are given. Using this method, we study the
+squeezed vacuum states for three different symmetries, Heisenberg-Weyl, SU(2)
+and SU(1,1), and express the effect of squeezing parameter on the distribution
+of stars. Furthermore, we also study the dynamical evolution of stars for an
+initial coherent state driven by a nonlinear Hamiltonian, and find that at a
+special time point, the stars are distributed on two orthogonal large circles.
+
+New general spherically symmetric solutions have been derived with a
+cosmological "constant" \Lambda as a source. This \Lambda field is not constant
+but it satisfies the properties of the asymptotically safe gravity at the
+ultraviolet fixed point. The importance of these solutions comes from the fact
+that they describe the near to the centre region of black hole spacetimes as
+this is modified by the Renormalization Group scaling behaviour of the fields.
+The consistent set of field equations which respect the Bianchi identities is
+derived and solved. One of the solutions (with conventional sign of
+temporal-radial metric components) is timelike geodesically complete, and
+although there is still a curvature divergent origin, this is never
+approachable by an infalling massive particle which is reflected at a finite
+distance due to the repulsive origin. Another family of solutions (of both
+signatures) range from a finite radius outwards, they cannot be extended to the
+centre of spherical symmetry, and the curvature invariants are finite at the
+minimum radius.
+
+We propose a novel label fusion technique as well as a crowdsourcing protocol
+to efficiently obtain accurate epithelial cell segmentations from non-expert
+crowd workers. Our label fusion technique simultaneously estimates the true
+segmentation, the performance levels of individual crowd workers, and an image
+segmentation model in the form of a pairwise Markov random field. We term our
+approach image-aware STAPLE (iaSTAPLE) since our image segmentation model
+seamlessly integrates into the well-known and widely used STAPLE approach. In
+an evaluation on a light microscopy dataset containing more than 5000 membrane
+labeled epithelial cells of a fly wing, we show that iaSTAPLE outperforms
+STAPLE in terms of segmentation accuracy as well as in terms of the accuracy of
+estimated crowd worker performance levels, and is able to correctly segment 99%
+of all cells when compared to expert segmentations. These results show that
+iaSTAPLE is a highly useful tool for crowd sourcing image segmentation.
+
+This paper investigates one of the most fundamental computer vision problems:
+image segmentation. We propose a supervised hierarchical approach to
+object-independent image segmentation. Starting with over-segmenting
+superpixels, we use a tree structure to represent the hierarchy of region
+merging, by which we reduce the problem of segmenting image regions to finding
+a set of label assignment to tree nodes. We formulate the tree structure as a
+constrained conditional model to associate region merging with likelihoods
+predicted using an ensemble boundary classifier. Final segmentations can then
+be inferred by finding globally optimal solutions to the model efficiently. We
+also present an iterative training and testing algorithm that generates various
+tree structures and combines them to emphasize accurate boundaries by
+segmentation accumulation. Experiment results and comparisons with other very
+recent methods on six public data sets demonstrate that our approach achieves
+the state-of-the-art region accuracy and is very competitive in image
+segmentation without semantic priors.
+
+Image Segmentation has been an active field of research as it has a wide
+range of applications, ranging from automated disease detection to self-driving
+cars. In recent years, various research papers proposed different loss
+functions used in case of biased data, sparse segmentation, and unbalanced
+dataset. In this paper, we introduce SemSegLoss, a python package consisting of
+some of the well-known loss functions widely used for image segmentation. It is
+developed with the intent to help researchers in the development of novel loss
+functions and perform an extensive set of experiments on model architectures
+for various applications. The ease-of-use and flexibility of the presented
+package have allowed reducing the development time and increased evaluation
+strategies of machine learning models for semantic segmentation. Furthermore,
+different applications that use image segmentation can use SemSegLoss because
+of the generality of its functions. This wide range of applications will lead
+to the development and growth of AI across all industries.
+
+We introduce a dynamic mechanism design problem in which the designer wants
+to offer for sale an item to an agent, and another item to the same agent at
+some point in the future. The agent's joint distribution of valuations for the
+two items is known, and the agent knows the valuation for the current item (but
+not for the one in the future). The designer seeks to maximize expected
+revenue, and the auction must be deterministic, truthful, and ex post
+individually rational. The optimum mechanism involves a protocol whereby the
+seller elicits the buyer's current valuation, and based on the bid makes two
+take-it-or-leave-it offers, one for now and one for the future. We show that
+finding the optimum deterministic mechanism in this situation - arguably the
+simplest meaningful dynamic mechanism design problem imaginable - is NP-hard.
+We also prove several positive results, among them a polynomial linear
+programming-based algorithm for the optimum randomized auction (even for many
+bidders and periods), and we show strong separations in revenue between
+non-adaptive, adaptive, and randomized auctions, even when the valuations in
+the two periods are uncorrelated. Finally, for the same problem in an
+environment in which contracts cannot be enforced, and thus perfection of
+equilibrium is necessary, we show that the optimum randomized mechanism
+requires multiple rounds of cheap talk-like interactions.
+
+Image segmentation is an important step in most visual tasks. While
+convolutional neural networks have shown to perform well on single image
+segmentation, to our knowledge, no study has been been done on leveraging
+recurrent gated architectures for video segmentation. Accordingly, we propose a
+novel method for online segmentation of video sequences that incorporates
+temporal data. The network is built from fully convolutional element and
+recurrent unit that works on a sliding window over the temporal data. We also
+introduce a novel convolutional gated recurrent unit that preserves the spatial
+information and reduces the parameters learned. Our method has the advantage
+that it can work in an online fashion instead of operating over the whole input
+batch of video frames. The network is tested on the change detection dataset,
+and proved to have 5.5\% improvement in F-measure over a plain fully
+convolutional network for per frame segmentation. It was also shown to have
+improvement of 1.4\% for the F-measure compared to our baseline network that we
+call FCN 12s.
+
+Flow-based generative models have highly desirable properties like exact
+log-likelihood evaluation and exact latent-variable inference, however they are
+still in their infancy and have not received as much attention as alternative
+generative models. In this paper, we introduce C-Flow, a novel conditioning
+scheme that brings normalizing flows to an entirely new scenario with great
+possibilities for multi-modal data modeling. C-Flow is based on a parallel
+sequence of invertible mappings in which a source flow guides the target flow
+at every step, enabling fine-grained control over the generation process. We
+also devise a new strategy to model unordered 3D point clouds that, in
+combination with the conditioning scheme, makes it possible to address 3D
+reconstruction from a single image and its inverse problem of rendering an
+image given a point cloud. We demonstrate our conditioning method to be very
+adaptable, being also applicable to image manipulation, style transfer and
+multi-modal image-to-image mapping in a diversity of domains, including RGB
+images, segmentation maps, and edge masks.
+
+This paper presents a robust regression approach for image binarization under
+significant background variations and observation noises. The work is motivated
+by the need of identifying foreground regions in noisy microscopic image or
+degraded document images, where significant background variation and severe
+noise make an image binarization challenging. The proposed method first
+estimates the background of an input image, subtracts the estimated background
+from the input image, and apply a global thresholding to the subtracted outcome
+for achieving a binary image of foregrounds. A robust regression approach was
+proposed to estimate the background intensity surface with minimal effects of
+foreground intensities and noises, and a global threshold selector was proposed
+on the basis of a model selection criterion in a sparse regression. The
+proposed approach was validated using 26 test images and the corresponding
+ground truths, and the outcomes of the proposed work were compared with those
+from nine existing image binarization methods. The approach was also combined
+with three state-of-the-art morphological segmentation methods to show how the
+proposed approach can improve their image segmentation outcomes.
+
+The article considers a way to compare large bulks of experimental data with
+theoretical calculations, in which the quality of theoretical models is clearly
+demonstrated graphically. The main idea of the method consists in grouping
+physical observables, represented by experiment and theoretical calculation,
+into samples, each of which characterizes a certain physical process. A further
+choice of a convenient criterion for comparing measurements and calculations,
+its calculation and averaging within each sample and then over all samples,
+makes it possible to choose the best theoretical model in the entire
+measurement area. Published theoretical data of the three-fluid dynamic model
+(3FD) applied to the experimental data from heavy-ion collisions at the energy
+range $\sqrt{s_{NN}}\,=\,2.7 - 63$ GeV are used as example of application of
+the developed methodology. When analyzing the results, the quantum nature of
+the fireball, created at heavy ion collisions, was taken into account. Thus,
+even at energy $\sqrt{s_{NN}}\,=\,63$ GeV of central collisions of heavy ions,
+there is a nonzero probability of fireball formation without ignition of the
+quark-gluon plasma (QGP). At the same time, QGP ignition at central collision
+energies above at least $\sqrt{s_{NN}}\,=\,12 GeV occurs through two competing
+processes, through a first-order phase transition and through a smooth
+crossover. That is, in nature, these two possibilities are realized, which
+occur with approximately the same probabilities.
+
+Permutations that avoid given patterns have been studied in great depth for
+their connections to other fields of mathematics, computer science, and
+biology. From a combinatorial perspective, permutation patterns have served as
+a unifying interpretation that relates a vast array of combinatorial
+structures. In this paper, we introduce the notion of patterns in inversion
+sequences. A sequence $(e_1,e_2,\ldots,e_n)$ is an inversion sequence if $0
+\leq e_i<i$ for all $i \in [n]$. Inversion sequences of length $n$ are in
+bijection with permutations of length $n$; an inversion sequence can be
+obtained from any permutation $\pi=\pi_1\pi_2\ldots \pi_n$ by setting $e_i =
+|\{j \ | \ j < i \ {\rm and} \ \pi_j > \pi_i \}|$. This correspondence makes it
+a natural extension to study patterns in inversion sequences much in the same
+way that patterns have been studied in permutations. This paper, the first of
+two on patterns in inversion sequences, focuses on the enumeration of inversion
+sequences that avoid words of length three. Our results connect patterns in
+inversion sequences to a number of well-known numerical sequences including
+Fibonacci numbers, Bell numbers, Schr\"oder numbers, and Euler up/down numbers.
+
+We consider the Longest Queue Drop memory management policy in shared-memory
+switches consisting of $N$ output ports. The shared memory of size $M\geq N$
+may have an arbitrary number of input ports. Each packet may be admitted by any
+incoming port, but must be destined to a specific output port and each output
+port may be used by only one queue. The Longest Queue Drop policy is a natural
+online strategy used in directing the packet flow in buffering problems.
+According to this policy and assuming unit packet values and cost of
+transmission, every incoming packet is accepted, whereas if the shared memory
+becomes full, one or more packets belonging to the longest queue are preempted,
+in order to make space for the newly arrived packets. It was proved in 2001
+[Hahne et al., SPAA '01] that the Longest Queue Drop policy is 2-competitive
+and at least $\sqrt{2}$-competitive. It remained an open question whether a
+(2-\epsilon) upper bound for the competitive ratio of this policy could be
+shown, for any positive constant \epsilon. We show that the Longest Queue Drop
+online policy is 1.5-competitive.
+
+A graph $G$ is almost hypohamiltonian (a.h.) if $G$ is non-hamiltonian, there
+exists a vertex $w$ in $G$ such that $G - w$ is non-hamiltonian, and $G - v$ is
+hamiltonian for every vertex $v \ne w$ in $G$. The second author asked in [J.
+Graph Theory 79 (2015) 63--81] for all orders for which a.h. graphs exist. Here
+we solve this problem. To this end, we present a specialised algorithm which
+generates complete sets of a.h. graphs for various orders. Furthermore, we show
+that the smallest cubic a.h. graphs have order 26. We provide a lower bound for
+the order of the smallest planar a.h. graph and improve the upper bound for the
+order of the smallest planar a.h. graph containing a cubic vertex. We also
+determine the smallest planar a.h. graphs of girth 5, both in the general and
+cubic case. Finally, we extend a result of Steffen on snarks and improve two
+bounds on longest paths and longest cycles in polyhedral graphs due to
+Jooyandeh, McKay, {\"O}sterg{\aa}rd, Pettersson, and the second author.
+
+We propose a novel superpixel-based multi-view convolutional neural network
+for semantic image segmentation. The proposed network produces a high quality
+segmentation of a single image by leveraging information from additional views
+of the same scene. Particularly in indoor videos such as captured by robotic
+platforms or handheld and bodyworn RGBD cameras, nearby video frames provide
+diverse viewpoints and additional context of objects and scenes. To leverage
+such information, we first compute region correspondences by optical flow and
+image boundary-based superpixels. Given these region correspondences, we
+propose a novel spatio-temporal pooling layer to aggregate information over
+space and time. We evaluate our approach on the NYU--Depth--V2 and the SUN3D
+datasets and compare it to various state-of-the-art single-view and multi-view
+approaches. Besides a general improvement over the state-of-the-art, we also
+show the benefits of making use of unlabeled frames during training for
+multi-view as well as single-view prediction.
+
+Human brain is a layered structure, and performs not only a feedforward
+process from a lower layer to an upper layer but also a feedback process from
+an upper layer to a lower layer. The layer is a collection of neurons, and
+neural network is a mathematical model of the function of neurons. Although
+neural network imitates the human brain, everyone uses only feedforward process
+from the lower layer to the upper layer, and feedback process from the upper
+layer to the lower layer is not used. Therefore, in this paper, we propose
+Feedback U-Net using Convolutional LSTM which is the segmentation method using
+Convolutional LSTM and feedback process. The output of U-net gave feedback to
+the input, and the second round is performed. By using Convolutional LSTM, the
+features in the second round are extracted based on the features acquired in
+the first round. On both of the Drosophila cell image and Mouse cell image
+datasets, our method outperformed conventional U-Net which uses only
+feedforward process.
+
+For the Convolutional Neural Networks (CNNs) applied in the intelligent
+diagnosis of gastric cancer, existing methods mostly focus on individual
+characteristics or network frameworks without a policy to depict the integral
+information. Mainly, Conditional Random Field (CRF), an efficient and stable
+algorithm for analyzing images containing complicated contents, can
+characterize spatial relation in images. In this paper, a novel Hierarchical
+Conditional Random Field (HCRF) based Gastric Histopathology Image Segmentation
+(GHIS) method is proposed, which can automatically localize abnormal (cancer)
+regions in gastric histopathology images obtained by an optical microscope to
+assist histopathologists in medical work. This HCRF model is built up with
+higher order potentials, including pixel-level and patch-level potentials, and
+graph-based post-processing is applied to further improve its segmentation
+performance. Especially, a CNN is trained to build up the pixel-level
+potentials and another three CNNs are fine-tuned to build up the patch-level
+potentials for sufficient spatial segmentation information. In the experiment,
+a hematoxylin and eosin (H&E) stained gastric histopathological dataset with
+560 abnormal images are divided into training, validation and test sets with a
+ratio of 1 : 1 : 2. Finally, segmentation accuracy, recall and specificity of
+78.91%, 65.59%, and 81.33% are achieved on the test set. Our HCRF model
+demonstrates high segmentation performance and shows its effectiveness and
+future potential in the GHIS field.

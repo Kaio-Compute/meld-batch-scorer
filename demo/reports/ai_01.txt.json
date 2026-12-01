@@ -1,0 +1,68 @@
+{
+  "file": "ai_01.txt",
+  "model": {
+    "revision": "ddfc9c789b8c8d0f92d3774265316d418c96dc67",
+    "version": "v83"
+  },
+  "words": 282,
+  "n_tokens": 346,
+  "truncated": false,
+  "document": {
+    "score": 4.254,
+    "verdict": "strong AI signal",
+    "threshold_source": "meld student_essay",
+    "family_hint": "openai_gpt",
+    "task_hint": "generate"
+  },
+  "calibration": {
+    "source": "reference",
+    "n_window_docs": 40,
+    "n_heldout_docs": 40,
+    "cut_any": 0.0,
+    "cut_strong": 0.0
+  },
+  "spans": [
+    {
+      "start_char": 0,
+      "end_char": 1980,
+      "n_tokens": 346,
+      "score": 4.254,
+      "mean": 2.503,
+      "human_percentile": 100.0,
+      "leans_ai_pct": 93.6,
+      "family_hint": "openai_gpt",
+      "task_hint": "generate",
+      "top_phrases": [
+        {
+          "text": "analysis distinguishes among major",
+          "start_char": 678,
+          "end_char": 712,
+          "score": 4.09
+        },
+        {
+          "text": "remained smaller but relatively",
+          "start_char": 1222,
+          "end_char": 1253,
+          "score": 3.95
+        },
+        {
+          "text": "reveals a strong concentration",
+          "start_char": 1324,
+          "end_char": 1354,
+          "score": 3.87
+        }
+      ],
+      "top_sentence": {
+        "text": "The analysis distinguishes among major domain categories, including commercial, educational, governmental, and other organizational uses, to assess how the UK web presence evolved in response to broader digital expansion.",
+        "start_char": 674,
+        "end_char": 895,
+        "score": 2.71
+      },
+      "text": "The .uk domain provides a longitudinal record of the United Kingdom's web presence and offers a unique basis for examining the growth, structure, and geographic distribution of national cyberspace. This study maps the national UK web presence from 1996 to 2010 by analyzing the .uk domain at multiple time points, with a focus on domain growth, organizational composition, and spatial patterns of registration and use. Data were collected from domain registration records and web content indicators for .uk names over the study period, and were analyzed using descriptive statistics, temporal trend analysis, and geographic classification of registrants and host locations. The analysis distinguishes among major domain categories, including commercial, educational, governmental, and other organizational uses, to assess how the UK web presence evolved in response to broader digital expansion.\n\nResults show a rapid and sustained increase in .uk domain registrations over the period, with growth accelerating in the late 1990s and early 2000s before moderating as the domain matured. Commercial entities accounted for the largest share of registrations throughout the period, while public-sector and educational domains remained smaller but relatively stable components of the national web landscape. The spatial analysis reveals a strong concentration of .uk domain activity in London and the South East, though secondary clusters emerged around major regional cities and university centers. Over time, the .uk domain became more diversified and geographically diffused, but persistent centralization in economic and administrative hubs remained evident.\n\nThe study demonstrates that national top-level domains can serve as informative proxies for the evolution of a country's web presence. The findings highlight the uneven geography of digital development within the UK and underscore the value of domain-based analysis for understanding the formation of national cyberspace.",
+      "level": "strong",
+      "pages": null
+    }
+  ],
+  "page_starts": null,
+  "text": "The .uk domain provides a longitudinal record of the United Kingdom's web presence and offers a unique basis for examining the growth, structure, and geographic distribution of national cyberspace. This study maps the national UK web presence from 1996 to 2010 by analyzing the .uk domain at multiple time points, with a focus on domain growth, organizational composition, and spatial patterns of registration and use. Data were collected from domain registration records and web content indicators for .uk names over the study period, and were analyzed using descriptive statistics, temporal trend analysis, and geographic classification of registrants and host locations. The analysis distinguishes among major domain categories, including commercial, educational, governmental, and other organizational uses, to assess how the UK web presence evolved in response to broader digital expansion.\n\nResults show a rapid and sustained increase in .uk domain registrations over the period, with growth accelerating in the late 1990s and early 2000s before moderating as the domain matured. Commercial entities accounted for the largest share of registrations throughout the period, while public-sector and educational domains remained smaller but relatively stable components of the national web landscape. The spatial analysis reveals a strong concentration of .uk domain activity in London and the South East, though secondary clusters emerged around major regional cities and university centers. Over time, the .uk domain became more diversified and geographically diffused, but persistent centralization in economic and administrative hubs remained evident.\n\nThe study demonstrates that national top-level domains can serve as informative proxies for the evolution of a country's web presence. The findings highlight the uneven geography of digital development within the UK and underscore the value of domain-based analysis for understanding the formation of national cyberspace."
+}

@@ -1,0 +1,312 @@
+The measurement-device-independent quantum key distribution (MDI-QKD)
+protocol has been proposed for the purpose of removing the detector side
+channel attacks. Due to the multi-photon events of coherent states sources,
+real-life implementations of MDI-QKD protocol must employ decoy states to beat
+the photon-number-splitting attack. Decoy states for MDI-QKD based on the weak
+coherent states have been studied recently. In this paper, we propose to
+perform MDI-QKD protocol with modified coherent states (MCS) sources. We
+simulate the performance of MDI-QKD with the decoy states based on MCS sources.
+And our simulation indicates that both the secure-key rate and transmission
+distance can be improved evidently with MCS sources.The physics behind this
+improvement is that the probability of multi-photon events of the MCS is lower
+than that of weak coherent states while at the same time the probability of
+single-photon is higher.
+
+We introduce a one-shot segmentation method to alleviate the burden of manual
+annotation for medical images. The main idea is to treat one-shot segmentation
+as a classical atlas-based segmentation problem, where voxel-wise
+correspondence from the atlas to the unlabelled data is learned. Subsequently,
+segmentation label of the atlas can be transferred to the unlabelled data with
+the learned correspondence. However, since ground truth correspondence between
+images is usually unavailable, the learning system must be well-supervised to
+avoid mode collapse and convergence failure. To overcome this difficulty, we
+resort to the forward-backward consistency, which is widely used in
+correspondence problems, and additionally learn the backward correspondences
+from the warped atlases back to the original atlas. This cycle-correspondence
+learning design enables a variety of extra, cycle-consistency-based supervision
+signals to make the training process stable, while also boost the performance.
+We demonstrate the superiority of our method over both deep learning-based
+one-shot segmentation methods and a classical multi-atlas segmentation method
+via thorough experiments.
+
+Advances in image-based dietary assessment methods have allowed nutrition
+professionals and researchers to improve the accuracy of dietary assessment,
+where images of food consumed are captured using smartphones or wearable
+devices. These images are then analyzed using computer vision methods to
+estimate energy and nutrition content of the foods. Food image segmentation,
+which determines the regions in an image where foods are located, plays an
+important role in this process. Current methods are data dependent, thus cannot
+generalize well for different food types. To address this problem, we propose a
+class-agnostic food image segmentation method. Our method uses a pair of eating
+scene images, one before start eating and one after eating is completed. Using
+information from both the before and after eating images, we can segment food
+images by finding the salient missing objects without any prior information
+about the food class. We model a paradigm of top down saliency which guides the
+attention of the human visual system (HVS) based on a task to find the salient
+missing objects in a pair of images. Our method is validated on food images
+collected from a dietary study which showed promising results.
+
+Semantic image segmentation, which becomes one of the key applications in
+image processing and computer vision domain, has been used in multiple domains
+such as medical area and intelligent transportation. Lots of benchmark datasets
+are released for researchers to verify their algorithms. Semantic segmentation
+has been studied for many years. Since the emergence of Deep Neural Network
+(DNN), segmentation has made a tremendous progress. In this paper, we divide
+semantic image segmentation methods into two categories: traditional and recent
+DNN method. Firstly, we briefly summarize the traditional method as well as
+datasets released for segmentation, then we comprehensively investigate recent
+methods based on DNN which are described in the eight aspects: fully
+convolutional network, upsample ways, FCN joint with CRF methods, dilated
+convolution approaches, progresses in backbone network, pyramid methods,
+Multi-level feature and multi-stage method, supervised, weakly-supervised and
+unsupervised methods. Finally, a conclusion in this area is drawn.
+
+The Encoder-Decoder architecture is a main stream deep learning model for
+biomedical image segmentation. The encoder fully compresses the input and
+generates encoded features, and the decoder then produces dense predictions
+using encoded features. However, decoders are still under-explored in such
+architectures. In this paper, we comprehensively study the state-of-the-art
+Encoder-Decoder architectures, and propose a new universal decoder, called
+cascade decoder, to improve semantic segmentation accuracy. Our cascade decoder
+can be embedded into existing networks and trained altogether in an end-to-end
+fashion. The cascade decoder structure aims to conduct more effective decoding
+of hierarchically encoded features and is more compatible with common encoders
+than the known decoders. We replace the decoders of state-of-the-art models
+with our cascade decoder for several challenging biomedical image segmentation
+tasks, and the considerable improvements achieved demonstrate the efficacy of
+our new decoding method.
+
+Automated segmentation in medical image analysis is a challenging task that
+requires a large amount of manually labeled data. However, manually annotating
+medical data is often laborious, and most existing learning-based approaches
+fail to accurately delineate object boundaries without effective geometric
+constraints. Contrastive learning, a sub-area of self-supervised learning, has
+recently been noted as a promising direction in multiple application fields. In
+this work, we present a novel Contrastive Voxel-wise Representation Learning
+(CVRL) method with geometric constraints to learn global-local visual
+representations for volumetric medical image segmentation with limited
+annotations. Our framework can effectively learn global and local features by
+capturing 3D spatial context and rich anatomical information. Specifically, we
+introduce a voxel-to-volume contrastive algorithm to learn global information
+from 3D images, and propose to perform local voxel-to-voxel contrast to
+explicitly make use of local cues in the embedding space. Moreover, we
+integrate an elastic interaction-based active contour model as a geometric
+regularization term to enable fast and reliable object delineations in an
+end-to-end learning manner. Results on the Atrial Segmentation Challenge
+dataset demonstrate superiority of our proposed scheme, especially in a setting
+with a very limited number of annotated data.
+
+Automated medical image segmentation, specifically using deep learning, has
+shown outstanding performance in semantic segmentation tasks. However, these
+methods rarely quantify their uncertainty, which may lead to errors in
+downstream analysis. In this work we propose to use Bayesian neural networks to
+quantify uncertainty within the domain of semantic segmentation. We also
+propose a method to convert voxel-wise segmentation uncertainty into volumetric
+uncertainty, and calibrate the accuracy and reliability of confidence intervals
+of derived measurements. When applied to a tumour volume estimation
+application, we demonstrate that by using such modelling of uncertainty, deep
+learning systems can be made to report volume estimates with well-calibrated
+error-bars, making them safer for clinical use. We also show that the
+uncertainty estimates extrapolate to unseen data, and that the confidence
+intervals are robust in the presence of artificial noise. This could be used to
+provide a form of quality control and quality assurance, and may permit further
+adoption of deep learning tools in the clinic.
+
+While making a tremendous impact in various fields, deep neural networks
+usually require large amounts of labeled data for training which are expensive
+to collect in many applications, especially in the medical domain. Unlabeled
+data, on the other hand, is much more abundant. Semi-supervised learning
+techniques, such as co-training, could provide a powerful tool to leverage
+unlabeled data. In this paper, we propose a novel framework, uncertainty-aware
+multi-view co-training (UMCT), to address semi-supervised learning on 3D data,
+such as volumetric data from medical imaging. In our work, co-training is
+achieved by exploiting multi-viewpoint consistency of 3D data. We generate
+different views by rotating or permuting the 3D data and utilize asymmetrical
+3D kernels to encourage diversified features in different sub-networks. In
+addition, we propose an uncertainty-weighted label fusion mechanism to estimate
+the reliability of each view's prediction with Bayesian deep learning. As one
+view requires the supervision from other views in co-training, our
+self-adaptive approach computes a confidence score for the prediction of each
+unlabeled sample in order to assign a reliable pseudo label. Thus, our approach
+can take advantage of unlabeled data during training. We show the effectiveness
+of our proposed semi-supervised method on several public datasets from medical
+image segmentation tasks (NIH pancreas & LiTS liver tumor dataset). Meanwhile,
+a fully-supervised method based on our approach achieved state-of-the-art
+performances on both the LiTS liver tumor segmentation and the Medical
+Segmentation Decathlon (MSD) challenge, demonstrating the robustness and value
+of our framework, even when fully supervised training is feasible.
+
+Training deep networks with limited labeled data while achieving a strong
+generalization ability is key in the quest to reduce human annotation efforts.
+This is the goal of semi-supervised learning, which exploits more widely
+available unlabeled data to complement small labeled data sets. In this paper,
+we propose a novel framework for discriminative pixel-level tasks using a
+generative model of both images and labels. Concretely, we learn a generative
+adversarial network that captures the joint image-label distribution and is
+trained efficiently using a large set of unlabeled images supplemented with
+only few labeled ones. We build our architecture on top of StyleGAN2, augmented
+with a label synthesis branch. Image labeling at test time is achieved by first
+embedding the target image into the joint latent space via an encoder network
+and test-time optimization, and then generating the label from the inferred
+embedding. We evaluate our approach in two important domains: medical image
+segmentation and part-based face segmentation. We demonstrate strong in-domain
+performance compared to several baselines, and are the first to showcase
+extreme out-of-domain generalization, such as transferring from CT to MRI in
+medical imaging, and photographs of real faces to paintings, sculptures, and
+even cartoons and animal faces. Project Page:
+\url{https://nv-tlabs.github.io/semanticGAN/}
+
+In recent years, there has been remarkable progress in supervised image
+segmentation. Video segmentation is less explored, despite the temporal
+dimension being highly informative. Semantic labels, e.g. that cannot be
+accurately detected in the current frame, may be inferred by incorporating
+information from previous frames. However, video segmentation is challenging
+due to the amount of data that needs to be processed and, more importantly, the
+cost involved in obtaining ground truth annotations for each frame. In this
+paper, we tackle the issue of label scarcity by using consecutive frames of a
+video, where only one frame is annotated. We propose a deep, end-to-end
+trainable model which leverages temporal information in order to make use of
+easy to acquire unlabeled data. Our network architecture relies on a novel
+interconnection of two components: a fully convolutional network to model
+spatial information and temporal units that are employed at intermediate levels
+of the convolutional network in order to propagate information through time.
+The main contribution of this work is the guidance of the temporal signal
+through the network. We show that only placing a temporal module between the
+encoder and decoder is suboptimal (baseline). Our extensive experiments on the
+CityScapes dataset indicate that the resulting model can leverage unlabeled
+temporal frames and significantly outperform both the frame-by-frame image
+segmentation and the baseline approach.
+
+Quantitative bone single-photon emission computed tomography (QBSPECT) has
+the potential to provide a better quantitative assessment of bone metastasis
+than planar bone scintigraphy due to its ability to better quantify activity in
+overlapping structures. An important element of assessing response of bone
+metastasis is accurate image segmentation. However, limited by the properties
+of QBSPECT images, the segmentation of anatomical regions-of-interests (ROIs)
+still relies heavily on the manual delineation by experts. This work proposes a
+fast and robust automated segmentation method for partitioning a QBSPECT image
+into lesion, bone, and background. We present a new unsupervised segmentation
+loss function and its semi- and supervised variants for training a
+convolutional neural network (ConvNet). The loss functions were developed based
+on the objective function of the classical Fuzzy C-means (FCM) algorithm. We
+conducted a comprehensive study to compare our proposed methods with ConvNets
+trained using supervised loss functions and conventional clustering methods.
+The Dice similarity coefficient (DSC) and several other metrics were used as
+figures of merit as applied to the task of delineating lesion and bone in both
+simulated and clinical SPECT/CT images. We experimentally demonstrated that the
+proposed methods yielded good segmentation results on a clinical dataset even
+though the training was done using realistic simulated images. A ConvNet-based
+image segmentation method that uses novel loss functions was developed and
+evaluated. The method can operate in unsupervised, semi-supervised, or
+fully-supervised modes depending on the availability of annotated training
+data. The results demonstrated that the proposed method provides fast and
+robust lesion and bone segmentation for QBSPECT/CT. The method can potentially
+be applied to other medical image segmentation applications.
+
+Semi-supervised learning has recently been attracting attention as an
+alternative to fully supervised models that require large pools of labeled
+data. Moreover, optimizing a model for multiple tasks can provide better
+generalizability than single-task learning. Leveraging self-supervision and
+adversarial training, we propose a novel general purpose semi-supervised,
+multiple-task model---namely, self-supervised, semi-supervised, multitask
+learning (S$^4$MTL)---for accomplishing two important tasks in medical imaging,
+segmentation and diagnostic classification. Experimental results on chest and
+spine X-ray datasets suggest that our S$^4$MTL model significantly outperforms
+semi-supervised single task, semi/fully-supervised multitask, and
+fully-supervised single task models, even with a 50\% reduction of class and
+segmentation labels. We hypothesize that our proposed model can be effective in
+tackling limited annotation problems for joint training, not only in medical
+imaging domains, but also for general-purpose vision tasks.
+
+In this paper we present our system for human-in-the-loop video object
+segmentation. The backbone of our system is a method for one-shot video object
+segmentation. While fast, this method requires an accurate pixel-level
+segmentation of one (or several) frames as input. As manually annotating such a
+segmentation is impractical, we propose a deep interactive image segmentation
+method, that can accurately segment objects with only a handful of clicks. On
+the GrabCut dataset, our method obtains 90% IOU with just 3.8 clicks on
+average, setting the new state of the art. Furthermore, as our method
+iteratively refines an initial segmentation, it can effectively correct frames
+where the video object segmentation fails, thus allowing users to quickly
+obtain high quality results even on challenging sequences. Finally, we
+investigate usage patterns and give insights in how many steps users take to
+annotate frames, what kind of corrections they provide, etc., thus giving
+important insights for further improving interactive video segmentation.
+
+The rapid development of signal processing on graphs provides a new
+perspective for processing large-scale data associated with irregular domains.
+In many practical applications, it is necessary to handle massive data sets
+through complex networks, in which most nodes have limited computing power.
+Designing efficient distributed algorithms is critical for this task. This
+paper focuses on the distributed reconstruction of a time-varying bandlimited
+graph signal based on observations sampled at a subset of selected nodes. A
+distributed least square reconstruction (DLSR) algorithm is proposed to recover
+the unknown signal iteratively, by allowing neighboring nodes to communicate
+with one another and make fast updates. DLSR uses a decay scheme to annihilate
+the out-of-band energy occurring in the reconstruction process, which is
+inevitably caused by the transmission delay in distributed systems. Proof of
+convergence and error bounds for DLSR are provided in this paper, suggesting
+that the algorithm is able to track time-varying graph signals and perfectly
+reconstruct time-invariant signals. The DLSR algorithm is numerically
+experimented with synthetic data and real-world sensor network data, which
+verifies its ability in tracking slowly time-varying graph signals.
+
+Image segmentation is the problem of partitioning an image into different
+subsets, where each subset may have a different characterization in terms of
+color, intensity, texture, and/or other features. Segmentation is a fundamental
+component of image processing, and plays a significant role in computer vision,
+object recognition, and object tracking. Active Contour Models (ACMs)
+constitute a powerful energy-based minimization framework for image
+segmentation, which relies on the concept of contour evolution. Starting from
+an initial guess, the contour is evolved with the aim of approximating better
+and better the actual object boundary. Handling complex images in an efficient,
+effective, and robust way is a real challenge, especially in the presence of
+intensity inhomogeneity, overlap between the foreground/background intensity
+distributions, objects characterized by many different intensities, and/or
+additive noise. In this thesis, to deal with these challenges, we propose a
+number of image segmentation models relying on variational level set methods
+and specific kinds of neural networks, to handle complex images in both
+supervised and unsupervised ways. Experimental results demonstrate the high
+accuracy of the segmentation results, obtained by the proposed models on
+various benchmark synthetic and real images compared with state-of-the-art
+active contour models.
+
+We present the studies of Sn/1-x/Cr/x/Te semimagnetic semiconductors with
+chemical composition x ranging from 0.004 to 0.012. The structural
+characterization indicates that even at low average Cr-content x < ?0.012, the
+aggregation into micrometer size clusters appears in our samples. The magnetic
+properties are affected by the presence of clusters. In all our samples we
+observe the transition into the ordered state at temperatures between 130 and
+140 K. The analysis of both static and dynamic magnetic susceptibility data
+indicates that the spin-glass-like state is observed in our samples. The
+addition of Cr to the alloy seems to shift the spin-glass-like transition from
+130 K for x = 0.004 to 140 K for x = 0.012.
+
+The $^{24}$Mg($p$, $\alpha$)$^{21}$Na reaction was measured at the Holifield
+Radioactive Ion Beam Facility at Oak Ridge National Laboratory in order to
+better constrain spins and parities of energy levels in $^{21}$Na for the
+astrophysically important $^{17}$F($\alpha, p$)$^{20}$Ne reaction rate
+calculation. 31 MeV proton beams from the 25-MV tandem accelerator and enriched
+$^{24}$Mg solid targets were used. Recoiling $^{4}$He particles from the
+$^{24}$Mg($p$, $\alpha$)$^{21}$Na reaction were detected by a highly segmented
+silicon detector array which measured the yields of $^{4}$He particles over a
+range of angles simultaneously. A new level at 6661 $\pm$ 5 keV was observed in
+the present work. The extracted angular distributions for the first four levels
+of $^{21}$Na and Distorted Wave Born Approximation (DWBA) calculations were
+compared to verify and extract angular momentum transfer.
+
+Microbubbles, either in the form of free gas bubbles surrounded by a fluid or
+encapsulated bubbles used currently as contrast agents for medical echography,
+exhibit complex dynamics under specific acoustic excitations. Nonetheless,
+considering their micron size and the complexity of their interaction
+phenomenon with ultrasound waves, expensive and complex experiments and/or
+simulations are required for their analysis. The behavior of a microbubble
+along its equator can be linked to a system of coupled oscillators. In this
+study, the oscillatory behavior of a microbubble has been investigated through
+an acousto-mechanical analogy based on a ring-shaped chain of coupled pendula.
+Observation of parametric vibration modes of the pendula ring excited at
+frequencies between $1$ and $5$ Hz is presented. Simulations have been carried
+out and show mode mixing phenomena. The relevance of the analogy between a
+microbubble and the macroscopic acousto-mechanical setup is discussed and
+suggested as an alternative way to investigate the complexity of microbubble
+dynamics.

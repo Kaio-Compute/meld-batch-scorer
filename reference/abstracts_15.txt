@@ -1,0 +1,310 @@
+Nanoparticles of high refractive index materials can possess strong magnetic
+polarizabilities and give rise to artificial magnetism in the optical spectral
+range. While the response of individual dielectric or metal spherical particles
+can be described analytically via multipole decomposition in the Mie series,
+the influence of substrates, in many cases present in experimental
+observations, requires different approaches. Here, the comprehensive numerical
+studies of the influence of a substrate on the spectral response of high- index
+dielectric nanoparticles were performed. In particular, glass, perfect electric
+conductor, gold, and hyperbolic metamaterial substrates were investigated.
+Optical properties of nanoparticles were characterized via scattering
+cross-section spectra, electric field profiles, and induced electric and
+magnetic moments. The presence of substrates was shown to introduce significant
+impact on particle's magnetic resonances and resonant scattering
+cross-sections. Variation of substrate material provides an additional degree
+of freedom in tailoring properties of emission of magnetic multipoles,
+important in many applications.
+
+Robust cross-seasonal localization is one of the major challenges in
+long-term visual navigation of autonomous vehicles. In this paper, we exploit
+recent advances in semantic segmentation of images, i.e., where each pixel is
+assigned a label related to the type of object it represents, to attack the
+problem of long-term visual localization. We show that semantically labeled 3-D
+point maps of the environment, together with semantically segmented images, can
+be efficiently used for vehicle localization without the need for detailed
+feature descriptors (SIFT, SURF, etc.). Thus, instead of depending on
+hand-crafted feature descriptors, we rely on the training of an image
+segmenter. The resulting map takes up much less storage space compared to a
+traditional descriptor based map. A particle filter based semantic localization
+solution is compared to one based on SIFT-features, and even with large
+seasonal variations over the year we perform on par with the larger and more
+descriptive SIFT-features, and are able to localize with an error below 1 m
+most of the time.
+
+An autonomous robot should be able to evaluate the affordances that are
+offered by a given situation. Here we address this problem by designing a
+system that can densely predict affordances given only a single 2D RGB image.
+This is achieved with a convolutional neural network (ResNet), which we combine
+with refinement modules recently proposed for addressing semantic image
+segmentation. We define a novel cost function, which is able to handle
+(potentially multiple) affordances of objects and their parts in a pixel-wise
+manner even in the case of incomplete data. We perform qualitative as well as
+quantitative evaluations with simulated and real data assessing 15 different
+affordances. In general, we find that affordances, which are well-enough
+represented in the training data, are correctly recognized with a substantial
+fraction of correctly assigned pixels. Furthermore, we show that our model
+outperforms several baselines. Hence, this method can give clear action
+guidelines for a robot.
+
+Fully supervised deep neural networks for segmentation usually require a
+massive amount of pixel-level labels which are manually expensive to create. In
+this work, we develop a multi-task learning method to relax this constraint. We
+regard the segmentation problem as a sequence of approximation subproblems that
+are recursively defined and in increasing levels of approximation accuracy. The
+subproblems are handled by a framework that consists of 1) a segmentation task
+that learns from pixel-level ground truth segmentation masks of a small
+fraction of the images, 2) a recursive approximation task that conducts partial
+object regions learning and data-driven mask evolution starting from partial
+masks of each object instance, and 3) other problem oriented auxiliary tasks
+that are trained with sparse annotations and promote the learning of dedicated
+features. Most training images are only labeled by (rough) partial masks, which
+do not contain exact object boundaries, rather than by their full segmentation
+masks. During the training phase, the approximation task learns the statistics
+of these partial masks, and the partial regions are recursively increased
+towards object boundaries aided by the learned information from the
+segmentation task in a fully data-driven fashion. The network is trained on an
+extremely small amount of precisely segmented images and a large set of coarse
+labels. Annotations can thus be obtained in a cheap way. We demonstrate the
+efficiency of our approach in three applications with microscopy images and
+ultrasound images.
+
+In this paper, we study an initial boundary value problem of the
+Cahn-Hilliard-Darcy system with a non-autonomous mass source term $S$ that
+models tumor growth. We first prove the existence of global weak solutions as
+well as the existence of unique local strong solutions in both 2D and 3D. Then
+we investigate the qualitative behavior of solutions in details when the
+spatial dimension is two. More precisely, we prove that the strong solution
+exists globally and it defines a closed dynamical process. Then we establish
+the existence of a minimal pullback attractor for translated bounded mass
+source $S$. Finally, when $S$ is assumed to be asymptotically autonomous, we
+demonstrate that any global weak/strong solution converges to a single steady
+state as $t\to+\infty$. An estimate on the convergence rate is also given.
+
+The segmentation of nanoscale electron microscopy (EM) images is crucial but
+challenging in connectomics. Recent advances in deep learning have demonstrated
+the significant potential of automatic segmentation for tera-scale EM images.
+However, none of the existing segmentation methods are error-free, and they
+require proofreading, which is typically implemented as an interactive,
+semi-automatic process via manual intervention. Herein, we propose a fully
+automatic proofreading method based on reinforcement learning. The main idea is
+to model the human decision process in proofreading using a reinforcement agent
+to achieve fully automatic proofreading. We systematically design the proposed
+system by combining multiple reinforcement learning agents in a hierarchical
+manner, where each agent focuses only on a specific task while preserving
+dependency between agents. Furthermore, we also demonstrate that the episodic
+task setting of reinforcement learning can efficiently manage a combination of
+merge and split errors concurrently presented in the input. We demonstrate the
+efficacy of the proposed system by comparing it with state-of-the-art
+proofreading methods using various testing examples.
+
+We present a fully relativistic calculation of the observed galaxy number
+counts in the linear regime. We show that besides the density fluctuations and
+redshift-space distortions, various relativistic effects contribute to
+observations at large scales. These effects all have the same physical origin:
+they result from the fact that our coordinate system, namely the galaxy
+redshift and the incoming photons' direction, is distorted by inhomogeneities
+in our universe. We then discuss the impact of the relativistic effects on the
+angular power spectrum and on the two-point correlation function in
+configuration space. We show that the latter is very well adapted to isolate
+the relativistic effects since it naturally makes use of the symmetries of the
+different contributions. In particular, we discuss how the Doppler effect and
+the gravitational redshift distortions can be isolated by looking for a dipole
+in the cross-correlation function between a bright and a faint population of
+galaxies.
+
+Shortage of fully annotated datasets has been a limiting factor in developing
+deep learning based image segmentation algorithms and the problem becomes more
+pronounced in multi-organ segmentation. In this paper, we propose a unified
+training strategy that enables a novel multi-scale deep neural network to be
+trained on multiple partially labeled datasets for multi-organ segmentation. In
+addition, a new network architecture for multi-scale feature abstraction is
+proposed to integrate pyramid input and feature analysis into a U-shape pyramid
+structure. To bridge the semantic gap caused by directly merging features from
+different scales, an equal convolutional depth mechanism is introduced.
+Furthermore, we employ a deep supervision mechanism to refine the outputs in
+different scales. To fully leverage the segmentation features from all the
+scales, we design an adaptive weighting layer to fuse the outputs in an
+automatic fashion. All these mechanisms together are integrated into a Pyramid
+Input Pyramid Output Feature Abstraction Network (PIPO-FAN). Our proposed
+method was evaluated on four publicly available datasets, including BTCV, LiTS,
+KiTS and Spleen, where very promising performance has been achieved. The source
+code of this work is publicly shared at https://github.com/DIAL-RPI/PIPO-FAN
+for others to easily reproduce the work and build their own models with the
+introduced mechanisms.
+
+We propose an approach to instance-level image segmentation that is built on
+top of category-level segmentation. Specifically, for each pixel in a semantic
+category mask, its corresponding instance bounding box is predicted using a
+deep fully convolutional regression network. Thus it follows a different
+pipeline to the popular detect-then-segment approaches that first predict
+instances' bounding boxes, which are the current state-of-the-art in instance
+segmentation. We show that, by leveraging the strength of our state-of-the-art
+semantic segmentation models, the proposed method can achieve comparable or
+even better results to detect-then-segment approaches. We make the following
+contributions. (i) First, we propose a simple yet effective approach to
+semantic instance segmentation. (ii) Second, we propose an online bootstrapping
+method during training, which is critically important for achieving good
+performance for both semantic category segmentation and instance-level
+segmentation. (iii) As the performance of semantic category segmentation has a
+significant impact on the instance-level segmentation, which is the second step
+of our approach, we train fully convolutional residual networks to achieve the
+best semantic category segmentation accuracy. On the PASCAL VOC 2012 dataset,
+we obtain the currently best mean intersection-over-union score of 79.1%. (iv)
+We also achieve state-of-the-art results for instance-level segmentation.
+
+Boundary information plays a significant role in 2D image segmentation, while
+usually being ignored in 3D point cloud segmentation where ambiguous features
+might be generated in feature extraction, leading to misclassification in the
+transition area between two objects. In this paper, firstly, we propose a
+Boundary Prediction Module (BPM) to predict boundary points. Based on the
+predicted boundary, a boundary-aware Geometric Encoding Module (GEM) is
+designed to encode geometric information and aggregate features with
+discrimination in a neighborhood, so that the local features belonging to
+different categories will not be polluted by each other. To provide extra
+geometric information for boundary-aware GEM, we also propose a light-weight
+Geometric Convolution Operation (GCO), making the extracted features more
+distinguishing. Built upon the boundary-aware GEM, we build our network and
+test it on benchmarks like ScanNet v2, S3DIS. Results show our methods can
+significantly improve the baseline and achieve state-of-the-art performance.
+Code is available at https://github.com/JchenXu/BoundaryAwareGEM.
+
+This paper presents a novel framework in which video/image segmentation and
+localization are cast into a single optimization problem that integrates
+information from low level appearance cues with that of high level localization
+cues in a very weakly supervised manner. The proposed framework leverages two
+representations at different levels, exploits the spatial relationship between
+bounding boxes and superpixels as linear constraints and simultaneously
+discriminates between foreground and background at bounding box and superpixel
+level. Different from previous approaches that mainly rely on discriminative
+clustering, we incorporate a foreground model that minimizes the histogram
+difference of an object across all image frames. Exploiting the geometric
+relation between the superpixels and bounding boxes enables the transfer of
+segmentation cues to improve localization output and vice-versa. Inclusion of
+the foreground model generalizes our discriminative framework to video data
+where the background tends to be similar and thus, not discriminative. We
+demonstrate the effectiveness of our unified framework on the YouTube Object
+video dataset, Internet Object Discovery dataset and Pascal VOC 2007.
+
+This study introduced a novel system, called Gaze2Segment, integrating
+biological and computer vision techniques to support radiologists' reading
+experience with an automatic image segmentation task. During diagnostic
+assessment of lung CT scans, the radiologists' gaze information were used to
+create a visual attention map. This map was then combined with a
+computer-derived saliency map, extracted from the gray-scale CT images. The
+visual attention map was used as an input for indicating roughly the location
+of a object of interest. With computer-derived saliency information, on the
+other hand, we aimed at finding foreground and background cues for the object
+of interest. At the final step, these cues were used to initiate a seed-based
+delineation process. Segmentation accuracy of the proposed Gaze2Segment was
+found to be 86% with dice similarity coefficient and 1.45 mm with Hausdorff
+distance. To the best of our knowledge, Gaze2Segment is the first true
+integration of eye-tracking technology into a medical image segmentation task
+without the need for any further user-interaction.
+
+The purpose of this study was to investigate the magnetotransport properties
+of the Ge(0.743)Pb(0.183)Mn(0.074)Te mixed crystal. The results of
+magnetization measurements indicated that the compound is a spin-glass-like
+diluted magnetic semiconductor with critical temperature TSG = 97.5 K.
+Nanoclusters in the sample are observed. Both, matrix and clusters are
+magnetically active. Resistivity as a function of temperature has a minimum at
+30 K. Below the minimum a variable-range hopping is observed, while above the
+minimum a metallic-like behavior occurs. The crystal has high hole
+concentration, p = 6.6E20 cm-3, temperature-independent. Magnetoresistance
+amplitude changes from -0.78 to 1.18% with increase of temperature. In the
+magnetotransport measurements we observed the anomalous Hall effect (AHE) with
+hysteresis loops. Calculated AHE coefficient, RS = 2.0E6 m3/C, is temperature
+independent. The analysis indicates the extrinsic skew scattering mechanism to
+be the main physical mechanism responsible for AHE in
+Ge(0.743)Pb(0.183)Mn(0.074)Te alloy.
+
+This paper is concerned about sparse, continuous frequency estimation in line
+spectral estimation, and focused on developing gridless sparse methods which
+overcome grid mismatches and correspond to limiting scenarios of existing
+grid-based approaches, e.g., $\ell_1$ optimization and SPICE, with an
+infinitely dense grid. We generalize AST (atomic-norm soft thresholding) to the
+case of nonconsecutively sampled data (incomplete data) inspired by recent
+atomic norm based techniques. We present a gridless version of SPICE (gridless
+SPICE, or GLS), which is applicable to both complete and incomplete data
+without the knowledge of noise level. We further prove the equivalence between
+GLS and atomic norm-based techniques under different assumptions of noise.
+Moreover, we extend GLS to a systematic framework consisting of model order
+selection and robust frequency estimation, and present feasible algorithms for
+AST and GLS. Numerical simulations are provided to validate our theoretical
+analysis and demonstrate performance of our methods compared to existing ones.
+
+Unsupervised video object segmentation has often been tackled by methods
+based on recurrent neural networks and optical flow. Despite their complexity,
+these kinds of approaches tend to favour short-term temporal dependencies and
+are thus prone to accumulating inaccuracies, which cause drift over time.
+Moreover, simple (static) image segmentation models, alone, can perform
+competitively against these methods, which further suggests that the way
+temporal dependencies are modelled should be reconsidered. Motivated by these
+observations, in this paper we explore simple yet effective strategies to model
+long-term temporal dependencies. Inspired by the non-local operators of [70],
+we introduce a technique to establish dense correspondences between pixel
+embeddings of a reference "anchor" frame and the current one. This allows the
+learning of pairwise dependencies at arbitrarily long distances without
+conditioning on intermediate frames. Without online supervision, our approach
+can suppress the background and precisely segment the foreground object even in
+challenging scenarios, while maintaining consistent performance over time. With
+a mean IoU of $81.7\%$, our method ranks first on the DAVIS-2016 leaderboard of
+unsupervised methods, while still being competitive against state-of-the-art
+online semi-supervised approaches. We further evaluate our method on the FBMS
+dataset and the ViSal video saliency dataset, showing results competitive with
+the state of the art.
+
+Existing automatic 3D image segmentation methods usually fail to meet the
+clinic use. Many studies have explored an interactive strategy to improve the
+image segmentation performance by iteratively incorporating user hints.
+However, the dynamic process for successive interactions is largely ignored. We
+here propose to model the dynamic process of iterative interactive image
+segmentation as a Markov decision process (MDP) and solve it with reinforcement
+learning (RL). Unfortunately, it is intractable to use single-agent RL for
+voxel-wise prediction due to the large exploration space. To reduce the
+exploration space to a tractable size, we treat each voxel as an agent with a
+shared voxel-level behavior strategy so that it can be solved with multi-agent
+reinforcement learning. An additional advantage of this multi-agent model is to
+capture the dependency among voxels for segmentation task. Meanwhile, to enrich
+the information of previous segmentations, we reserve the prediction
+uncertainty in the state space of MDP and derive an adjustment action space
+leading to a more precise and finer segmentation. In addition, to improve the
+efficiency of exploration, we design a relative cross-entropy gain-based reward
+to update the policy in a constrained direction. Experimental results on
+various medical datasets have shown that our method significantly outperforms
+existing state-of-the-art methods, with the advantage of fewer interactions and
+a faster convergence.
+
+Binary image segmentation plays an important role in computer vision and has
+been widely used in many applications such as image and video editing, object
+extraction, and photo composition. In this paper, we propose a novel
+interactive binary image segmentation method based on the Markov Random Field
+(MRF) framework and the fast bilateral solver (FBS) technique. Specifically, we
+employ the geodesic distance component to build the unary term. To ensure both
+computation efficiency and effective responsiveness for interactive
+segmentation, superpixels are used in computing geodesic distances instead of
+pixels. Furthermore, we take a bilateral affinity approach for the pairwise
+term in order to preserve edge information and denoise. Through the alternating
+direction strategy, the MRF energy minimization problem is divided into two
+subproblems, which then can be easily solved by steepest gradient descent (SGD)
+and FBS respectively. Experimental results on the VGG interactive image
+segmentation dataset show that the proposed algorithm outperforms several
+state-of-the-art ones, and in particular, it can achieve satisfactory
+edge-smooth segmentation results even when the foreground and background color
+appearances are quite indistinctive.
+
+Measuring similarity between two objects is the core operation in existing
+cluster analyses in grouping similar objects into clusters. Cluster analyses
+have been applied to a number of applications, including image segmentation,
+social network analysis, and computational biology. This paper introduces a new
+similarity measure called point-set kernel which computes the similarity
+between an object and a sample of objects generated from an unknown
+distribution. The proposed clustering procedure utilizes this new measure to
+characterize both the typical point of every cluster and the cluster grown from
+the typical point. We show that the new clustering procedure is both effective
+and efficient such that it can deal with large scale datasets. In contrast,
+existing clustering algorithms are either efficient or effective; and even
+efficient ones have difficulty dealing with large scale datasets without
+special hardware. We show that the proposed algorithm is more effective and
+runs orders of magnitude faster than the state-of-the-art density-peak
+clustering and scalable kernel k-means clustering when applying to datasets of
+millions of data points, on commonly used computing machines.

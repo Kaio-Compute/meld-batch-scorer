@@ -1,0 +1,303 @@
+We introduce the concept of derivate-based component-trees for images with an
+arbitrary number of channels. The approach is a natural extension of the
+classical component-tree devoted to gray-scale images. The similar structure
+enables the translation of many gray-level image processing techniques based on
+the component-tree to hyperspectral and color images. As an example
+application, we present an image segmentation approach that extracts Maximally
+Stable Homogeneous Regions (MSHR). The approach very similar to MSER but can be
+applied to images with an arbitrary number of channels. As opposed to MSER, our
+approach implicitly segments regions with are both lighter and darker than
+their background for gray-scale images and can be used in OCR applications
+where MSER will fail. We introduce a local flooding-based immersion for the
+derivate-based component-tree construction which is linear in the number of
+pixels. In the experiments, we show that the runtime scales favorably with an
+increasing number of channels and may improve algorithms which build on MSER.
+
+Parker has hypothesised that, in a perfectly ideal environment, complex
+photospheric motions acting on a continuous magnetic field will result in the
+formation of tangential discontinuities corresponding to singular currents. We
+review direct numerical simulations of the problem and find the evidence points
+to a tendency for thin but finite thickness current layers to form, with
+thickness exponentially decreasing in time. Given a finite resistivity these
+layers will eventually become important and cause the dynamical process of
+energy release. Accordingly, a body of work focusses on evolution under
+continual boundary driving. The coronal volume evolves into a highly dynamic
+but statistically steady state where quantities have a temporally and spatially
+intermittent nature and where the Poynting flux and dissipation are decoupled
+on short timescales. Although magnetic braiding is found to be a promising
+coronal heating mechanism much work remains to determine its true viability.
+Some suggestions for future study are offered.
+
+The application of deep learning to medical image segmentation has been
+hampered due to the lack of abundant pixel-level annotated data. Few-shot
+Semantic Segmentation (FSS) is a promising strategy for breaking the deadlock.
+However, a high-performing FSS model still requires sufficient pixel-level
+annotated classes for training to avoid overfitting, which leads to its
+performance bottleneck in medical image segmentation due to the unmet need for
+annotations. Thus, semi-supervised FSS for medical images is accordingly
+proposed to utilize unlabeled data for further performance improvement.
+Nevertheless, existing semi-supervised FSS methods has two obvious defects: (1)
+neglecting the relationship between the labeled and unlabeled data; (2) using
+unlabeled data directly for end-to-end training leads to degenerated
+representation learning. To address these problems, we propose a novel
+semi-supervised FSS framework for medical image segmentation. The proposed
+framework employs Poisson learning for modeling data relationship and
+propagating supervision signals, and Spatial Consistency Calibration for
+encouraging the model to learn more coherent representations. In this process,
+unlabeled samples do not involve in end-to-end training, but provide
+supervisory information for query image segmentation through graph-based
+learning. We conduct extensive experiments on three medical image segmentation
+datasets (i.e. ISIC skin lesion segmentation, abdominal organs segmentation for
+MRI and abdominal organs segmentation for CT) to demonstrate the
+state-of-the-art performance and broad applicability of the proposed framework.
+
+We introduce a new method of estimation of parameters in semiparametric and
+nonparametric models. The method is based on estimating equations that are
+$U$-statistics in the observations. The $U$-statistics are based on higher
+order influence functions that extend ordinary linear influence functions of
+the parameter of interest, and represent higher derivatives of this parameter.
+For parameters for which the representation cannot be perfect the method leads
+to a bias-variance trade-off, and results in estimators that converge at a
+slower than $\sqrt n$-rate. In a number of examples the resulting rate can be
+shown to be optimal. We are particularly interested in estimating parameters in
+models with a nuisance parameter of high dimension or low regularity, where the
+parameter of interest cannot be estimated at $\sqrt n$-rate, but we also
+consider efficient $\sqrt n$-estimation using novel nonlinear estimators. The
+general approach is applied in detail to the example of estimating a mean
+response when the response is not always observed.
+
+Here, we study noisy transitional flows in imperfect millimeter-scale
+channels. For probing the flows, we use microcantilever sensors embedded in the
+channel walls. We perform experiments in two nominally identical channels. The
+different set of imperfections in the two channels result in two random flows
+in which high-order moments of near-wall fluctuations differ by orders of
+magnitude. Surprisingly however, the lowest order statistics in both cases
+appear qualitatively similar and can be described by a proposed noisy Landau
+equation for a slow mode. The noise, regardless of its origin, regularizes the
+Landau singularity of the relaxation time and makes transitions driven by
+different noise sources appear similar.
+
+Panoramic segmentation is a scene where image segmentation tasks is more
+difficult. With the development of CNN networks, panoramic segmentation tasks
+have been sufficiently developed.However, the current panoramic segmentation
+algorithms are more concerned with context semantics, but the details of image
+are not processed enough. Moreover, they cannot solve the problems which
+contains the accuracy of occluded object segmentation,little object
+segmentation,boundary pixel in object segmentation etc. Aiming to address these
+issues, this paper presents some useful tricks. (a) By changing the basic
+segmentation model, the model can take into account the large objects and the
+boundary pixel classification of image details. (b) Modify the loss function so
+that it can take into account the boundary pixels of multiple objects in the
+image. (c) Use a semi-supervised approach to regain control of the training
+process. (d) Using multi-scale training and reasoning. All these operations
+named AinnoSeg, AinnoSeg can achieve state-of-art performance on the well-known
+dataset ADE20K.
+
+We present an interactive approach to train a deep neural network pixel
+classifier for the segmentation of neuronal structures. An interactive training
+scheme reduces the extremely tedious manual annotation task that is typically
+required for deep networks to perform well on image segmentation problems. Our
+proposed method employs a feedback loop that captures sparse annotations using
+a graphical user interface, trains a deep neural network based on recent and
+past annotations, and displays the prediction output to users in almost
+real-time. Our implementation of the algorithm also allows multiple users to
+provide annotations in parallel and receive feedback from the same classifier.
+Quick feedback on classifier performance in an interactive setting enables
+users to identify and label examples that are more important than others for
+segmentation purposes. Our experiments show that an interactively-trained pixel
+classifier produces better region segmentation results on Electron Microscopy
+(EM) images than those generated by a network of the same architecture trained
+offline on exhaustive ground-truth labels.
+
+We obtain a recurrence relation in $d$ for the average singular value $%
+\alpha (d)$ of a complex valued $d\times d$\ matrix $\frac{1}{\sqrt{d}}X$ with
+random i.i.d., N( 0,1) entries, and use it to show that $\alpha (d)$ decreases
+monotonically with $d$ to the limit given by the Marchenko-Pastur
+distribution.\ The monotonicity of $\alpha (d)$ has been recently conjectured
+by Bandeira, Kennedy and Singer in their study of the Little Grothendieck
+problem over the unitary group $\mathcal{U}_{d}$ \cite{BKS}, a combinatorial
+optimization problem. The result implies sharp global estimates for $\alpha
+(d)$, new bounds for the expected minimum and maximum singular values, and a
+lower bound for the ratio of the expected maximum and the expected minimum
+singular value. The proof is based on a connection with the theory of Tur\'{a}n
+determinants of orthogonal polynomials. We also discuss some applications to
+the problem that originally motivated the conjecture.
+
+Magnetic resonance imaging (MRI) is the non-invasive modality of choice for
+body tissue composition analysis due to its excellent soft tissue contrast and
+lack of ionizing radiation. However, quantification of body composition
+requires an accurate segmentation of fat, muscle and other tissues from MR
+images, which remains a challenging goal due to the intensity overlap between
+them. In this study, we propose a fully automated, data-driven image
+segmentation platform that addresses multiple difficulties in segmenting MR
+images such as varying inhomogeneity, non-standardness, and noise, while
+producing high-quality definition of different tissues. In contrast to most
+approaches in the literature, we perform segmentation operation by combining
+three different MRI contrasts and a novel segmentation tool which takes into
+account variability in the data. The proposed system, based on a novel affinity
+definition within the fuzzy connectivity (FC) image segmentation family,
+prevents the need for user intervention and reparametrization of the
+segmentation algorithms. In order to make the whole system fully automated, we
+adapt an affinity propagation clustering algorithm to roughly identify tissue
+regions and image background. We perform a thorough evaluation of the proposed
+algorithm's individual steps as well as comparison with several approaches from
+the literature for the main application of muscle/fat separation. Furthermore,
+whole-body tissue composition and brain tissue delineation were conducted to
+show the generalization ability of the proposed system. This new automated
+platform outperforms other state-of-the-art segmentation approaches both in
+accuracy and efficiency.
+
+A variety of deep neural networks have been applied in medical image
+segmentation and achieve good performance. Unlike natural images, medical
+images of the same imaging modality are characterized by the same pattern,
+which indicates that same normal organs or tissues locate at similar positions
+in the images. Thus, in this paper we try to incorporate the prior knowledge of
+medical images into the structure of neural networks such that the prior
+knowledge can be utilized for accurate segmentation. Based on this idea, we
+propose a novel deep network called knowledge-based fully convolutional network
+(KFCN) for medical image segmentation. The segmentation function and
+corresponding error is analyzed. We show the existence of an asymptotically
+stable region for KFCN which traditional FCN doesn't possess. Experiments
+validate our knowledge assumption about the incorporation of prior knowledge
+into the convolution kernels of KFCN and show that KFCN can achieve a
+reasonable segmentation and a satisfactory accuracy.
+
+Cross modal image syntheses is gaining significant interests for its ability
+to estimate target images of a different modality from a given set of source
+images,like estimating MR to MR, MR to CT, CT to PET etc, without the need for
+an actual acquisition.Though they show potential for applications in radiation
+therapy planning,image super resolution, atlas construction, image segmentation
+etc.The synthesis results are not as accurate as the actual acquisition.In this
+paper,we address the problem of multi modal image synthesis by proposing a
+fully convolutional deep learning architecture called the SynNet.We extend the
+proposed architecture for various input output configurations. And finally, we
+propose a structure preserving custom loss function for cross-modal image
+synthesis.We validate the proposed SynNet and its extended framework on BRATS
+dataset with comparisons against three state-of-the art methods.And the results
+of the proposed custom loss function is validated against the traditional loss
+function used by the state-of-the-art methods for cross modal image synthesis.
+
+This paper presents an efficient automatic color image segmentation method
+using a seeded region growing and merging method based on square elemental
+regions. Our segmentation method consists of the three steps: generating seed
+regions, merging the regions, and applying a pixel-wise boundary determination
+algorithm to the resultant polygonal regions. The major features of our method
+are as follows: the use of square elemental regions instead of pixels as the
+processing unit, a seed generation method based on enhanced gradient values, a
+seed region growing method exploiting local gradient values, a region merging
+method using a similarity measure including a homogeneity distance based on
+Tsallis entropy, and a termination condition of region merging using an
+estimated desired number of regions. Using square regions as the processing
+unit substantially reduces the time complexity of the algorithm and makes the
+performance stable. The experimental results show that our method exhibits
+stable performance for a variety of natural images, including heavily textured
+areas, and produces good segmentation results using the same parameter values.
+The results of our method are fairly comparable to, and in some respects better
+than, those of existing algorithms.
+
+According to the World Health Organization, breast cancer is the most common
+form of cancer in women. It is the second leading cause of death among women
+round the world, becoming the most fatal form of cancer. Mammographic image
+segmentation is a fundamental task to support image analysis and diagnosis,
+taking into account shape analysis of mammary lesions and their borders.
+However, mammogram segmentation is a very hard process, once it is highly
+dependent on the types of mammary tissues. In this work we present a new
+semi-supervised segmentation algorithm based on the modification of the GrowCut
+algorithm to perform automatic mammographic image segmentation once a region of
+interest is selected by a specialist. In our proposal, we used fuzzy Gaussian
+membership functions to modify the evolution rule of the original GrowCut
+algorithm, in order to estimate the uncertainty of a pixel being object or
+background. The main impact of the proposed method is the significant reduction
+of expert effort in the initialization of seed points of GrowCut to perform
+accurate segmentation, once it removes the need of selection of background
+seeds. We also constructed an automatic point selection process based on the
+simulated annealing optimization method, avoiding the need of human
+intervention. The proposed approach was qualitatively compared with other
+state-of-the-art segmentation techniques, considering the shape of segmented
+regions. In order to validate our proposal, we built an image classifier using
+a classical multilayer perceptron. We used Zernike moments to extract segmented
+image features. This analysis employed 685 mammograms from IRMA breast cancer
+database, using fat and fibroid tissues. Results show that the proposed
+technique could achieve a classification rate of 91.28\% for fat tissues,
+evidencing the feasibility of our approach.
+
+In this paper, we discuss the parametric symmetries in different exactly
+solvable systems characterized by real or complex P T symmetric potentials. We
+focus our at- tention on the conventional potentials such as the generalized
+Poschl Teller (GPT), o Scarf-I and P T symmetric Scarf-II which are invariant
+under certain parametric transformations. The resulting set of potentials are
+shown to yield a completely dif- ferent behavior of the bound state solutions.
+Further the supersymmetric (SUSY) partner potentials acquire different forms
+under such parametric transformations leading to new sets of exactly solvable
+real and P T symmetric complex potentials. These potentials are also observed
+to be shape invariant (SI) in nature. We subse- quently take up a study of the
+newly discovered rationally extended SI Potentials, corresponding to the above
+mentioned conventional potentials, whose bound state solutions are associated
+with the exceptional orthogonal polynomials (EOPs). We discuss the
+transformations of the corresponding Casimir operator employing the properties
+of the so(2,1) algebra.
+
+Ultra-high resolution image segmentation has raised increasing interests in
+recent years due to its realistic applications. In this paper, we innovate the
+widely used high-resolution image segmentation pipeline, in which an ultra-high
+resolution image is partitioned into regular patches for local segmentation and
+then the local results are merged into a high-resolution semantic mask. In
+particular, we introduce a novel locality-aware contextual correlation based
+segmentation model to process local patches, where the relevance between local
+patch and its various contexts are jointly and complementarily utilized to
+handle the semantic regions with large variations. Additionally, we present a
+contextual semantics refinement network that associates the local segmentation
+result with its contextual semantics, and thus is endowed with the ability of
+reducing boundary artifacts and refining mask contours during the generation of
+final high-resolution mask. Furthermore, in comprehensive experiments, we
+demonstrate that our model outperforms other state-of-the-art methods in public
+benchmarks. Our released codes are available at
+https://github.com/liqiokkk/FCtL.
+
+Apart from presenting some new insights and results, one of our main purposes
+is to put some records in the development of von Neumann modules straight.
+  The von Neumann or $W^*$-objects among the Hilbert ($C^*$-)modules are around
+since the first papers by Paschke (1973) and Rieffel (1974) that lift
+Kaplansky's setting (1953) to modules over noncommutative $C^*$-algebras. While
+the formal definition of $W^*$-modules} is due to Baillet, Denizeau, and Havet
+(1988), the one of von Neumann modules as strongly closed operator spaces
+started with Skeide (2000). It has been paired with the definition of concrete
+von Neumann modules in Skeide (2006). It is well-known that (pre-)Hilbert
+modules can be viewed as ternary rings of operators and in their definition of
+Hilbert-von Neumann modules, Bikram, Mukherjee, Srinivasan, and Sunder (2012)
+take that point of view.
+  We illustrate that a (suitably nondegenerate) Hilbert-von Neumann module is
+the same thing as a strongly full concrete von Neumann module. We also use this
+occasion to put some things in earlier papers right. We show that the tensor
+product of (concrete, or not) von Neumann correspondences is, indeed, (a
+generalization of) the tensor product of Connes correspondences (claimed in
+Skeide (2008)), viewed in a way quite different from Bikram et al.. We also
+present some new arguments that are useful even for (pre-)Hilbert modules.
+
+Based on the similarity of paraxial diffraction and dispersion mathematical
+descriptions, the temporal imaging of optical pulses combines linear dispersive
+filters and quadratic phase modulations operating as time lenses. We consider
+programming a dispersive filter near atomic resonance in rare earth ion doped
+crystals, which leads to unprecedented high values of dispersive power. This
+filter is used in an approximate imaging scheme, combining a single time lens
+and a single dispersive section and operating as a time reversing device, with
+potential applications in radio-frequency signal processing. This scheme is
+closely related to three-pulse photon echo with chirped pulses but the
+connection with temporal imaging and dispersive filtering emphasizes new
+features.
+
+This paper is concerned with parabolic gradient systems of the form \[
+u_t=-\nabla V (u) + \mathcal{D} u_{xx}\,, \] where the spatial domain is the
+whole real line, the state variable $u$ is multidimensional, $\mathcal{D}$
+denotes a fixed diffusion matrix, and the potential $V$ is coercive at
+infinity. Bistable solutions, that is solutions close at both ends of space to
+stable homogeneous equilibria, are considered. For a solution of this kind, it
+is proved that, if the equilibria approached at both ends belong to the same
+level set of the potential and if an appropriate (localized in space) energy
+remains bounded from below as time increases, then the solution approaches, as
+time goes to infinity, a pattern of profiles of stationary solutions homoclinic
+or heteroclinic to stable homogeneous equilibria, going slowly away from one
+another. This result provides a step towards a complete description of the
+global behaviour of all bistable solutions that is pursued in a companion
+paper. Some consequences are derived, and applications to some examples are
+given.

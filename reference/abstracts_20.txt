@@ -1,0 +1,301 @@
+Let D be a bounded domain in n-dimensional Eucledian space with a smooth
+boundary. We indicate appropriate Sobolev spaces of negative smoothness to
+study the non-homogeneous Cauchy problem for an elliptic differential complex
+{A_i} of first order operators. In particular, we describe traces on the
+boundary of tangential part t_i (u) and normal part n_i(u) of a
+(vector)-function u from the corresponding Sobolev space and give an adequate
+formulation of the problem. If the Laplacians of the complex satisfy the
+uniqueness condition in the small then we obtain necessary and sufficient
+solvability conditions of the problem and produce formulae for its exact and
+approximate solutions. For the Cauchy problem in the Lebesgue spaces L^2(D) we
+construct the approximate and exact solutions to the Cauchy problem with
+maximal possible regularity. Moreover, using Hilbert space methods, we
+construct Carleman's formulae for a (vector-) function u from the Sobolev space
+H^1(D) by its Cauchy data t_i (u) on a subset S on the boundary of the domain D
+and the values of A_i u in D modulo the null-space of the Cauchy problem. Some
+instructive examples for elliptic complexes of operators with constant
+coefficients are considered.
+
+One of the most straightforward, direct and efficient approaches to Image
+Segmentation is Image Thresholding. Multi-level Image Thresholding is an
+essential viewpoint in many image processing and Pattern Recognition based
+real-time applications which can effectively and efficiently classify the
+pixels into various groups denoting multiple regions in an Image. Thresholding
+based Image Segmentation using fuzzy entropy combined with intelligent
+optimization approaches are commonly used direct methods to properly identify
+the thresholds so that they can be used to segment an Image accurately. In this
+paper a novel approach for multi-level image thresholding is proposed using
+Type II Fuzzy sets combined with Adaptive Plant Propagation Algorithm (APPA).
+Obtaining the optimal thresholds for an image by maximizing the entropy is
+extremely tedious and time consuming with increase in the number of thresholds.
+Hence, Adaptive Plant Propagation Algorithm (APPA), a memetic algorithm based
+on plant intelligence, is used for fast and efficient selection of optimal
+thresholds. This fact is reasonably justified by comparing the accuracy of the
+outcomes and computational time consumed by other modern state-of-the-art
+algorithms such as Particle Swarm Optimization (PSO), Gravitational Search
+Algorithm (GSA) and Genetic Algorithm (GA).
+
+State-of-the-art systems for semantic image segmentation use feed-forward
+pipelines with fixed computational costs. Building an image segmentation system
+that works across a range of computational budgets is challenging and
+time-intensive as new architectures must be designed and trained for every
+computational setting. To address this problem we develop a recurrent neural
+network that successively improves prediction quality with each iteration.
+Importantly, the RNN may be deployed across a range of computational budgets by
+merely running the model for a variable number of iterations. We find that this
+architecture is uniquely suited for efficiently segmenting videos. By
+exploiting the segmentation of past frames, the RNN can perform video
+segmentation at similar quality but reduced computational cost compared to
+state-of-the-art image segmentation methods. When applied to static images in
+the PASCAL VOC 2012 and Cityscapes segmentation datasets, the RNN traces out a
+speed-accuracy curve that saturates near the performance of state-of-the-art
+segmentation methods.
+
+In this note we show that there are no real configurations of $d\geq 4$ lines
+in the projective plane such that the associated Kummer covers of order
+$3^{d-1}$ are ball-quotients and there are no configurations of $d\geq 4$ lines
+such that the Kummer covers of order $4^{d-1}$ are ball-quotients. Moreover, we
+show that there exists only one configuration of real lines such that the
+associated Kummer cover of order $5^{d-1}$ is a ball-quotient. In the second
+part we consider the so-called topological $(n_{k})$-configurations and we
+show, using Shnurnikov's inequality, that for $n < 27$ there do not exist
+$(n_{5})$-configurations and and for $n < 41$ there do not exist
+$(n_{6})$-configurations.
+
+Liver lesion segmentation is a difficult yet critical task for medical image
+analysis. Recently, deep learning based image segmentation methods have
+achieved promising performance, which can be divided into three categories: 2D,
+2.5D and 3D, based on the dimensionality of the models. However, 2.5D and 3D
+methods can have very high complexity and 2D methods may not perform
+satisfactorily. To obtain competitive performance with low complexity, in this
+paper, we propose a Feature-fusion Encoder-Decoder Network (FED-Net) based 2D
+segmentation model to tackle the challenging problem of liver lesion
+segmentation from CT images. Our feature fusion method is based on the
+attention mechanism, which fuses high-level features carrying semantic
+information with low-level features having image details. Additionally, to
+compensate for the information loss during the upsampling process, a dense
+upsampling convolution and a residual convolutional structure are proposed. We
+tested our method on the dataset of MICCAI 2017 Liver Tumor Segmentation (LiTS)
+Challenge and achieved competitive results compared with other state-of-the-art
+methods.
+
+In recent work, robust Principal Components Analysis (PCA) has been posed as
+a problem of recovering a low-rank matrix $\mathbf{L}$ and a sparse matrix
+$\mathbf{S}$ from their sum, $\mathbf{M}:= \mathbf{L} + \mathbf{S}$ and a
+provably exact convex optimization solution called PCP has been proposed. This
+work studies the following problem. Suppose that we have partial knowledge
+about the column space of the low rank matrix $\mathbf{L}$. Can we use this
+information to improve the PCP solution, i.e. allow recovery under weaker
+assumptions? We propose here a simple but useful modification of the PCP idea,
+called modified-PCP, that allows us to use this knowledge. We derive its
+correctness result which shows that, when the available subspace knowledge is
+accurate, modified-PCP indeed requires significantly weaker incoherence
+assumptions than PCP. Extensive simulations are also used to illustrate this.
+Comparisons with PCP and other existing work are shown for a stylized real
+application as well. Finally, we explain how this problem naturally occurs in
+many applications involving time series data, i.e. in what is called the online
+or recursive robust PCA problem. A corollary for this case is also given.
+
+Most of the semantic segmentation approaches have been developed for single
+image segmentation, and hence, video sequences are currently segmented by
+processing each frame of the video sequence separately. The disadvantage of
+this is that temporal image information is not considered, which improves the
+performance of the segmentation approach. One possibility to include temporal
+information is to use recurrent neural networks. However, there are only a few
+approaches using recurrent networks for video segmentation so far. These
+approaches extend the encoder-decoder network architecture of well-known
+segmentation approaches and place convolutional LSTM layers between encoder and
+decoder. However, in this paper it is shown that this position is not optimal,
+and that other positions in the network exhibit better performance. Nowadays,
+state-of-the-art segmentation approaches rarely use the classical
+encoder-decoder structure, but use multi-branch architectures. These
+architectures are more complex, and hence, it is more difficult to place the
+recurrent units at a proper position. In this work, the multi-branch
+architectures are extended by convolutional LSTM layers at different positions
+and evaluated on two different datasets in order to find the best one. It
+turned out that the proposed approach outperforms the pure CNN-based approach
+for up to 1.6 percent.
+
+Automatic cell image segmentation methods in connectomics produce merge and
+split errors, which require correction through proofreading. Previous research
+has identified the visual search for these errors as the bottleneck in
+interactive proofreading. To aid error correction, we develop two classifiers
+that automatically recommend candidate merges and splits to the user. These
+classifiers use a convolutional neural network (CNN) that has been trained with
+errors in automatic segmentations against expert-labeled ground truth. Our
+classifiers detect potentially-erroneous regions by considering a large context
+region around a segmentation boundary. Corrections can then be performed by a
+user with yes/no decisions, which reduces variation of information 7.5x faster
+than previous proofreading methods. We also present a fully-automatic mode that
+uses a probability threshold to make merge/split decisions. Extensive
+experiments using the automatic approach and comparing performance of novice
+and expert users demonstrate that our method performs favorably against
+state-of-the-art proofreading methods on different connectomics datasets.
+
+Citrus segmentation is a key step of automatic citrus picking. While most
+current image segmentation approaches achieve good segmentation results by
+pixel-wise segmentation, these supervised learning-based methods require a
+large amount of annotated data, and do not consider the continuous temporal
+changes of citrus position in real-world applications. In this paper, we first
+train a simple CNN with a small number of labelled citrus images in a
+supervised manner, which can roughly predict the citrus location from each
+frame. Then, we extend a state-of-the-art unsupervised learning approach to
+pre-learn the citrus's potential movements between frames from unlabelled
+citrus's videos. To take advantages of both networks, we employ the multimodal
+transformer to combine supervised learned static information and unsupervised
+learned movement information. The experimental results show that combing both
+network allows the prediction accuracy reached at 88.3$\%$ IOU and 93.6$\%$
+precision, outperforming the original supervised baseline 1.2$\%$ and 2.4$\%$.
+Compared with most of the existing citrus segmentation methods, our method uses
+a small amount of supervised data and a large number of unsupervised data,
+while learning the pixel level location information and the temporal
+information of citrus changes to enhance the segmentation effect.
+
+We numerically demonstrate the formation of carrier field shocks in various
+dispersive media for a wide variety of input conditions using two different
+electric field propagation models. In addition, an investigation of the impact
+of numerous physical effects on carrier wave shock is performed. It is shown
+that in many cases a field shock is essentially unavoidable and therefore
+extremely important in the propagation of intense long wavelength pulses in
+weakly dispersive nonlinear media such as noble gases, air, and single-crystal
+diamond. The results presented here are expected to have a significant impact
+in the field of ultrashort nonlinear optics, attosecond pulse generation, and
+wavepacket synthesis where the use of mid-IR wavelengths is becoming
+increasingly more important.
+
+Hilbert initiated the standpoint in foundations of mathematics. From this
+standpoint, we allow only a finite number of repetitions of elementary
+operations when we construct objects and morphisms. When we start from a subset
+of a Euclidean space. Then we assume that any element of the line has only a
+finite number of connected components. We call the set tame if the assumption
+is satisfied, and define a tame morphism in the same way.
+  In this paper we will show that a tame topological manifold is carried by a
+tame homeomorphism to the interior of a compact piecewise linear manifolds
+possibly with boundary and such a piecewise linear manifold possibly with
+boundary is unique up to piecewise linear homeomorphisms in the sense that if
+two manifolds are such PL manifolds possibly with boundary then they are the
+same as piecewise linear manifolds. We modify this to Theorem 2 so that
+argument of model theory works, and we prove it. We also consider the
+differentiable case.
+
+The success of deep learning heavily depends on the availability of large
+labeled training sets. However, it is hard to get large labeled datasets in
+medical image domain because of the strict privacy concern and costly labeling
+efforts. Contrastive learning, an unsupervised learning technique, has been
+proved powerful in learning image-level representations from unlabeled data.
+The learned encoder can then be transferred or fine-tuned to improve the
+performance of downstream tasks with limited labels. A critical step in
+contrastive learning is the generation of contrastive data pairs, which is
+relatively simple for natural image classification but quite challenging for
+medical image segmentation due to the existence of the same tissue or organ
+across the dataset. As a result, when applied to medical image segmentation,
+most state-of-the-art contrastive learning frameworks inevitably introduce a
+lot of false-negative pairs and result in degraded segmentation quality. To
+address this issue, we propose a novel positional contrastive learning (PCL)
+framework to generate contrastive data pairs by leveraging the position
+information in volumetric medical images. Experimental results on CT and MRI
+datasets demonstrate that the proposed PCL method can substantially improve the
+segmentation performance compared to existing methods in both semi-supervised
+setting and transfer learning setting.
+
+Yes, it can. Data augmentation is perhaps the oldest preprocessing step in
+computer vision literature. Almost every computer vision model trained on
+imaging data uses some form of augmentation. In this paper, we use the
+inter-vertebral disk segmentation task alongside a deep residual U-Net as the
+learning model, to explore the effectiveness of augmentation. In the extreme,
+we observed that a model trained on patches extracted from just one scan, with
+each patch augmented 50 times; achieved a Dice score of 0.73 in a validation
+set of 40 cases. Qualitative evaluation indicated a clinically usable
+segmentation algorithm, which appropriately segments regions of interest,
+alongside limited false positive specks. When the initial patches are extracted
+from nine scans the average Dice coefficient jumps to 0.86 and most of the
+false positives disappear. While this still falls short of state-of-the-art
+deep learning based segmentation of discs reported in literature, qualitative
+examination reveals that it does yield segmentation, which can be amended by
+expert clinicians with minimal effort to generate additional data for training
+improved deep models. Extreme augmentation of training data, should thus be
+construed as a strategy for training deep learning based algorithms, when very
+little manually annotated data is available to work with. Models trained with
+extreme augmentation can then be used to accelerate the generation of manually
+labelled data. Hence, we show that extreme augmentation can be a valuable tool
+in addressing scaling up small imaging data sets to address medical image
+segmentation tasks.
+
+The middle-levels graph $M_k$ ($0<k\in\mathbb{Z}$) has a dihedral quotient
+pseudograph $R_k$ whose vertices are the $k$-edge ordered trees $T$, each $T$
+encoded as a $(2k+1)$-string $F(T)$ formed via $\rightarrow$DFS by: {\bf(i)}
+($\leftarrow$BFS-assigned) Kierstead-Trotter lexical colors $0,\ldots,k$ for
+the descending nodes; {\bf(ii)} asterisks $*$ for the $k$ ascending edges. Two
+ways of corresponding a restricted-growth $k$-string $\alpha$ to each $T$
+exist, namely one Stanley's way and a novel way that assigns $F(T)$ to $\alpha$
+via nested substring-swaps. These swaps permit to sort $V(R_k)$ as an ordered
+tree that allows a lexical visualization of $M_k$ as well as the Hamilton
+cycles of $M_k$ constructed by P. Gregor, T. M\"utze and J. Nummenpalo.
+
+Image segmentation is the initial step for every image analysis task. A large
+variety of segmentation algorithm has been proposed in the literature during
+several decades with some mixed success. Among them, the fuzzy energy based
+active contour models get attention to the researchers during last decade which
+results in development of various methods. A good segmentation algorithm should
+perform well in a large number of images containing noise, blur, low contrast,
+region in-homogeneity, etc. However, the performances of the most of the
+existing fuzzy energy based active contour models have been evaluated typically
+on the limited number of images. In this article, our aim is to review the
+existing fuzzy active contour models from the theoretical point of view and
+also evaluate them experimentally on a large set of images under the various
+conditions. The analysis under a large variety of images provides objective
+insight into the strengths and weaknesses of various fuzzy active contour
+models. Finally, we discuss several issues and future research direction on
+this particular topic.
+
+This paper presents the experimental study revealing weaker performance of
+the automatic iris recognition methods for cataract-affected eyes when compared
+to healthy eyes. There is little research on the topic, mostly incorporating
+scarce databases that are often deficient in images representing more than one
+illness. We built our own database, acquiring 1288 eye images of 37 patients of
+the Medical University of Warsaw. Those images represent several common ocular
+diseases, such as cataract, along with less ordinary conditions, such as iris
+pattern alterations derived from illness or eye trauma. Images were captured in
+near-infrared light (used in biometrics) and for selected cases also in visible
+light (used in ophthalmological diagnosis). Since cataract is a disorder that
+is most populated by samples in the database, in this paper we focus solely on
+this illness. To assess the extent of the performance deterioration we use
+three iris recognition methodologies (commercial and academic solutions) to
+calculate genuine match scores for healthy eyes and those influenced by
+cataract. Results show a significant degradation in iris recognition
+reliability manifesting by worsening the genuine scores in all three matchers
+used in this study (12% of genuine score increase for an academic matcher, up
+to 175% of genuine score increase obtained for an example commercial matcher).
+This increase in genuine scores affected the final false non-match rate in two
+matchers. To our best knowledge this is the only study of such kind that
+employs more than one iris matcher, and analyzes the iris image segmentation as
+a potential source of decreased reliability.
+
+Grebinski and Kucherov (1998) and Alon et al. (2004-2005) study the problem
+of learning a hidden graph for some especial cases, such as hamiltonian cycle,
+cliques, stars, and matchings. This problem is motivated by problems in
+chemical reactions, molecular biology and genome sequencing.
+  In this paper, we present a generalization of this problem. Precisely, we
+consider a graph G and a subgraph H of G and we assume that G contains exactly
+one defective subgraph isomorphic to H. The goal is to find the defective
+subgraph by testing whether an induced subgraph contains an edge of the
+defective subgraph, with the minimum number of tests. We present an upper bound
+for the number of tests to find the defective subgraph by using the symmetric
+and high probability variation of Lov\'asz Local Lemma.
+
+In this paper we propose a CNN architecture for semantic image segmentation.
+We introduce a new 'bilateral inception' module that can be inserted in
+existing CNN architectures and performs bilateral filtering, at multiple
+feature-scales, between superpixels in an image. The feature spaces for
+bilateral filtering and other parameters of the module are learned end-to-end
+using standard backpropagation techniques. The bilateral inception module
+addresses two issues that arise with general CNN segmentation architectures.
+First, this module propagates information between (super) pixels while
+respecting image edges, thus using the structured information of the problem
+for improved results. Second, the layer recovers a full resolution segmentation
+result from the lower resolution solution of a CNN. In the experiments, we
+modify several existing CNN architectures by inserting our inception module
+between the last CNN (1x1 convolution) layers. Empirical results on three
+different datasets show reliable improvements not only in comparison to the
+baseline networks, but also in comparison to several dense-pixel prediction
+techniques such as CRFs, while being competitive in time.

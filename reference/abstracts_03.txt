@@ -1,0 +1,302 @@
+The Jaccard index, also referred to as the intersection-over-union score, is
+commonly employed in the evaluation of image segmentation results given its
+perceptual qualities, scale invariance - which lends appropriate relevance to
+small objects, and appropriate counting of false negatives, in comparison to
+per-pixel losses. We present a method for direct optimization of the mean
+intersection-over-union loss in neural networks, in the context of semantic
+image segmentation, based on the convex Lov\'asz extension of submodular
+losses. The loss is shown to perform better with respect to the Jaccard index
+measure than the traditionally used cross-entropy loss. We show quantitative
+and qualitative differences between optimizing the Jaccard index per image
+versus optimizing the Jaccard index taken over an entire dataset. We evaluate
+the impact of our method in a semantic segmentation pipeline and show
+substantially improved intersection-over-union segmentation scores on the
+Pascal VOC and Cityscapes datasets using state-of-the-art deep learning
+segmentation architectures.
+
+Image segmentation is a popular area of research in computer vision that has
+many applications in automated image processing. A recent technique called
+piecewise flat embeddings (PFE) has been proposed for use in image
+segmentation; PFE transforms image pixel data into a lower dimensional
+representation where similar pixels are pulled close together and dissimilar
+pixels are pushed apart. This technique has shown promising results, but its
+original formulation is not computationally feasible for large images. We
+propose two improvements to the algorithm for computing PFE: first, we
+reformulate portions of the algorithm to enable various linear algebra
+operations to be performed in parallel; second, we propose utilizing an
+iterative linear solver (preconditioned conjugate gradient) to quickly solve a
+linear least-squares problem that occurs in the inner loop of a nested
+iteration. With these two computational improvements, we show on a publicly
+available image database that PFE can be sped up by an order of magnitude
+without sacrificing segmentation performance. Our results make this technique
+more practical for use on large data sets, not only for image segmentation, but
+for general data clustering problems.
+
+Generative adversarial networks (GANs) have shown great success in
+applications such as image generation and inpainting. However, they typically
+require large datasets, which are often not available, especially in the
+context of prediction tasks such as image segmentation that require labels.
+Therefore, methods such as the CycleGAN use more easily available unlabelled
+data, but do not offer a way to leverage additional labelled data for improved
+performance. To address this shortcoming, we show how to factorise the joint
+data distribution into a set of lower-dimensional distributions along with
+their dependencies. This allows splitting the discriminator in a GAN into
+multiple "sub-discriminators" that can be independently trained from incomplete
+observations. Their outputs can be combined to estimate the density ratio
+between the joint real and the generator distribution, which enables training
+generators as in the original GAN framework. We apply our method to image
+generation, image segmentation and audio source separation, and obtain improved
+performance over a standard GAN when additional incomplete training examples
+are available. For the Cityscapes segmentation task in particular, our method
+also improves accuracy by an absolute 14.9% over CycleGAN while using only 25
+additional paired examples.
+
+Few-shot semantic segmentation (FSS) has great potential for medical imaging
+applications. Most of the existing FSS techniques require abundant annotated
+semantic classes for training. However, these methods may not be applicable for
+medical images due to the lack of annotations. To address this problem we make
+several contributions: (1) A novel self-supervised FSS framework for medical
+images in order to eliminate the requirement for annotations during training.
+Additionally, superpixel-based pseudo-labels are generated to provide
+supervision; (2) An adaptive local prototype pooling module plugged into
+prototypical networks, to solve the common challenging foreground-background
+imbalance problem in medical image segmentation; (3) We demonstrate the general
+applicability of the proposed approach for medical images using three different
+tasks: abdominal organ segmentation for CT and MRI, as well as cardiac
+segmentation for MRI. Our results show that, for medical image segmentation,
+the proposed method outperforms conventional FSS methods which require manual
+annotations for training.
+
+For a sound field observed on a sensor array, compressive sensing (CS)
+reconstructs the direction-of-arrival (DOA) of multiple sources using a
+sparsity constraint. The DOA estimation is posed as an underdetermined problem
+by expressing the acoustic pressure at each sensor as a phase-lagged
+superposition of source amplitudes at all hypothetical DOAs. Regularizing with
+an $\ell_1$-norm constraint renders the problem solvable with convex
+optimization, and promoting sparsity gives high-resolution DOA maps. Here, the
+sparse source distribution is derived using maximum a posteriori (MAP)
+estimates for both single and multiple snapshots. CS does not require inversion
+of the data covariance matrix and thus works well even for a single snapshot
+where it gives higher resolution than conventional beamforming. For multiple
+snapshots, CS outperforms conventional high-resolution methods, even with
+coherent arrivals and at low signal-to-noise ratio. The superior resolution of
+CS is demonstrated with vertical array data from the SWellEx96 experiment for
+coherent multi-paths.
+
+The photoelectric effect induced by blackbody radiation could be a mechanism
+to harvest ambient thermal energy at a uniform temperature. Here, I describe
+(without going too much into mathematical details) the theoretical model I
+developed starting from 2010 to study that phenomenon, and I summarize the
+results of the numerical simulations. Simulations tell us that the process must
+be there. Moreover, at least two experimental tests have been performed in the
+past years that seem to corroborate, although not definitely, the alleged
+functioning of the proposed mechanism. Unfortunately, at present, the
+obtainable power density is extremely low and inadequate for immediate
+practical applications.
+
+Arbitrary style transfer is the task of synthesis of an image that has never
+been seen before, using two given images: content image and style image. The
+content image forms the structure, the basic geometric lines and shapes of the
+resulting image, while the style image sets the color and texture of the
+result. The word "arbitrary" in this context means the absence of any one
+pre-learned style. So, for example, convolutional neural networks capable of
+transferring a new style only after training or retraining on a new amount of
+data are not con-sidered to solve such a problem, while networks based on the
+attention mech-anism that are capable of performing such a transformation
+without retraining - yes. An original image can be, for example, a photograph,
+and a style image can be a painting of a famous artist. The resulting image in
+this case will be the scene depicted in the original photograph, made in the
+stylie of this picture. Recent arbitrary style transfer algorithms make it
+possible to achieve good re-sults in this task, however, in processing portrait
+images of people, the result of such algorithms is either unacceptable due to
+excessive distortion of facial features, or weakly expressed, not bearing the
+characteristic features of a style image. In this paper, we consider an
+approach to solving this problem using the combined architecture of deep neural
+networks with a attention mechanism that transfers style based on the contents
+of a particular image segment: with a clear predominance of style over the form
+for the background part of the im-age, and with the prevalence of content over
+the form in the image part con-taining directly the image of a person.
+
+At present, adversarial attacks are designed in a task-specific fashion.
+However, for downstream computer vision tasks such as image captioning, image
+segmentation etc., the current deep learning systems use an image classifier
+like VGG16, ResNet50, Inception-v3 etc. as a feature extractor. Keeping this in
+mind, we propose Mimic and Fool, a task agnostic adversarial attack. Given a
+feature extractor, the proposed attack finds an adversarial image which can
+mimic the image feature of the original image. This ensures that the two images
+give the same (or similar) output regardless of the task. We randomly select
+1000 MSCOCO validation images for experimentation. We perform experiments on
+two image captioning models, Show and Tell, Show Attend and Tell and one VQA
+model, namely, end-to-end neural module network (N2NMN). The proposed attack
+achieves success rate of 74.0%, 81.0% and 87.1% for Show and Tell, Show Attend
+and Tell and N2NMN respectively. We also propose a slight modification to our
+attack to generate natural-looking adversarial images. In addition, we also
+show the applicability of the proposed attack for invertible architecture.
+Since Mimic and Fool only requires information about the feature extractor of
+the model, it can be considered as a gray-box attack.
+
+In [Bianco, L., Giuseppe C., and P. Reverberi. 2001. "A network based model
+for traffic sensor location with implications on O/D matrix estimates".
+Transportation Science 35(1):50-60.], the authors present the Sensor Location
+Problem: that of locating the minimum number of traffic sensors at
+intersections of a road network such that the traffic flow on the entire
+network can be determined. They offer a necessary and sufficient condition on
+the set of monitored nodes in order for the flow everywhere to be determined.
+In this paper, we present a counterexample that demonstrates that the condition
+is not actually sufficient (though it is still necessary). We present a
+stronger necessary condition for flow calculability, and show that it is a
+sufficient condition in a large class of graphs in which a particular subgraph
+is a tree. Many typical road networks are included in this category, and we
+show how our condition can be used to inform traffic sensor placement.
+
+Automatic parsing of anatomical objects in X-ray images is critical to many
+clinical applications in particular towards image-guided invention and workflow
+automation. Existing deep network models require a large amount of labeled
+data. However, obtaining accurate pixel-wise labeling in X-ray images relies
+heavily on skilled clinicians due to the large overlaps of anatomy and the
+complex texture patterns. On the other hand, organs in 3D CT scans preserve
+clearer structures as well as sharper boundaries and thus can be easily
+delineated. In this paper, we propose a novel model framework for learning
+automatic X-ray image parsing from labeled CT scans. Specifically, a Dense
+Image-to-Image network (DI2I) for multi-organ segmentation is first trained on
+X-ray like Digitally Reconstructed Radiographs (DRRs) rendered from 3D CT
+volumes. Then we introduce a Task Driven Generative Adversarial Network
+(TD-GAN) architecture to achieve simultaneous style transfer and parsing for
+unseen real X-ray images. TD-GAN consists of a modified cycle-GAN substructure
+for pixel-to-pixel translation between DRRs and X-ray images and an added
+module leveraging the pre-trained DI2I to enforce segmentation consistency. The
+TD-GAN framework is general and can be easily adapted to other learning tasks.
+In the numerical experiments, we validate the proposed model on 815 DRRs and
+153 topograms. While the vanilla DI2I without any adaptation fails completely
+on segmenting the topograms, the proposed model does not require any topogram
+labels and is able to provide a promising average dice of 85% which achieves
+the same level accuracy of supervised training (88%).
+
+We present a method for segmenting neuron membranes in 2D electron microscopy
+imagery. This segmentation task has been a bottleneck to reconstruction efforts
+of the brain's synaptic circuits. One common problem is the misclassification
+of blurry membrane fragments as cell interior, which leads to merging of two
+adjacent neuron sections into one via the blurry membrane region. Human
+annotators can easily avoid such errors by implicitly performing gap
+completion, taking into account the continuity of membranes.
+  Drawing inspiration from these human strategies, we formulate the
+segmentation task as an edge labeling problem on a graph with local topological
+constraints. We derive an integer linear program (ILP) that enforces membrane
+continuity, i.e. the absence of gaps. The cost function of the ILP is the
+pixel-wise deviation of the segmentation from a priori membrane probabilities
+derived from the data.
+  Based on membrane probability maps obtained using random forest classifiers
+and convolutional neural networks, our method improves the neuron boundary
+segmentation accuracy compared to a variety of standard segmentation
+approaches. Our method successfully performs gap completion and leads to fewer
+topological errors. The method could potentially also be incorporated into
+other image segmentation pipelines with known topological constraints.
+
+Despite the tremendous success of deep neural networks in medical image
+segmentation, they typically require a large amount of costly, expert-level
+annotated data. Few-shot segmentation approaches address this issue by learning
+to transfer knowledge from limited quantities of labeled examples.
+Incorporating appropriate prior knowledge is critical in designing
+high-performance few-shot segmentation algorithms. Since strong spatial priors
+exist in many medical imaging modalities, we propose a prototype-based method
+-- namely, the location-sensitive local prototype network -- that leverages
+spatial priors to perform few-shot medical image segmentation. Our approach
+divides the difficult problem of segmenting the entire image with global
+prototypes into easily solvable subproblems of local region segmentation with
+local prototypes. For organ segmentation experiments on the VISCERAL CT image
+dataset, our method outperforms the state-of-the-art approaches by 10% in the
+mean Dice coefficient. Extensive ablation studies demonstrate the substantial
+benefits of incorporating spatial information and confirm the effectiveness of
+our approach.
+
+We generalize a graph-based multiclass semi-supervised classification
+technique based on diffuse interface methods to multilayer graphs. Besides the
+treatment of various applications with an inherent multilayer structure, we
+present a very flexible approach that interprets high-dimensional data in a
+low-dimensional multilayer graph representation. Highly efficient numerical
+methods involving the spectral decomposition of the corresponding differential
+graph operators as well as fast matrix-vector products based on the
+nonequispaced fast Fourier transform (NFFT) enable the rapid treatment of large
+and high-dimensional data sets. We perform various numerical tests putting a
+special focus on image segmentation. In particular, we test the performance of
+our method on data sets with up to 10 million nodes per layer as well as up to
+104 dimensions resulting in graphs with up to 52 layers. While all presented
+numerical experiments can be run on an average laptop computer, the linear
+dependence per iteration step of the runtime on the network size in all stages
+of our algorithm makes it scalable to even larger and higher-dimensional
+problems.
+
+The search for neutrinoless double-beta decay (0{\nu}{\beta}{\beta}) requires
+extremely low background and a good understanding of their sources and their
+influence on the rate in the region of parameter space relevant to the
+0{\nu}{\beta}{\beta} signal. We report on studies of various {\beta}- and
+{\gamma}-backgrounds in the liquid- xenon-based EXO-200 0{\nu}{\beta}{\beta}
+experiment. With this work we try to better understand the location and
+strength of specific background sources and compare the conclusions to
+radioassay results taken before and during detector construction. Finally, we
+discuss the implications of these studies for EXO-200 as well as for the
+next-generation, tonne-scale nEXO detector.
+
+We desgin a novel fully convolutional network architecture for shapes,
+denoted by Shape Fully Convolutional Networks (SFCN). 3D shapes are represented
+as graph structures in the SFCN architecture, based on novel graph convolution
+and pooling operations, which are similar to convolution and pooling operations
+used on images. Meanwhile, to build our SFCN architecture in the original image
+segmentation fully convolutional network (FCN) architecture, we also design and
+implement a generating operation} with bridging function. This ensures that the
+convolution and pooling operation we have designed can be successfully applied
+in the original FCN architecture. In this paper, we also present a new shape
+segmentation approach based on SFCN. Furthermore, we allow more general and
+challenging input, such as mixed datasets of different categories of shapes}
+which can prove the ability of our generalisation. In our approach, SFCNs are
+trained triangles-to-triangles by using three low-level geometric features as
+input. Finally, the feature voting-based multi-label graph cuts is adopted to
+optimise the segmentation results obtained by SFCN prediction. The experiment
+results show that our method can effectively learn and predict mixed shape
+datasets of either similar or different characteristics, and achieve excellent
+segmentation results.
+
+We generalize Ebert's Hat Problem for three persons and three colors. All
+players guess simultaneously the color of their own hat observing only the hat
+colors of the other players. It is also allowed for each player to pass: no
+color is guessed. The team wins if at least one player guesses his or her hat
+color correct and none of the players has an incorrect guess. This paper
+studies Ebert's hat problem, where the probabilities of the colors may be
+different (asymmetric case). Our goal is to maximize the probability of winning
+the game and to describe winning strategies. In this paper we use the notion of
+an adequate set. The construction of adequate sets is independent of underlying
+probabilities and we can use this fact in the analysis of the asymmetric case.
+Another point of interest is the fact that computational complexity using
+adequate sets is much less than using standard methods.
+
+This paper proposes a deep learning architecture that attains statistically
+significant improvements over traditional algorithms in Poisson image denoising
+espically when the noise is strong. Poisson noise commonly occurs in low-light
+and photon- limited settings, where the noise can be most accurately modeled by
+the Poission distribution. Poisson noise traditionally prevails only in
+specific fields such as astronomical imaging. However, with the booming market
+of surveillance cameras, which commonly operate in low-light environments, or
+mobile phones, which produce noisy night scene pictures due to lower-grade
+sensors, the necessity for an advanced Poisson image denoising algorithm has
+increased. Deep learning has achieved amazing breakthroughs in other imaging
+problems, such image segmentation and recognition, and this paper proposes a
+deep learning denoising network that outperforms traditional algorithms in
+Poisson denoising especially when the noise is strong. The architecture
+incorporates a hybrid of convolutional and deconvolutional layers along with
+symmetric connections. The denoising network achieved statistically significant
+0.38dB, 0.68dB, and 1.04dB average PSNR gains over benchmark traditional
+algorithms in experiments with image peak values 4, 2, and 1. The denoising
+network can also operate with shorter computational time while still
+outperforming the benchmark algorithm by tuning the reconstruction stride
+sizes.
+
+The U(1) gauge theory on a space with Lie type noncommutativity is
+constructed. The construction is based on the group of translation in Fourier
+space, which in contrast to space itself is commutative. In analogy with
+lattice gauge theory, the object playing the role of flux of field strength per
+plaquette, as well as the action, are constructed. It is observed that the
+theory, in comparison with ordinary U(1) gauge theory, has an extra gauge field
+component. This phenomena is reminiscent of similar ones in formulation of
+SU(N) gauge theory in space with canonical noncommutativity, and also
+appearance of gauge field component in discrete direction of Connes'
+construction of the Standard Model.

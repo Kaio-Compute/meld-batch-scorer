@@ -1,0 +1,301 @@
+Federated learning allows distributed medical institutions to collaboratively
+learn a shared prediction model with privacy protection. While at clinical
+deployment, the models trained in federated learning can still suffer from
+performance drop when applied to completely unseen hospitals outside the
+federation. In this paper, we point out and solve a novel problem setting of
+federated domain generalization (FedDG), which aims to learn a federated model
+from multiple distributed source domains such that it can directly generalize
+to unseen target domains. We present a novel approach, named as Episodic
+Learning in Continuous Frequency Space (ELCFS), for this problem by enabling
+each client to exploit multi-source data distributions under the challenging
+constraint of data decentralization. Our approach transmits the distribution
+information across clients in a privacy-protecting way through an effective
+continuous frequency space interpolation mechanism. With the transferred
+multi-source distributions, we further carefully design a boundary-oriented
+episodic learning paradigm to expose the local learning to domain distribution
+shifts and particularly meet the challenges of model generalization in medical
+image segmentation scenario. The effectiveness of our method is demonstrated
+with superior performance over state-of-the-arts and in-depth ablation
+experiments on two medical image segmentation tasks. The code is available at
+"https://github.com/liuquande/FedDG-ELCFS".
+
+We develop a system for measurements of power spectra of transmitted light
+intensity fluctuations, in which the extraneous noise, including shot noise, is
+reduced. In essence, we just apply light, measure the power of the transmitted
+light and derive its power spectrum. We use this to observe the spontaneous
+noise spectra of photon atom interactions. Applying light with frequency
+modulation, we can also observe the spontaneous noise reflecting the coherence
+between the hyperfine levels in the excited state. There are two in novel
+components in the measurement system, the noise reduction scheme and the
+stabilization of the laser system. The noise reduction mechanism can be used to
+reduce the shot noise contribution to arbitrarily low levels through averaging,
+in principle. This is combined with differential detection to keep unwanted
+noise at low levels. The laser system is stabilized to obtain spectral width
+below 1\,kHz without high frequency ($\gtrsim10\,$MHz) noise. These methods are
+described systematically and the performance of the asurement system is
+examined through experimental results.
+
+Classical supervised methods commonly used often suffer from the requirement
+of an abudant number of training samples and are unable to generalize on unseen
+datasets. As a result, the broader application of any trained model is very
+limited in clinical settings. However, few-shot approaches can minimize the
+need for enormous reliable ground truth labels that are both labor intensive
+and expensive. To this end, we propose to exploit an optimization-based
+implicit model agnostic meta-learning {iMAML} algorithm in a few-shot setting
+for medical image segmentation. Our approach can leverage the learned weights
+from a diverse set of training samples and can be deployed on a new unseen
+dataset. We show that unlike classical few-shot learning approaches, our method
+has improved generalization capability. To our knowledge, this is the first
+work that exploits iMAML for medical image segmentation. Our quantitative
+results on publicly available skin and polyp datasets show that the proposed
+method outperforms the naive supervised baseline model and two recent few-shot
+segmentation approaches by large margins.
+
+Deep learning has been widely accepted as a promising solution for medical
+image segmentation, given a sufficiently large representative dataset of images
+with corresponding annotations. With ever increasing amounts of annotated
+medical datasets, it is infeasible to train a learning method always with all
+data from scratch. This is also doomed to hit computational limits, e.g.,
+memory or runtime feasible for training. Incremental learning can be a
+potential solution, where new information (images or anatomy) is introduced
+iteratively. Nevertheless, for the preservation of the collective information,
+it is essential to keep some "important" (i.e. representative) images and
+annotations from the past, while adding new information. In this paper, we
+introduce a framework for applying incremental learning for segmentation and
+propose novel methods for selecting representative data therein. We
+comparatively evaluate our methods in different scenarios using MR images and
+validate the increased learning capacity with using our methods.
+
+Automated segmentation in medical image analysis is a challenging task that
+requires a large amount of manually labeled data. However, most existing
+learning-based approaches usually suffer from limited manually annotated
+medical data, which poses a major practical problem for accurate and robust
+medical image segmentation. In addition, most existing semi-supervised
+approaches are usually not robust compared with the supervised counterparts,
+and also lack explicit modeling of geometric structure and semantic
+information, both of which limit the segmentation accuracy. In this work, we
+present SimCVD, a simple contrastive distillation framework that significantly
+advances state-of-the-art voxel-wise representation learning. We first describe
+an unsupervised training strategy, which takes two views of an input volume and
+predicts their signed distance maps of object boundaries in a contrastive
+objective, with only two independent dropout as mask. This simple approach
+works surprisingly well, performing on the same level as previous fully
+supervised methods with much less labeled data. We hypothesize that dropout can
+be viewed as a minimal form of data augmentation and makes the network robust
+to representation collapse. Then, we propose to perform structural distillation
+by distilling pair-wise similarities. We evaluate SimCVD on two popular
+datasets: the Left Atrial Segmentation Challenge (LA) and the NIH pancreas CT
+dataset. The results on the LA dataset demonstrate that, in two types of
+labeled ratios (i.e., 20% and 10%), SimCVD achieves an average Dice score of
+90.85% and 89.03% respectively, a 0.91% and 2.22% improvement compared to
+previous best results. Our method can be trained in an end-to-end fashion,
+showing the promise of utilizing SimCVD as a general framework for downstream
+tasks, such as medical image synthesis and registration.
+
+We propose and demonstrate localized mode coupling as a viable dispersion
+engineering technique for phase-matched resonant four-wave mixing (FWM). We
+demonstrate a dual-cavity resonant structure that employs coupling-induced
+frequency splitting at one of three resonances to compensate for cavity
+dispersion, enabling phase-matching. Coupling strength is controlled by thermal
+tuning of one cavity enabling active control of the resonant
+frequency-matching. In a fabricated silicon microresonator, we show an 8 dB
+enhancement of seeded FWM efficiency over the non-compensated state. The
+measured four-wave mixing has a peak wavelength conversion efficiency of -37.9
+dB across a free spectral range (FSR) of 3.334 THz ($\sim$27 nm). Enabled by
+strong counteraction of dispersion, this FSR is, to our knowledge, the largest
+in silicon to demonstrate FWM to date. This form of mode-coupling-based, active
+dispersion compensation can be beneficial for many FWM-based devices including
+wavelength converters, parametric amplifiers, and widely detuned correlated
+photon-pair sources. Apart from compensating intrinsic dispersion, the proposed
+mechanism can alternatively be utilized in an otherwise dispersionless
+resonator to counteract the detuning effect of self- and cross-phase modulation
+on the pump resonance during FWM, thereby addressing a fundamental issue in the
+performance of light sources such as broadband optical frequency combs.
+
+Deep Convolutional Neural Networks (DCNNs) have recently shown state of the
+art performance in high level vision tasks, such as image classification and
+object detection. This work brings together methods from DCNNs and
+probabilistic graphical models for addressing the task of pixel-level
+classification (also called "semantic image segmentation"). We show that
+responses at the final layer of DCNNs are not sufficiently localized for
+accurate object segmentation. This is due to the very invariance properties
+that make DCNNs good for high level tasks. We overcome this poor localization
+property of deep networks by combining the responses at the final DCNN layer
+with a fully connected Conditional Random Field (CRF). Qualitatively, our
+"DeepLab" system is able to localize segment boundaries at a level of accuracy
+which is beyond previous methods. Quantitatively, our method sets the new
+state-of-art at the PASCAL VOC-2012 semantic image segmentation task, reaching
+71.6% IOU accuracy in the test set. We show how these results can be obtained
+efficiently: Careful network re-purposing and a novel application of the 'hole'
+algorithm from the wavelet community allow dense computation of neural net
+responses at 8 frames per second on a modern GPU.
+
+Query evaluation on probabilistic databases is generally intractable
+(#P-hard). Existing dichotomy results have identified which queries are
+tractable (or safe), and connected them to tractable lineages. In our previous
+work, using different tools, we showed that query evaluation is linear-time on
+probabilistic databases for arbitrary monadic second-order queries, if we bound
+the treewidth of the instance.
+  In this paper, we study limitations and extensions of this result. First, for
+probabilistic query evaluation, we show that MSO tractability cannot extend
+beyond bounded treewidth: there are even FO queries that are hard on any
+efficiently constructible unbounded-treewidth class of graphs. This dichotomy
+relies on recent polynomial bounds on the extraction of planar graphs as
+minors, and implies lower bounds in non-probabilistic settings, for query
+evaluation and match counting in subinstance-closed families. Second, we show
+how to explain our tractability result in terms of lineage: the lineage of MSO
+queries on bounded-treewidth instances can be represented as bounded-treewidth
+circuits, polynomial-size OBDDs, and linear-size d-DNNFs. By contrast, we can
+strengthen the previous dichotomy to lineages, and show that there are even
+UCQs with disequalities that have superpolynomial OBDDs on all
+unbounded-treewidth graph classes; we give a characterization of such queries.
+Last, we show how bounded-treewidth tractability explains the tractability of
+the inversion-free safe queries: we can rewrite their input instances to have
+bounded-treewidth.
+
+Advances in object-centric generative models (OCGMs) have culminated in the
+development of a broad range of methods for unsupervised object segmentation
+and interpretable object-centric scene generation. These methods, however, are
+limited to simulated and real-world datasets with limited visual complexity.
+Moreover, object representations are often inferred using RNNs which do not
+scale well to large images or iterative refinement which avoids imposing an
+unnatural ordering on objects in an image but requires the a priori
+initialisation of a fixed number of object representations. In contrast to
+established paradigms, this work proposes an embedding-based approach in which
+embeddings of pixels are clustered in a differentiable fashion using a
+stochastic, non-parametric stick-breaking process. Similar to iterative
+refinement, this clustering procedure also leads to randomly ordered object
+representations, but without the need of initialising a fixed number of
+clusters a priori. This is used to develop a new model, GENESIS-V2, which can
+infer a variable number of object representations without using RNNs or
+iterative refinement. We show that GENESIS-V2 outperforms previous methods for
+unsupervised image segmentation and object-centric scene generation on
+established synthetic datasets as well as more complex real-world datasets.
+
+Let $\xi$ and $\eta$ be two non--commuting isometries of the hyperbolic
+$3$--space $\mathbb{H}^3$ so that $\Gamma=\langle\xi,\eta\rangle$ is a purely
+loxodromic free Kleinian group. For $\gamma\in\Gamma$ and $z\in\mathbb{H}^3$,
+let $d_{\gamma}z$ denote the distance between $z$ and $\gamma\cdot z$. Let
+$z_1$ and $z_2$ be the mid-points of the shortest geodesic segments connecting
+the axes of $\xi$, $\eta\xi\eta^{-1}$ and $\eta^{-1}\xi\eta$, respectively. In
+this manuscript it is proved that if $d_{\gamma}z_2<1.6068...$ for every
+$\gamma\in\{\eta, \xi^{-1}\eta\xi, \xi\eta\xi^{-1}\}$ and
+$d_{\eta\xi\eta^{-1}}z_2\leq d_{\eta\xi\eta^{-1}}z_1$, then \[
+|\text{trace}^2(\xi)-4|+|\text{trace}(\xi\eta\xi^{-1}\eta^{-1})-2|\geq
+2\sinh^2\left(\tfrac{1}{4}\log\alpha\right) = 1.5937.... \] Above
+$\alpha=24.8692...$ is the unique real root of the polynomial $21 x^4 - 496 x^3
+- 654 x^2 + 24 x + 81$ that is greater than $9$. Also generalisations of this
+inequality for finitely generated purely loxodromic free Kleinian groups are
+conjectured.
+
+Difference-in-differences (DID) is a method to evaluate the effect of a
+treatment. In its basic version, a "control group" is untreated at two dates,
+whereas a "treatment group" becomes fully treated at the second date. However,
+in many applications of the DID method, the treatment rate only increases more
+in the treatment group. In such fuzzy designs, a popular estimator of treatment
+effects is the DID of the outcome divided by the DID of the treatment. We show
+that this ratio identifies a local average treatment effect only if two
+homogeneous treatment effect assumptions are satisfied. We then propose two
+alternative estimands that do not rely on any assumption on treatment effects,
+and that can be used when the treatment rate does not change over time in the
+control group. We prove that the corresponding estimators are asymptotically
+normal. Finally, we use our results to revisit Duflo (2001).
+
+We prove the first positive results concerning boundary value problems in the
+upper half-space of second order parabolic systems only assuming measurability
+and some transversal regularity in the coefficients of the elliptic part. To do
+so, we introduce and develop a first order strategy by means of a parabolic
+Dirac operator at the boundary to obtain, in particular, Green's representation
+for solutions in natural classes involving square functions and non-tangential
+maximal functions, well-posedness results with data in $L^2$-Sobolev spaces
+together with invertibility of layer potentials, and perturbation results. In
+the way, we solve the Kato square root problem for parabolic operators with
+coefficients of the elliptic part depending measurably on all variables. The
+major new challenge, compared to the earlier results by one of us under time
+and transversally independence of the coefficients, is to handle non-local
+half-order derivatives in time which are unavoidable in our situation.
+
+In this paper, we briefly review most of accomplished research in Riemann
+Zeta function and Riemann hypothesis since Riemann's age including Riemann
+hypothesis equivalences as well. We then make use of Robin and Lagarias'
+criteria to prove Riemann hypothesis. The goal is, using Lagarias criterion for
+$n\geq 1$ since Lagarias criterion states that Riemann hypothesis holds if and
+only if the inequality $\sum_{d|n}d\leq H_{n}+\exp(H_{n})\log(H_{n})$ holds for
+all $n\geq 1$. Although, Robin's criterion is used as well. Our approach breaks
+up the set of the natural numbers into three main subsets. The first subset is
+$\{n\in \mathbb{N}| ~ 1\leq n\leq 5040\}$. The second one is $\{n\in
+\mathbb{N}| ~ 5041\leq n\leq 19685\}$ and the third one is $\{n\in \mathbb{N}|
+~ n\geq 19686\}$. In our proof, the third subset for even integers is broken up
+into odd integer class number sets. Then, mathematical arguments are stated for
+each odd integer class number set. Odd integer class number set is introduced
+in this paper. Since the Lagarias criterion holds for the first subset
+regarding computer aided computations, we do prove it using both Lagarias and
+Robin's criteria for the second and third subsets and mathematical arguments
+accompanied by a large volume of computer language programs. It then follows
+that Riemann hypothesis holds as well.
+
+Medical image segmentation plays an essential role in developing
+computer-assisted diagnosis and therapy systems, yet still faces many
+challenges. In the past few years, the popular encoder-decoder architectures
+based on CNNs (e.g., U-Net) have been successfully applied in the task of
+medical image segmentation. However, due to the locality of convolution
+operations, they demonstrate limitations in learning global context and
+long-range spatial relations. Recently, several researchers try to introduce
+transformers to both the encoder and decoder components with promising results,
+but the efficiency requires further improvement due to the high computational
+complexity of transformers. In this paper, we propose LeViT-UNet, which
+integrates a LeViT Transformer module into the U-Net architecture, for fast and
+accurate medical image segmentation. Specifically, we use LeViT as the encoder
+of the LeViT-UNet, which better trades off the accuracy and efficiency of the
+Transformer block. Moreover, multi-scale feature maps from transformer blocks
+and convolutional blocks of LeViT are passed into the decoder via
+skip-connection, which can effectively reuse the spatial information of the
+feature maps. Our experiments indicate that the proposed LeViT-UNet achieves
+better performance comparing to various competing methods on several
+challenging medical image segmentation benchmarks including Synapse and ACDC.
+Code and models will be publicly available at
+https://github.com/apple1986/LeViT_UNet.
+
+Pixel-wise segmentation is one of the most data and annotation hungry tasks
+in our field. Providing representative and accurate annotations is often
+mission-critical especially for challenging medical applications. In this
+paper, we propose a semi-weakly supervised segmentation algorithm to overcome
+this barrier. Our approach is based on a new formulation of deep supervision
+and student-teacher model and allows for easy integration of different
+supervision signals. In contrast to previous work, we show that care has to be
+taken how deep supervision is integrated in lower layers and we present
+multi-label deep supervision as the most important secret ingredient for
+success. With our novel training regime for segmentation that flexibly makes
+use of images that are either fully labeled, marked with bounding boxes, just
+global labels, or not at all, we are able to cut the requirement for expensive
+labels by 94.22% - narrowing the gap to the best fully supervised baseline to
+only 5% mean IoU. Our approach is validated by extensive experiments on retinal
+fluid segmentation and we provide an in-depth analysis of the anticipated
+effect each annotation type can have in boosting segmentation performance.
+
+We investigate weighted Sobolev spaces on metric measure spaces $(X,d,m)$.
+Denoting by $\rho$ the weight function, we compare the space $W^{1,p}(X,d,\rho
+m)$ (which always concides with the closure $H^{1,p}(X,d,\rho m)$ of Lipschitz
+functions) with the weighted Sobolev spaces $W^{1,p}_\rho(X,d,m)$ and
+$H^{1,p}_\rho(X,d,m)$ defined as in the Euclidean theory of weighted Sobolev
+spaces. Under mild assumptions on the metric measure structure and on the
+weight we show that $W^{1,p}(X,d,\rho m)=H^{1,p}_\rho(X,d, m)$. We also adapt
+results by Muckenhoupt and recent work by Zhikov to the metric measure setting,
+considering appropriate conditions on $\rho$ that ensure the equality
+$W^{1,p}_\rho(X,d,m)=H^{1,p}_\rho(X,d,m)$.
+
+In this paper we study the relative Chow and $K$-stability of toric manifolds
+in the toric sense. First, we give a criterion for relative $K$-stability and
+instability of toric Fano manifolds in the toric sense. The reduction of
+relative Chow stability on toric manifolds will be investigated using the
+Hibert-Mumford criterion in two ways. One is to consider the maximal torus
+action and its weight polytope. We obtain a reduction by the strategy of Ono
+[Ono13], which fits into the relative GIT stability detected by Sz\'ekelyhidi.
+The other way relies on $\mathbb{C}^*$-actions and Chow weights associated to
+toric degenerations following Donaldson and Ross-Thomas [D02, RT07]. As
+applications of our main theorem, we partially determine the relative
+$K$-stability of toric Fano threefolds and present counter-examples which are
+relatively $K$-stable in the toric sense but which are asymptotically
+relatively Chow unstable. In the end, we explain the erroneous parts of the
+published version of this article (corresponding to Sections 1-5), which
+provides some inconclusive results for relative $K$-stability in Table 6.

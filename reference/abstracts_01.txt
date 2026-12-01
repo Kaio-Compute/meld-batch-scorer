@@ -1,0 +1,310 @@
+The height of a piecewise-testable language $L$ is the maximum length of the
+words needed to define $L$ by excluding and requiring given subwords. The
+height of $L$ is an important descriptive complexity measure that has not yet
+been investigated in a systematic way. This article develops a series of new
+techniques for bounding the height of finite languages and of languages
+obtained by taking closures by subwords, superwords and related operations.
+  As an application of these results, we show that
+$\mathsf{FO}^2(A^*,\sqsubseteq)$, the two-variable fragment of the first-order
+logic of sequences with the subword ordering, can only express
+piecewise-testable properties and has elementary complexity.
+
+In biological cells and novel diagnostic devices biochemical receptors need
+to be sensitive to extremely small concentration changes of signaling
+molecules. The accuracy of such molecular signaling is ultimately limited by
+the counting noise imposed by the thermal diffusion of molecules. Many
+macromolecules and organelles transiently bind to molecular motors and are then
+actively transported. We here show that a random albeit directed delivery of
+signaling molecules to within a typical diffusion distance to the receptor
+reduces the correlation time of the counting noise, effecting an improved
+sensing precision. The conditions for this active focusing are indeed
+compatible with observations in living cells. Our results are relevant for a
+better understanding of molecular cellular signaling and the design of novel
+diagnostic devices.
+
+Most progress in semantic segmentation reports on daytime images taken under
+favorable illumination conditions. We instead address the problem of semantic
+segmentation of nighttime images and improve the state-of-the-art, by adapting
+daytime models to nighttime without using nighttime annotations. Moreover, we
+design a new evaluation framework to address the substantial uncertainty of
+semantics in nighttime images. Our central contributions are: 1) a curriculum
+framework to gradually adapt semantic segmentation models from day to night via
+labeled synthetic images and unlabeled real images, both for progressively
+darker times of day, which exploits cross-time-of-day correspondences for the
+real images to guide the inference of their labels; 2) a novel
+uncertainty-aware annotation and evaluation framework and metric for semantic
+segmentation, designed for adverse conditions and including image regions
+beyond human recognition capability in the evaluation in a principled fashion;
+3) the Dark Zurich dataset, which comprises 2416 unlabeled nighttime and 2920
+unlabeled twilight images with correspondences to their daytime counterparts
+plus a set of 151 nighttime images with fine pixel-level annotations created
+with our protocol, which serves as a first benchmark to perform our novel
+evaluation. Experiments show that our guided curriculum adaptation
+significantly outperforms state-of-the-art methods on real nighttime sets both
+for standard metrics and our uncertainty-aware metric. Furthermore, our
+uncertainty-aware evaluation reveals that selective invalidation of predictions
+can lead to better results on data with ambiguous content such as our nighttime
+benchmark and profit safety-oriented applications which involve invalid inputs.
+
+Recent advances in generative models and adversarial training have led to a
+flourishing image-to-image (I2I) translation literature. The current I2I
+translation approaches require training images from the two domains that are
+either all paired (supervised) or all unpaired (unsupervised). In practice,
+obtaining paired training data in sufficient quantities is often very costly
+and cumbersome. Therefore solutions that employ unpaired data, while less
+accurate, are largely preferred. In this paper, we aim to bridge the gap
+between supervised and unsupervised I2I translation, with application to
+semantic image segmentation. We build upon pix2pix and CycleGAN,
+state-of-the-art seminal I2I translation techniques. We propose a method to
+select (very few) paired training samples and achieve significant improvements
+in both supervised and unsupervised I2I translation settings over random
+selection. Further, we boost the performance by incorporating both (selected)
+paired and unpaired samples in the training process. Our experiments show that
+an extremely weak supervised I2I translation solution using only one paired
+training sample can achieve a quantitative performance much better than the
+unsupervised CycleGAN model, and comparable to that of the supervised pix2pix
+model trained on thousands of pairs.
+
+We investigate a non-isothermal diffuse-interface model that describes the
+dynamics of two-phase incompressible flows with thermo-induced Marangoni
+effect. The governing PDE system consists of the Navier--Stokes equations
+coupled with convective phase-field and energy transport equations, in which
+the surface tension, fluid viscosity and thermal diffusivity are temperature
+dependent functions. First, we establish the existence and uniqueness of local
+strong solutions when the spatial dimension is two and three. Then in the two
+dimensional case, assuming that the $L^\infty$-norm of the initial temperature
+is suitably bounded with respect to the coefficients of the system, we prove
+the existence of global weak solutions as well as the existence and uniqueness
+of global strong solutions.
+
+Deep neural networks have been successfully applied to problems such as image
+segmentation, image super-resolution, coloration and image inpainting. In this
+work we propose the use of convolutional neural networks (CNN) for image
+inpainting of large regions in high-resolution textures. Due to limited
+computational resources processing high-resolution images with neural networks
+is still an open problem. Existing methods separate inpainting of global
+structure and the transfer of details, which leads to blurry results and loss
+of global coherence in the detail transfer step. Based on advances in texture
+synthesis using CNNs we propose patch-based image inpainting by a CNN that is
+able to optimize for global as well as detail texture statistics. Our method is
+capable of filling large inpainting regions, oftentimes exceeding the quality
+of comparable methods for high-resolution images. For reference patch look-up
+we propose to use the same summary statistics that are used in the inpainting
+process.
+
+Marking tumors and organs is a challenging task suffering from both inter-
+and intra-observer variability. The literature quantifies observer variability
+by generating consensus among multiple experts when they mark the same image.
+Automatically building consensus contours to establish quality assurance for
+image segmentation is presently absent in the clinical practice. As the
+\emph{big data} becomes more and more available, techniques to access a large
+number of existing segments of multiple experts becomes possible. Fast
+algorithms are, hence, required to facilitate the search for similar cases. The
+present work puts forward a potential framework that tested with small datasets
+(both synthetic and real images) displays the reliability of finding similar
+images. In this paper, the idea of content-based barcodes is used to retrieve
+similar cases in order to build consensus contours in medical image
+segmentation. This approach may be regarded as an extension of the conventional
+atlas-based segmentation that generally works with rather small atlases due to
+required computational expenses. The fast segment-retrieval process via
+barcodes makes it possible to create and use large atlases, something that
+directly contributes to the quality of the consensus building. Because the
+accuracy of experts' contours must be measured, we first used 500 synthetic
+prostate images with their gold markers and delineations by 20 simulated users.
+The fast barcode-guided computed consensus delivered an average error of
+$8\%\!\pm\!5\%$ compared against the gold standard segments. Furthermore, we
+used magnetic resonance images of prostates from 15 patients delineated by 5
+oncologists and selected the best delineations to serve as the gold-standard
+segments. The proposed barcode atlas achieved a Jaccard overlap of
+$87\%\!\pm\!9\%$ with the contours of the gold-standard segments.
+
+This paper maps the national UK web presence on the basis of an analysis of
+the .uk domain from 1996 to 2010. It reviews previous attempts to use web
+archives to understand national web domains and describes the dataset. Next, it
+presents an analysis of the .uk domain, including the overall number of links
+in the archive and changes in the link density of different second-level
+domains over time. We then explore changes over time within a particular
+second-level domain, the academic subdomain .ac.uk, and compare linking
+practices with variables, including institutional affiliation, league table
+ranking, and geographic location. We do not detect institutional affiliation
+affecting linking practices and find only partial evidence of league table
+ranking affecting network centrality, but find a clear inverse relationship
+between the density of links and the geographical distance between
+universities. This echoes prior findings regarding offline academic activity,
+which allows us to argue that real-world factors like geography continue to
+shape academic relationships even in the Internet age. We conclude with
+directions for future uses of web archive resources in this emerging area of
+research.
+
+Single encoder-decoder methodologies for semantic segmentation are reaching
+their peak in terms of segmentation quality and efficiency per number of
+layers. To address these limitations, we propose a new architecture based on a
+decoder which uses a set of shallow networks for capturing more information
+content. The new decoder has a new topology of skip connections, namely
+backward and stacked residual connections. In order to further improve the
+architecture we introduce a weight function which aims to re-balance classes to
+increase the attention of the networks to under-represented objects. We carried
+out an extensive set of experiments that yielded state-of-the-art results for
+the CamVid, Gatech and Freiburg Forest datasets. Moreover, to further prove the
+effectiveness of our decoder, we conducted a set of experiments studying the
+impact of our decoder to state-of-the-art segmentation techniques.
+Additionally, we present a set of experiments augmenting semantic segmentation
+with optical flow information, showing that motion clues can boost pure image
+based semantic segmentation approaches.
+
+In this paper we present a general solution for multi-target tracking with
+superpositional measurements. Measurements that are functions of the sum of the
+contributions of the targets present in the surveillance area are called
+superpositional measurements. We base our modelling on Labeled Random Finite
+Set (RFS) in order to jointly estimate the number of targets and their
+trajectories. This modelling leads to a labeled version of Mahler's
+multi-target Bayes filter. However, a straightforward implementation of this
+tracker using Sequential Monte Carlo (SMC) methods is not feasible due to the
+difficulties of sampling in high dimensional spaces. We propose an efficient
+multi-target sampling strategy based on Superpositional Approximate CPHD
+(SA-CPHD) filter and the recently introduced Labeled Multi-Bernoulli (LMB) and
+Vo-Vo densities. The applicability of the proposed approach is verified through
+simulation in a challenging radar application with closely spaced targets and
+low signal-to-noise ratio.
+
+Anatomical and biophysical modeling of left atrium (LA) and proximal
+pulmonary veins (PPVs) is important for clinical management of several cardiac
+diseases. Magnetic resonance imaging (MRI) allows qualitative assessment of LA
+and PPVs through visualization. However, there is a strong need for an advanced
+image segmentation method to be applied to cardiac MRI for quantitative
+analysis of LA and PPVs. In this study, we address this unmet clinical need by
+exploring a new deep learning-based segmentation strategy for quantification of
+LA and PPVs with high accuracy and heightened efficiency. Our approach is based
+on a multi-view convolutional neural network (CNN) with an adaptive fusion
+strategy and a new loss function that allows fast and more accurate convergence
+of the backpropagation based optimization. After training our network from
+scratch by using more than 60K 2D MRI images (slices), we have evaluated our
+segmentation strategy to the STACOM 2013 cardiac segmentation challenge
+benchmark. Qualitative and quantitative evaluations, obtained from the
+segmentation challenge, indicate that the proposed method achieved the
+state-of-the-art sensitivity (90%), specificity (99%), precision (94%), and
+efficiency levels (10 seconds in GPU, and 7.5 minutes in CPU).
+
+In this report we have analyzed a simple effective model for a description of
+magnetically ordered insulators. The Hamiltonian considered consists of the
+effective on-site interaction (U) and the intersite Ising-like magnetic
+exchange interaction (J) between nearest neighbors. For the first time the
+phase diagrams of this model have been determined within Monte Carlo simulation
+on 2D-square lattice. They have been compared with results obtained within
+variational approach, which treats the on-site term exactly and the intersite
+interactions within mean-field approximation. We show within both approaches
+that, depending on the values of interaction parameters and the electron
+concentration, the system can exhibit not only homogeneous phases:
+(anti-)ferromagnetic (F) and nonordered (NO), but also phase separated states
+(PS: F-NO).
+
+Current state-of-the-art methods for image segmentation form a dense image
+representation where the color, shape and texture information are all processed
+together inside a deep CNN. This however may not be ideal as they contain very
+different type of information relevant for recognition. Here, we propose a new
+two-stream CNN architecture for semantic segmentation that explicitly wires
+shape information as a separate processing branch, i.e. shape stream, that
+processes information in parallel to the classical stream. Key to this
+architecture is a new type of gates that connect the intermediate layers of the
+two streams. Specifically, we use the higher-level activations in the classical
+stream to gate the lower-level activations in the shape stream, effectively
+removing noise and helping the shape stream to only focus on processing the
+relevant boundary-related information. This enables us to use a very shallow
+architecture for the shape stream that operates on the image-level resolution.
+Our experiments show that this leads to a highly effective architecture that
+produces sharper predictions around object boundaries and significantly boosts
+performance on thinner and smaller objects. Our method achieves
+state-of-the-art performance on the Cityscapes benchmark, in terms of both mask
+(mIoU) and boundary (F-score) quality, improving by 2% and 4% over strong
+baselines.
+
+Deep learning models are sensitive to domain shift phenomena. A model trained
+on images from one domain cannot generalise well when tested on images from a
+different domain, despite capturing similar anatomical structures. It is mainly
+because the data distribution between the two domains is different. Moreover,
+creating annotation for every new modality is a tedious and time-consuming
+task, which also suffers from high inter- and intra- observer variability.
+Unsupervised domain adaptation (UDA) methods intend to reduce the gap between
+source and target domains by leveraging source domain labelled data to generate
+labels for the target domain. However, current state-of-the-art (SOTA) UDA
+methods demonstrate degraded performance when there is insufficient data in
+source and target domains. In this paper, we present a novel UDA method for
+multi-modal cardiac image segmentation. The proposed method is based on
+adversarial learning and adapts network features between source and target
+domain in different spaces. The paper introduces an end-to-end framework that
+integrates: a) entropy minimisation, b) output feature space alignment and c) a
+novel point-cloud shape adaptation based on the latent features learned by the
+segmentation model. We validated our method on two cardiac datasets by adapting
+from the annotated source domain, bSSFP-MRI (balanced Steady-State Free
+Procession-MRI), to the unannotated target domain, LGE-MRI (Late-gadolinium
+enhance-MRI), for the multi-sequence dataset; and from MRI (source) to CT
+(target) for the cross-modality dataset. The results highlighted that by
+enforcing adversarial learning in different parts of the network, the proposed
+method delivered promising performance, compared to other SOTA methods.
+
+Domain Adaptation (DA) methods are widely used in medical image segmentation
+tasks to tackle the problem of differently distributed train (source) and test
+(target) data. We consider the supervised DA task with a limited number of
+annotated samples from the target domain. It corresponds to one of the most
+relevant clinical setups: building a sufficiently accurate model on the minimum
+possible amount of annotated data. Existing methods mostly fine-tune specific
+layers of the pretrained Convolutional Neural Network (CNN). However, there is
+no consensus on which layers are better to fine-tune, e.g. the first layers for
+images with low-level domain shift or the deeper layers for images with
+high-level domain shift. To this end, we propose SpotTUnet - a CNN architecture
+that automatically chooses the layers which should be optimally fine-tuned.
+More specifically, on the target domain, our method additionally learns the
+policy that indicates whether a specific layer should be fine-tuned or reused
+from the pretrained network. We show that our method performs at the same level
+as the best of the nonflexible fine-tuning methods even under the extreme
+scarcity of annotated data. Secondly, we show that SpotTUnet policy provides a
+layer-wise visualization of the domain shift impact on the network, which could
+be further used to develop robust domain generalization methods. In order to
+extensively evaluate SpotTUnet performance, we use a publicly available dataset
+of brain MR images (CC359), characterized by explicit domain shift. We release
+a reproducible experimental pipeline.
+
+Despite the remarkable performance of deep learning methods on various tasks,
+most cutting-edge models rely heavily on large-scale annotated training
+examples, which are often unavailable for clinical and health care tasks. The
+labeling costs for medical images are very high, especially in medical image
+segmentation, which typically requires intensive pixel/voxel-wise labeling.
+Therefore, the strong capability of learning and generalizing from limited
+supervision, including a limited amount of annotations, sparse annotations, and
+inaccurate annotations, is crucial for the successful application of deep
+learning models in medical image segmentation. However, due to its intrinsic
+difficulty, segmentation with limited supervision is challenging and specific
+model design and/or learning strategies are needed. In this paper, we provide a
+systematic and up-to-date review of the solutions above, with summaries and
+comments about the methodologies. We also highlight several problems in this
+field, discussed future directions observing further investigations.
+
+We introduce a new Gentzen-style framework of grafted hypersequents that
+combines the formalism of nested sequents with that of hypersequents. To
+illustrate the potential of the framework, we present novel calculi for the
+modal logics $\mathsf{K5}$ and $\mathsf{KD5}$, as well as for extensions of the
+modal logics $\mathsf{K}$ and $\mathsf{KD}$ with the axiom for shift
+reflexivity. The latter of these extensions is also known as $\mathsf{SDL}^+$
+in the context of deontic logic. All our calculi enjoy syntactic cut
+elimination and can be used in backwards proof search procedures of optimal
+complexity. The tableaufication of the calculi for $\mathsf{K5}$ and
+$\mathsf{KD5}$ yields simplified prefixed tableau calculi for these logic
+reminiscent of the simplified tableau system for $\mathsf{S5}$, which might be
+of independent interest.
+
+In many computer vision tasks, we expect a particular behavior of the output
+with respect to rotations of the input image. If this relationship is
+explicitly encoded, instead of treated as any other variation, the complexity
+of the problem is decreased, leading to a reduction in the size of the required
+model. In this paper, we propose the Rotation Equivariant Vector Field Networks
+(RotEqNet), a Convolutional Neural Network (CNN) architecture encoding rotation
+equivariance, invariance and covariance. Each convolutional filter is applied
+at multiple orientations and returns a vector field representing magnitude and
+angle of the highest scoring orientation at every spatial location. We develop
+a modified convolution operator relying on this representation to obtain deep
+architectures. We test RotEqNet on several problems requiring different
+responses with respect to the inputs' rotation: image classification,
+biomedical image segmentation, orientation estimation and patch matching. In
+all cases, we show that RotEqNet offers extremely compact models in terms of
+number of parameters and provides results in line to those of networks orders
+of magnitude larger.

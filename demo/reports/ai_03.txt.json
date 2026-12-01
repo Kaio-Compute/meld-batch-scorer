@@ -1,0 +1,68 @@
+{
+  "file": "ai_03.txt",
+  "model": {
+    "revision": "ddfc9c789b8c8d0f92d3774265316d418c96dc67",
+    "version": "v83"
+  },
+  "words": 272,
+  "n_tokens": 357,
+  "truncated": false,
+  "document": {
+    "score": 4.567,
+    "verdict": "strong AI signal",
+    "threshold_source": "meld student_essay",
+    "family_hint": "openai_gpt",
+    "task_hint": "generate"
+  },
+  "calibration": {
+    "source": "reference",
+    "n_window_docs": 40,
+    "n_heldout_docs": 40,
+    "cut_any": 0.0,
+    "cut_strong": 0.0
+  },
+  "spans": [
+    {
+      "start_char": 0,
+      "end_char": 2030,
+      "n_tokens": 357,
+      "score": 4.567,
+      "mean": 3.016,
+      "human_percentile": 100.0,
+      "leans_ai_pct": 96.6,
+      "family_hint": "openai_gpt",
+      "task_hint": "generate",
+      "top_phrases": [
+        {
+          "text": "investigate how it reflects",
+          "start_char": 473,
+          "end_char": 500,
+          "score": 4.34
+        },
+        {
+          "text": "beyond regularity: languages with",
+          "start_char": 1271,
+          "end_char": 1304,
+          "score": 4.25
+        },
+        {
+          "text": "standard Boolean operations preserving",
+          "start_char": 1499,
+          "end_char": 1537,
+          "score": 4.24
+        }
+      ],
+      "top_sentence": {
+        "text": "Our results show that height captures a fine-grained notion of complexity beyond regularity: languages with identical state complexity may have substantially different heights, and small changes in subword constraints can lead to large increases in height.",
+        "start_char": 1197,
+        "end_char": 1453,
+        "score": 3.32
+      },
+      "text": "Piecewise-testable languages form an important subclass of regular languages characterized by finite Boolean combinations of conditions on scattered subwords. A central complexity parameter for such languages is their height, defined as the maximum length of the subwords needed to specify the language via inclusion and exclusion constraints. In this paper, we study the height of a piecewise-testable language L as a measure of descriptive and structural complexity, and investigate how it reflects the interplay between algebraic, combinatorial, and automata-theoretic properties.\n\nWe develop a framework for analyzing height through subword congruences and canonical representations of piecewise-testable languages. Our approach combines combinatorial arguments on scattered subword orderings with automata-based characterizations of piecewise-testability. We derive bounds on the height in terms of standard language parameters, including automaton size, syntactic monoid structure, and the complexity of minimal separating families of subwords. We also present methods for computing or estimating the height from recognizing automata and from the language's profile of subword occurrences.\n\nOur results show that height captures a fine-grained notion of complexity beyond regularity: languages with identical state complexity may have substantially different heights, and small changes in subword constraints can lead to large increases in height. We establish that height is stable under the standard Boolean operations preserving piecewise-testability, while it can grow nontrivially under concatenation and related constructions. Several examples illustrate tightness of the obtained bounds and demonstrate that height is sensitive to both alphabet size and structural asymmetry in the language.\n\nThese findings clarify the role of height as a quantitative invariant for piecewise-testable languages and provide tools for comparing, constructing, and minimizing such languages in terms of their defining subword patterns.",
+      "level": "strong",
+      "pages": null
+    }
+  ],
+  "page_starts": null,
+  "text": "Piecewise-testable languages form an important subclass of regular languages characterized by finite Boolean combinations of conditions on scattered subwords. A central complexity parameter for such languages is their height, defined as the maximum length of the subwords needed to specify the language via inclusion and exclusion constraints. In this paper, we study the height of a piecewise-testable language L as a measure of descriptive and structural complexity, and investigate how it reflects the interplay between algebraic, combinatorial, and automata-theoretic properties.\n\nWe develop a framework for analyzing height through subword congruences and canonical representations of piecewise-testable languages. Our approach combines combinatorial arguments on scattered subword orderings with automata-based characterizations of piecewise-testability. We derive bounds on the height in terms of standard language parameters, including automaton size, syntactic monoid structure, and the complexity of minimal separating families of subwords. We also present methods for computing or estimating the height from recognizing automata and from the language's profile of subword occurrences.\n\nOur results show that height captures a fine-grained notion of complexity beyond regularity: languages with identical state complexity may have substantially different heights, and small changes in subword constraints can lead to large increases in height. We establish that height is stable under the standard Boolean operations preserving piecewise-testability, while it can grow nontrivially under concatenation and related constructions. Several examples illustrate tightness of the obtained bounds and demonstrate that height is sensitive to both alphabet size and structural asymmetry in the language.\n\nThese findings clarify the role of height as a quantitative invariant for piecewise-testable languages and provide tools for comparing, constructing, and minimizing such languages in terms of their defining subword patterns."
+}

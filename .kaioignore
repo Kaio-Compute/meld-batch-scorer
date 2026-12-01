@@ -1,0 +1,14 @@
+# A Kaio job gets the code only; documents come as a dataset and the weights download on the machine
+models/
+out/
+samples/
+reference/
+*.md
+*.ipynb
+LICENSE
+.gitignore
+.kaioignore
+.github/
+demo/
+data/
+study/

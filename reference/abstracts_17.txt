@@ -1,0 +1,308 @@
+Let $k$ be a field, $\tilde{G}$ a connected reductive $k$-group, and $\Gamma$
+a finite group. In a previous work, the authors defined what it means for a
+connected reductive $k$-group $G$ to be "parascopic" for $(\tilde{G},\Gamma)$.
+Roughly, this is a simultaneous generalization of several settings. For
+example, $\Gamma$ could act on $\tilde{G}$, and $G$ could be the connected part
+of the group of $\Gamma$-fixed points in $\tilde{G}$. Or $G$ could be an
+endoscopic group, a pseudo-Levi subgroup, or an isogenous image of $\tilde{G}$.
+If $G$ is such a group, and both $\tilde{G}$ and $G$ are $k$-quasisplit, then
+we constructed a map $\hat{\mathcal{N}}^{\text{st}}$ from the set of stable
+semisimple conjugacy classes in the dual $G^\wedge(k)$ to the set of such
+classes in $\tilde{G}^\wedge(k)$. When $k$ is finite, this implies a lifting
+from packets of representations of $G(k)$ to those of $\tilde{G}(k)$.
+  In order to understand such a lifting better, here we describe two ways in
+which $\hat{\mathcal{N}}^{\text{st}}$ can be made more explicit. First, we can
+express our map in the general case in terms of simpler cases. We do so by
+showing that $\hat{\mathcal{N}}^{\text{st}}$ is compatible with isogenies and
+with Weil restriction, and also by expressing it as a composition of simpler
+maps. Second, in many cases we can construct an explicit $k$-morphism $\hat N
+\colon G^\wedge \longrightarrow \tilde{G}^\wedge$ that agrees with
+$\hat{\mathcal{N}}^{\text{st}}$. As a consequence, our lifting of
+representations is seen to coincide with Shintani lifting in some important
+cases.
+
+We make use of supersymmetric quantum mechanics (SUSY QM) to find three sets
+of conditions under which the problem of a planar quantum pendulum becomes
+analytically solvable. The analytic forms of the pendulum's eigenfuntions make
+it possible to find analytic expressions for observables of interest, such as
+the expectation values of the angular momentum squared and of the orientation
+and alignment cosines as well as of the eigenenergy. Furthermore, we find that
+the topology of the intersections of the pendulum's eigenenergy surfaces can be
+characterized by a single integer index whose values correspond to the sets of
+conditions under which the analytic solutions to the quantum pendulum problem
+exist.
+
+Contrastive learning has shown superior performance in embedding global and
+spatial invariant features in computer vision (e.g., image classification).
+However, its overall success of embedding local and spatial variant features is
+still limited, especially for semantic segmentation. In a per-pixel prediction
+task, more than one label can exist in a single image for segmentation (e.g.,
+an image contains both cat, dog, and grass), thereby it is difficult to define
+'positive' or 'negative' pairs in a canonical contrastive learning setting. In
+this paper, we propose an attention-guided supervised contrastive learning
+approach to highlight a single semantic object every time as the target. With
+our design, the same image can be embedded to different semantic clusters with
+semantic attention (i.e., coerce semantic masks) as an additional input
+channel. To achieve such attention, a novel two-stage training strategy is
+presented. We evaluate the proposed method on multi-organ medical image
+segmentation task, as our major task, with both in-house data and BTCV 2015
+datasets. Comparing with the supervised and semi-supervised training
+state-of-the-art in the backbone of ResNet-50, our proposed pipeline yields
+substantial improvement of 5.53% and 6.09% in Dice score for both medical image
+segmentation cohorts respectively. The performance of the proposed method on
+natural images is assessed via PASCAL VOC 2012 dataset, and achieves 2.75%
+substantial improvement.
+
+The throughput of electron microscopes has increased significantly in recent
+years, enabling detailed analysis of cell morphology and ultrastructure.
+Analysis of neural circuits at single-synapse resolution remains the flagship
+target of this technique, but applications to cell and developmental biology
+are also starting to emerge at scale. The amount of data acquired in such
+studies makes manual instance segmentation, a fundamental step in many analysis
+pipelines, impossible. While automatic segmentation approaches have improved
+significantly thanks to the adoption of convolutional neural networks, their
+accuracy still lags behind human annotations and requires additional manual
+proof-reading. A major hindrance to further improvements is the limited field
+of view of the segmentation networks preventing them from exploiting the
+expected cell morphology or other prior biological knowledge which humans use
+to inform their segmentation decisions. In this contribution, we show how such
+domain-specific information can be leveraged by expressing it as long-range
+interactions in a graph partitioning problem known as the lifted multicut
+problem. Using this formulation, we demonstrate significant improvement in
+segmentation accuracy for three challenging EM segmentation problems from
+neuroscience and cell biology.
+
+The problem of segmenting a given image into coherent regions is important in
+Computer Vision and many industrial applications require segmenting a known
+object into its components. Examples include identifying individual parts of a
+component for process control work in a manufacturing plant and identifying
+parts of a car from a photo for automatic damage detection. Unfortunately most
+of an object's parts of interest in such applications share the same pixel
+characteristics, having similar colour and texture. This makes segmenting the
+object into its components a non-trivial task for conventional image
+segmentation algorithms. In this paper, we propose a "Model Assisted
+Segmentation" method to tackle this problem. A 3D model of the object is
+registered over the given image by optimising a novel gradient based loss
+function. This registration obtains the full 3D pose from an image of the
+object. The image can have an arbitrary view of the object and is not limited
+to a particular set of views. The segmentation is subsequently performed using
+a level-set based method, using the projected contours of the registered 3D
+model as initialisation curves. The method is fully automatic and requires no
+user interaction. Also, the system does not require any prior training. We
+present our results on photographs of a real car.
+
+We consider the metric space of all toric K\"ahler metrics on a compact toric
+manifold; when "looking at it from infinity" (following Gromov), we obtain the
+tangent cone at infinity, which is parametrized by equivalence classes of
+complete geodesics. In the present paper, we study the associated limit for the
+family of metrics on the toric variety, its quantization, and degeneration of
+generic divisors.
+  The limits of the corresponding K\"ahler polarizations become degenerate
+along the Lagrangian fibration defined by the moment map. This allows us to
+interpolate continuously between geometric quantizations in the holomorphic and
+real polarizations and show that the monomial holomorphic sections of the
+prequantum bundle converge to Dirac delta distributions supported on
+Bohr-Sommerfeld fibers.
+  In the second part, we use these families of toric metric degenerations to
+study the limit of compact hypersurface amoebas and show that in Legendre
+transformed variables they are described by tropical amoebas. We believe that
+our approach gives a different, complementary, perspective on the relation
+between complex algebraic geometry and tropical geometry.
+
+Sequential detection of independent anomalous processes among K processes is
+considered. At each time, only M processes can be observed, and the
+observations from each chosen process follow two different distributions,
+depending on whether the process is normal or abnormal. Each anomalous process
+incurs a cost per unit time until its anomaly is identified and fixed.
+Switching across processes and state declarations are allowed at all times,
+while decisions are based on all past observations and actions. The objective
+is a sequential search strategy that minimizes the total expected cost incurred
+by all the processes during the detection process under reliability
+constraints. Low-complexity algorithms are established to achieve
+asymptotically optimal performance as the error constraints approach zero.
+Simulation results demonstrate strong performance in the finite regime.
+
+Recently, there has been focus on penalized log-likelihood covariance
+estimation for sparse inverse covariance (precision) matrices. The penalty is
+responsible for inducing sparsity, and a very common choice is the convex $l_1$
+norm. However, the best estimator performance is not always achieved with this
+penalty. The most natural sparsity promoting "norm" is the non-convex $l_0$
+penalty but its lack of convexity has deterred its use in sparse maximum
+likelihood estimation. In this paper we consider non-convex $l_0$ penalized
+log-likelihood inverse covariance estimation and present a novel cyclic descent
+algorithm for its optimization. Convergence to a local minimizer is proved,
+which is highly non-trivial, and we demonstrate via simulations the reduced
+bias and superior quality of the $l_0$ penalty as compared to the $l_1$
+penalty.
+
+One of the most common tasks in medical imaging is semantic segmentation.
+Achieving this segmentation automatically has been an active area of research,
+but the task has been proven very challenging due to the large variation of
+anatomy across different patients. However, recent advances in deep learning
+have made it possible to significantly improve the performance of image
+recognition and semantic segmentation methods in the field of computer vision.
+Due to the data driven approaches of hierarchical feature learning in deep
+learning frameworks, these advances can be translated to medical images without
+much difficulty. Several variations of deep convolutional neural networks have
+been successfully applied to medical images. Especially fully convolutional
+architectures have been proven efficient for segmentation of 3D medical images.
+In this article, we describe how to build a 3D fully convolutional network
+(FCN) that can process 3D images in order to produce automatic semantic
+segmentations. The model is trained and evaluated on a clinical computed
+tomography (CT) dataset and shows state-of-the-art performance in multi-organ
+segmentation.
+
+Confocal Laser Endomicroscope (CLE) is a novel handheld fluorescence imaging
+device that has shown promise for rapid intraoperative diagnosis of brain tumor
+tissue. Currently CLE is capable of image display only and lacks an automatic
+system to aid the surgeon in analyzing the images. The goal of this project was
+to develop a computer-aided diagnostic approach for CLE imaging of human glioma
+with feature localization function. Despite the tremendous progress in object
+detection and image segmentation methods in recent years, most of such methods
+require large annotated datasets for training. However, manual annotation of
+thousands of histopathological images by physicians is costly and time
+consuming. To overcome this problem, we propose a Weakly-Supervised Learning
+(WSL)-based model for feature localization that trains on image-level
+annotations, and then localizes incidences of a class-of-interest in the test
+image. We developed a novel convolutional neural network for diagnostic
+features localization from CLE images by employing a novel multiscale
+activation map that is laterally inhibited and collaterally integrated. To
+validate our method, we compared proposed model's output to the manual
+annotation performed by four neurosurgeons on test images. Proposed model
+achieved 88% mean accuracy and 86% mean intersection over union on intermediate
+features and 87% mean accuracy and 88% mean intersection over union on
+restrictive fine features, while outperforming other state of the art methods
+tested. This system can improve accuracy and efficiency in characterization of
+CLE images of glioma tissue during surgery, augment intraoperative
+decision-making process regarding tumor margin and affect resection rates.
+
+The possibility for controlling the probe-field optical gain and absorption
+switching and photon conversion by a surface-plasmon-polariton near field is
+explored for a quantum dot above the surface of a metal. In contrast to the
+linear response in the weak-coupling regime, the calculated spectra show an
+induced optical gain and a triply-split spontaneous emission peak resulting
+from the interference between the surface-plasmon field and the probe or
+self-emitted light field in such a strongly-coupled nonlinear system. Our
+result on the control of the mediated photon-photon interaction, very similar
+to the `gate' control in an optical transistor, may be experimentally
+observable and applied to ultra-fast intrachip/interchip optical interconnects,
+improvement in the performance of fiber-optic communication networks and
+developments of optical digital computers and quantum communications.
+
+A polynomial skew product of C^2 is a map of the form f(z,w) = (p(z),
+q(z,w)), where p and q are polynomials, such that f is regular of degree d >=
+2. For polynomial maps of C, hyperbolicity is equivalent to the condition that
+the closure of the postcritical set is disjoint from the Julia set; further,
+critical points either iterate to an attracting cycle or infinity. For
+polynomial skew products, Jonsson (Math. Ann., 1999) established that f is
+Axiom A if and only if the closure of the postcritical set is disjoint from the
+right analog of the Julia set. Here we present the analogous conclusion:
+critical orbits either escape to infinity or accumulate on an attracting set.
+In addition, we construct new examples of Axiom A maps demonstrating various
+postcritical behaviors.
+
+We explore several generalizations of Whitney's theorem -- a classical
+formula for the chromatic polynomial of a graph. Following Stanley, we replace
+the chromatic polynomial by the chromatic symmetric function. Following Dohmen
+and Trinks, we exclude not all but only an (arbitrarily selected) set of broken
+circuits, or even weigh these broken circuits with weight monomials instead of
+excluding them. Following Crew and Spirkl, we put weights on the vertices of
+the graph. Following Gebhard and Sagan, we lift the chromatic symmetric
+function to noncommuting variables. In addition, we replace the graph by an
+"ambigraph", an apparently new concept that includes both hypergraphs and
+multigraphs as particular cases.
+  We show that Whitney's formula endures all these generalizations, and a
+fairly simple sign-reversing involution can be used to prove it in each
+setting. Furthermore, if we restrict ourselves to the chromatic polynomial,
+then the graph can be replaced by a matroid.
+  We discuss an application to transitive digraphs (i.e., posets), and reprove
+an alternating-sum identity by Dahlberg and van Willigenburg.
+
+The most recent fast and accurate image segmentation methods are built upon
+fully convolutional deep neural networks. In this paper, we propose new deep
+learning strategies for DenseNets to improve segmenting images with subtle
+differences in intensity values and features. We aim to segment brain tissue on
+infant brain MRI at about 6 months of age where white matter and gray matter of
+the developing brain show similar T1 and T2 relaxation times, thus appear to
+have similar intensity values on both T1- and T2-weighted MRI scans. Brain
+tissue segmentation at this age is, therefore, very challenging. To this end,
+we propose an exclusive multi-label training strategy to segment the mutually
+exclusive brain tissues with similarity loss functions that automatically
+balance the training based on class prevalence. Using our proposed training
+strategy based on similarity loss functions and patch prediction fusion we
+decrease the number of parameters in the network, reduce the complexity of the
+training process focusing the attention on less number of tasks, while
+mitigating the effects of data imbalance between labels and inaccuracies near
+patch borders. By taking advantage of these strategies we were able to perform
+fast image segmentation (90 seconds per 3D volume), using a network with less
+parameters than many state-of-the-art networks, overcoming issues such as
+3Dvs2D training and large vs small patch size selection, while achieving the
+top performance in segmenting brain tissue among all methods tested in first
+and second round submissions of the isointense infant brain MRI segmentation
+(iSeg) challenge according to the official challenge test results. Our proposed
+strategy improves the training process through balanced training and by
+reducing its complexity while providing a trained model that works for any size
+input image and is fast and more accurate than many state-of-the-art methods.
+
+Recent findings suggest, separable states, which are otherwise of no use in
+entanglement dependent tasks, can also be used in information processing tasks
+that depend upon the discord type general non classical correlations. In this
+work, we explore the nature of uncertainty in separable states as measured by
+local quantum uncertainty. Particularly in two-qubit system, we find separable
+X-state which has maximum local quantum uncertainty. Interestingly, this
+separable state coincides with the separable state, having maximum geometric
+discord. We also search for the maximum amount of local quantum uncertainty in
+separable Bell diagonal states. We indicate an interesting connection to the
+tightness of entropic uncertainty with the state of maximum uncertainty.
+
+The shapes and morphology of the organs and tissues are important prior
+knowledge in medical imaging recognition and segmentation. The morphological
+operation is a well-known method for morphological feature extraction. As the
+morphological operation is performed well in hand-crafted image segmentation
+techniques, it is also promising to design an approach to approximate
+morphological operation in the convolutional networks. However, using the
+traditional convolutional neural network as a black-box is usually hard to
+specify the morphological operation action. Here, we introduced a 3D
+morphological operation residual block to extract morphological features in
+end-to-end deep learning models for semantic segmentation. This study proposed
+a novel network block architecture that embedded the morphological operation as
+an infinitely strong prior in the convolutional neural network. Several 3D deep
+learning models with the proposed morphological operation block were built and
+compared in different medical imaging segmentation tasks. Experimental results
+showed the proposed network achieved a relatively higher performance in the
+segmentation tasks comparing with the conventional approach. In conclusion, the
+novel network block could be easily embedded in traditional networks and
+efficiently reinforce the deep learning models for medical imaging
+segmentation.
+
+In recent years, computer-aided diagnosis has become an increasingly popular
+topic. Methods based on convolutional neural networks have achieved good
+performance in medical image segmentation and classification. Due to the
+limitations of the convolution operation, the long-term spatial features are
+often not accurately obtained. Hence, we propose a TransClaw U-Net network
+structure, which combines the convolution operation with the transformer
+operation in the encoding part. The convolution part is applied for extracting
+the shallow spatial features to facilitate the recovery of the image resolution
+after upsampling. The transformer part is used to encode the patches, and the
+self-attention mechanism is used to obtain global information between
+sequences. The decoding part retains the bottom upsampling structure for better
+detail segmentation performance. The experimental results on Synapse
+Multi-organ Segmentation Datasets show that the performance of TransClaw U-Net
+is better than other network structures. The ablation experiments also prove
+the generalization performance of TransClaw U-Net.
+
+Superpixel segmentation has become an important research problem in image
+processing. In this paper, we propose an Iterative Spanning Forest (ISF)
+framework, based on sequences of Image Foresting Transforms, where one can
+choose i) a seed sampling strategy, ii) a connectivity function, iii) an
+adjacency relation, and iv) a seed pixel recomputation procedure to generate
+improved sets of connected superpixels (supervoxels in 3D) per iteration. The
+superpixels in ISF structurally correspond to spanning trees rooted at those
+seeds. We present five ISF methods to illustrate different choices of its
+components. These methods are compared with approaches from the
+state-of-the-art in effectiveness and efficiency. The experiments involve 2D
+and 3D datasets with distinct characteristics, and a high level application,
+named sky image segmentation. The theoretical properties of ISF are
+demonstrated in the supplementary material and the results show that some of
+its methods are competitive with or superior to the best baselines in
+effectiveness and efficiency.

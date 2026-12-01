@@ -1,0 +1,307 @@
+We introduce the notions of a differentiable groupoid and a differentiable
+stratified groupoid, generalizations of Lie groupoids in which the spaces of
+objects and arrows have the structures of differentiable spaces, respectively
+differentiable stratified spaces, compatible with the groupoid structure. After
+studying basic properties of these groupoids including Morita equivalence, we
+prove a de Rham theorem for locally contractible differentiable stratified
+groupoids. We then focus on the study of the inertia groupoid associated to a
+proper Lie groupoid. We show that the loop and the inertia space of a proper
+Lie groupoid can be endowed with a natural Whitney B stratification, which we
+call the orbit Cartan type stratification. Endowed with this stratification,
+the inertia groupoid of a proper Lie groupoid becomes a locally contractible
+differentiable stratified groupoid.
+
+The in vitro clonogenic assay is a technique to study the ability of a cell
+to form a colony in a culture dish. By optical imaging, dishes with stained
+colonies can be scanned and assessed digitally. Identification, segmentation
+and counting of stained colonies play a vital part in high-throughput screening
+and quantitative assessment of biological assays. Image processing of such
+pictured/scanned assays can be affected by image/scan acquisition artifacts
+like background noise and spatially varying illumination, and contaminants in
+the suspension medium. Although existing approaches tackle these issues, the
+segmentation quality requires further improvement, particularly on noisy and
+low contrast images. In this work, we present an objective and versatile
+machine learning procedure to amend these issues by characterizing, extracting
+and segmenting inquired colonies using principal component analysis, k-means
+clustering and a modified watershed segmentation algorithm. The intention is to
+automatically identify visible colonies through spatial texture assessment and
+accordingly discriminate them from background in preparation for successive
+segmentation. The proposed segmentation algorithm yielded a similar quality as
+manual counting by human observers. High F1 scores (>0.9) and low
+root-mean-square errors (around 14%) underlined good agreement with ground
+truth data. Moreover, it outperformed a recent state-of-the-art method. The
+methodology will be an important tool in future cancer research applications.
+
+We study the lexicographically least infinite $a/b$-power-free word on the
+alphabet of non-negative integers. Frequently this word is a fixed point of a
+uniform morphism, or closely related to one. For example, the lexicographically
+least $7/4$-power-free word is a fixed point of a $50847$-uniform morphism. We
+identify the structure of the lexicographically least $a/b$-power-free word for
+three infinite families of rationals $a/b$ as well many "sporadic" rationals
+that do not seem to belong to general families. To accomplish this, we develop
+an automated procedure for proving $a/b$-power-freeness for morphisms of a
+certain form, both for explicit and symbolic rational numbers $a/b$. Finally,
+we establish a connection to words on a finite alphabet. Namely, the
+lexicographically least $27/23$-power-free word is in fact a word on the finite
+alphabet $\{0, 1, 2\}$, and its sequence of letters is $353$-automatic.
+
+For the challenging semantic image segmentation task the most efficient
+models have traditionally combined the structured modelling capabilities of
+Conditional Random Fields (CRFs) with the feature extraction power of CNNs. In
+more recent works however, CRF post-processing has fallen out of favour. We
+argue that this is mainly due to the slow training and inference speeds of
+CRFs, as well as the difficulty of learning the internal CRF parameters. To
+overcome both issues we propose to add the assumption of conditional
+independence to the framework of fully-connected CRFs. This allows us to
+reformulate the inference in terms of convolutions, which can be implemented
+highly efficiently on GPUs. Doing so speeds up inference and training by a
+factor of more then 100. All parameters of the convolutional CRFs can easily be
+optimized using backpropagation. To facilitating further CRF research we make
+our implementation publicly available. Please visit:
+https://github.com/MarvinTeichmann/ConvCRF
+
+We adapt our light Dialectica interpretation to usual and light modal
+formulas (with universal quantification on boolean and natural variables) and
+prove it sound for a non-standard modal arithmetic based on Goedel's T and
+classical S4. The range of this light modal Dialectica is the usual (non-modal)
+classical Arithmetic in all finite types (with booleans); the propositional
+kernel of its domain is Boolean and not S4. The `heavy' modal Dialectica
+interpretation is a new technique, as it cannot be simulated within our
+previous light Dialectica. The synthesized functionals are at least as good as
+before, while the translation process is improved. Through our modal
+Dialectica, the existence of a realizer for the defining axiom of classical S5
+reduces to the Drinking Principle (cf. Smullyan).
+
+Registration is a fundamental task in medical image analysis which can be
+applied to several tasks including image segmentation, intra-operative
+tracking, multi-modal image alignment, and motion analysis. Popular
+registration tools such as ANTs and NiftyReg optimize an objective function for
+each pair of images from scratch which is time-consuming for large images with
+complicated deformation. Facilitated by the rapid progress of deep learning,
+learning-based approaches such as VoxelMorph have been emerging for image
+registration. These approaches can achieve competitive performance in a
+fraction of a second on advanced GPUs. In this work, we construct a neural
+registration framework, called NeurReg, with a hybrid loss of displacement
+fields and data similarity, which substantially improves the current
+state-of-the-art of registrations. Within the framework, we simulate various
+transformations by a registration simulator which generates fixed image and
+displacement field ground truth for training. Furthermore, we design three
+segmentation frameworks based on the proposed registration framework: 1)
+atlas-based segmentation, 2) joint learning of both segmentation and
+registration tasks, and 3) multi-task learning with atlas-based segmentation as
+an intermediate feature. Extensive experimental results validate the
+effectiveness of the proposed NeurReg framework based on various metrics: the
+endpoint error (EPE) of the predicted displacement field, mean square error
+(MSE), normalized local cross-correlation (NLCC), mutual information (MI), Dice
+coefficient, uncertainty estimation, and the interpretability of the
+segmentation. The proposed NeurReg improves registration accuracy with fast
+inference speed, which can greatly accelerate related medical image analysis
+tasks.
+
+Internet-scale quantum repeater networks will be heterogeneous in physical
+technology, repeater functionality, and management. The classical control
+necessary to use the network will therefore face similar issues as Internet
+data transmission. Many scalability and management problems that arose during
+the development of the Internet might have been solved in a more uniform
+fashion, improving flexibility and reducing redundant engineering effort.
+Quantum repeater network development is currently at the stage where we risk
+similar duplication when separate systems are combined. We propose a unifying
+framework that can be used with all existing repeater designs. We introduce the
+notion of a Quantum Recursive Network Architecture, developed from the emerging
+classical concept of 'recursive networks', extending recursive mechanisms from
+a focus on data forwarding to a more general distributed computing request
+framework. Recursion abstracts independent transit networks as single relay
+nodes, unifies software layering, and virtualizes the addresses of resources to
+improve information hiding and resource management. Our architecture is useful
+for building arbitrary distributed states, including fundamental distributed
+states such as Bell pairs and GHZ, W, and cluster states.
+
+Image segmentation is the process of partitioning the image into significant
+regions easier to analyze. Nowadays, segmentation has become a necessity in
+many practical medical imaging methods as locating tumors and diseases. Hidden
+Markov Random Field model is one of several techniques used in image
+segmentation. It provides an elegant way to model the segmentation process.
+This modeling leads to the minimization of an objective function. Conjugate
+Gradient algorithm (CG) is one of the best known optimization techniques. This
+paper proposes the use of the Conjugate Gradient algorithm (CG) for image
+segmentation, based on the Hidden Markov Random Field. Since derivatives are
+not available for this expression, finite differences are used in the CG
+algorithm to approximate the first derivative. The approach is evaluated using
+a number of publicly available images, where ground truth is known. The Dice
+Coefficient is used as an objective criterion to measure the quality of
+segmentation. The results show that the proposed CG approach compares favorably
+with other variants of Hidden Markov Random Field segmentation algorithms.
+
+S-folds are generalizations of orientifolds in type IIB string theory, such
+that the geometric identifications are accompanied by non-trivial S-duality
+transformations. They were recently used by Garcia-Etxebarria and Regalado to
+provide the first construction of four dimensional N=3 superconformal theories.
+In this note, we classify the different variants of these N=3 preserving
+S-folds, distinguished by an analog of discrete torsion, using both a direct
+analysis of the different torsion classes and the compactification of the
+S-folds to three dimensional M-theory backgrounds. Upon adding D3-branes, these
+variants lead to different classes of N=3 superconformal field theories. We
+also analyze the holographic duals of these theories, and in particular clarify
+the role of discrete gauge and global symmetries in holography.
+  In the main part of the paper, certain properties of cohomology groups
+associated to the S-folds were conjectured and used. This arXiv version
+includes an appendix written by Kiyonori Gomi in 2023 providing the proofs of
+the required properties using the technique of Borel equivariant cohomology,
+whose brief review is also provided.
+
+In this paper we introduce and study a new family of combinatorial simplicial
+complexes, which we call immediate snapshot complexes. Our construction and
+terminology is strongly motivated by theoretical distributed computing, as
+these complexes are combinatorial models of the standard protocol complexes
+associated to immediate snapshot read/write shared memory communication model.
+In order to define the immediate snapshot complexes we need a new combinatorial
+object, which we call a witness structure. These objects are indexing the
+simplices in the immediate snapshot complexes, while a special operation on
+them, called ghosting, describes the combinatorics of taking simplicial
+boundary. In general, we develop the theory of witness structures and use it to
+prove several combinatorial as well as topological properties of the immediate
+snapshot complexes.
+
+Let $\mathscr{N}(b)$ be the set of real numbers which are normal to base $b$.
+A well-known result of H. Ki and T. Linton is that $\mathscr{N}(b)$ is
+$\boldsymbol{\Pi}^0_3$-complete. We show that the set $\mathscr{N}(b)$ of reals
+which preserve $\mathscr{N}(b)$ under addition is also
+$\boldsymbol{\Pi}^0_3$-complete. We use the characteriztion of $\mathscr{N}(b)$
+given by G. Rauzy in terms of an entropy-like quantity called the noise. It
+follows from our results that no further characteriztion theorems could result
+in a still better bound on the complexity of $\mathscr{N}(b)$. We compute the
+exact descriptive complexity of other naturally occurring sets associated with
+noise. One of these is complete at the $\boldsymbol{\Pi}^0_4$ level. Finally,
+we get upper and lower bounds on the Hausdorff dimension of the level sets
+associated with the noise.
+
+This paper considers how to separate text and/or graphics from smooth
+background in screen content and mixed document images and proposes two
+approaches to perform this segmentation task. The proposed methods make use of
+the fact that the background in each block is usually smoothly varying and can
+be modeled well by a linear combination of a few smoothly varying basis
+functions, while the foreground text and graphics create sharp discontinuity.
+The algorithms separate the background and foreground pixels by trying to fit
+background pixel values in the block into a smooth function using two different
+schemes. One is based on robust regression, where the inlier pixels will be
+considered as background, while remaining outlier pixels will be considered
+foreground. The second approach uses a sparse decomposition framework where the
+background and foreground layers are modeled with a smooth and sparse
+components respectively. These algorithms have been tested on images extracted
+from HEVC standard test sequences for screen content coding, and are shown to
+have superior performance over previous approaches. The proposed methods can be
+used in different applications such as text extraction, separate coding of
+background and foreground for compression of screen content, and medical image
+segmentation.
+
+Contemporary domain adaptive semantic segmentation aims to address data
+annotation challenges by assuming that target domains are completely
+unannotated. However, annotating a few target samples is usually very
+manageable and worthwhile especially if it improves the adaptation performance
+substantially. This paper presents SSDAS, a Semi-Supervised Domain Adaptive
+image Segmentation network that employs a few labeled target samples as anchors
+for adaptive and progressive feature alignment between labeled source samples
+and unlabeled target samples. We position the few labeled target samples as
+references that gauge the similarity between source and target features and
+guide adaptive inter-domain alignment for learning more similar source
+features. In addition, we replace the dissimilar source features by
+high-confidence target features continuously during the iterative training
+process, which achieves progressive intra-domain alignment between confident
+and unconfident target features. Extensive experiments show the proposed SSDAS
+greatly outperforms a number of baselines, i.e., UDA-based semantic
+segmentation and SSDA-based image classification. In addition, SSDAS is
+complementary and can be easily incorporated into UDA-based methods with
+consistent improvements in domain adaptive semantic segmentation.
+
+Cluster states can be used to perform measurement-based quantum computation.
+The cluster state is a useful resource, because once it has been generated only
+local operations and measurements are needed to perform universal quantum
+computation. In this paper, we explore techniques for quickly and
+deterministically building a cluster state. In particular we consider
+generating cluster states on a qubus quantum computer, a computational
+architecture which uses a continuous variable ancilla to generate interactions
+between qubits. We explore several techniques for building the cluster, with
+the number of operations required depending on whether we allow the ability to
+destroy previously created controlled-phase links between qubits. In the case
+where we can not destroy these links, we show how to create an n x m cluster
+using just 3nm -2n -3m/2 + 3 operations. This gives more than a factor of 2
+saving over a naive method. Further savings can be obtained if we include the
+ability to destroy links, in which case we only need (8nm-4n-4m-8)/3
+operations. Unfortunately the latter scheme is more complicated so choosing the
+correct order to interact the qubits is considerably more difficult. A half way
+scheme, that keeps a modular generation but saves additional operations over
+never destroying links requires only 3nm-2n-2m+4 operations. The first scheme
+and the last scheme are the most practical for building a cluster state because
+they split up the generation into the repetition of simple sections.
+
+Classical gravity can be described as a relational dynamical system without
+ever appealing to spacetime or its geometry. This description is the so-called
+shape dynamics description of gravity. The existence of relational first
+principles from which the shape dynamics description of gravity can be derived
+is a motivation to consider shape dynamics (rather than GR) as the fundamental
+description of gravity. Adopting this point of view leads to the question: What
+is the role of spacetime in the shape dynamics description of gravity? This
+question contains many aspects: Compatibility of shape dynamics with the
+description of gravity in terms of spacetime geometry, the role of local
+Minkowski space, universality of spacetime geometry and the nature of quantum
+particles, which can no longer be assumed to be irreducible representations of
+the Poincare group. In this contribution I derive effective spacetime
+structures by considering how matter fluctuations evolve along with shape
+dynamics. This evolution reveals an "experienced spacetime geometry." This
+leads (in an idealized approximation) to local Minkowski space and causal
+relations. The small scale structure of the emergent geometric picture depends
+on the specific probes used to experience spacetime, which limits the
+applicability of effective spacetime to describe shape dynamics. I conclude
+with discussing the nature of quantum fluctuations (particles) in shape
+dynamics and how local Minkowski spacetime emerges from the evolution of
+quantum particles.
+
+In this paper, a novel label fusion method is proposed for brain magnetic
+resonance image segmentation. This label fusion method is formulated on a
+graph, which embraces both label priors from atlases and anatomical priors from
+target image. To represent a pixel in a comprehensive way, three kinds of
+feature vectors are generated, including intensity, gradient and structural
+signature. To select candidate atlas nodes for fusion, rather than exact
+searching, randomized k-d tree with spatial constraint is introduced as an
+efficient approximation for high-dimensional feature matching. Feature
+Sensitive Label Prior (FSLP), which takes both the consistency and variety of
+different features into consideration, is proposed to gather atlas priors. As
+FSLP is a non-convex problem, one heuristic approach is further designed to
+solve it efficiently. Moreover, based on the anatomical knowledge, parts of the
+target pixels are also employed as graph seeds to assist the label fusion
+process and an iterative strategy is utilized to gradually update the label
+map. The comprehensive experiments carried out on two publicly available
+databases give results to demonstrate that the proposed method can obtain
+better segmentation quality.
+
+The 3D volumetric shape of the heart's left ventricle (LV) myocardium (MYO)
+wall provides important information for diagnosis of cardiac disease and
+invasive procedure navigation. Many cardiac image segmentation methods have
+relied on detection of region-of-interest as a pre-requisite for shape
+segmentation and modeling. With segmentation results, a 3D surface mesh and a
+corresponding point cloud of the segmented cardiac volume can be reconstructed
+for further analyses. Although state-of-the-art methods (e.g., U-Net) have
+achieved decent performance on cardiac image segmentation in terms of accuracy,
+these segmentation results can still suffer from imaging artifacts and noise,
+which will lead to inaccurate shape modeling results. In this paper, we propose
+a PC-U net that jointly reconstructs the point cloud of the LV MYO wall
+directly from volumes of 2D CT slices and generates its segmentation masks from
+the predicted 3D point cloud. Extensive experimental results show that by
+incorporating a shape prior from the point cloud, the segmentation masks are
+more accurate than the state-of-the-art U-Net results in terms of Dice's
+coefficient and Hausdorff distance.The proposed joint learning framework of our
+PC-U net is beneficial for automatic cardiac image analysis tasks because it
+can obtain simultaneously the 3D shape and segmentation of the LV MYO walls.
+
+The Fourier-based diffraction approach is an established method to extract
+order and symmetry propertiesfrom a given point set. We want to investigate a
+different method for planar sets which works in direct spaceand relies on
+reduction of the point set information to its angular component relative to a
+chosen referenceframe. The object of interest is the distribution of the
+spacings of these angular components, which can for instance beencoded as a
+density function on $\Real_{+}$. In fact, this \emph{radial projection} method
+is not entirely new, andthe most natural choice of a point set, the integer
+lattice $\Integer^2$, is already well understood. We focus on the radial
+projection of aperiodic point sets and study the relation between the
+resultingdistribution and properties of the underlying tiling, like symmetry,
+order and the algebraic type of theinflation multiplier.

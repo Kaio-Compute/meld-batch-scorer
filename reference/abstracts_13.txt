@@ -1,0 +1,313 @@
+This work introduces pyramidal convolution (PyConv), which is capable of
+processing the input at multiple filter scales. PyConv contains a pyramid of
+kernels, where each level involves different types of filters with varying size
+and depth, which are able to capture different levels of details in the scene.
+On top of these improved recognition capabilities, PyConv is also efficient
+and, with our formulation, it does not increase the computational cost and
+parameters compared to standard convolution. Moreover, it is very flexible and
+extensible, providing a large space of potential network architectures for
+different applications. PyConv has the potential to impact nearly every
+computer vision task and, in this work, we present different architectures
+based on PyConv for four main tasks on visual recognition: image
+classification, video action classification/recognition, object detection and
+semantic image segmentation/parsing. Our approach shows significant
+improvements over all these core tasks in comparison with the baselines. For
+instance, on image recognition, our 50-layers network outperforms in terms of
+recognition performance on ImageNet dataset its counterpart baseline ResNet
+with 152 layers, while having 2.39 times less parameters, 2.52 times lower
+computational complexity and more than 3 times less layers. On image
+segmentation, our novel framework sets a new state-of-the-art on the
+challenging ADE20K benchmark for scene parsing. Code is available at:
+https://github.com/iduta/pyconv
+
+Assigning meaning to parts of image data is the goal of semantic image
+segmentation. Machine learning methods, specifically supervised learning is
+commonly used in a variety of tasks formulated as semantic segmentation. One of
+the major challenges in the supervised learning approaches is expressing and
+collecting the rich knowledge that experts have with respect to the meaning
+present in the image data. Towards this, typically a fixed set of labels is
+specified and experts are tasked with annotating the pixels, patches or
+segments in the images with the given labels. In general, however, the set of
+classes does not fully capture the rich semantic information present in the
+images. For example, in medical imaging such as histology images, the different
+parts of cells could be grouped and sub-grouped based on the expertise of the
+pathologist.
+  To achieve such a precise semantic representation of the concepts in the
+image, we need access to the full depth of knowledge of the annotator. In this
+work, we develop a novel approach to collect segmentation annotations from
+experts based on psychometric testing. Our method consists of the psychometric
+testing procedure, active query selection, query enhancement, and a deep metric
+learning model to achieve a patch-level image embedding that allows for
+semantic segmentation of images. We show the merits of our method with
+evaluation on the synthetically generated image, aerial image and histology
+image.
+
+Semantic segmentation models trained on public datasets have achieved great
+success in recent years. However, these models didn't consider the
+personalization issue of segmentation though it is important in practice. In
+this paper, we address the problem of personalized image segmentation. The
+objective is to generate more accurate segmentation results on unlabeled
+personalized images by investigating the data's personalized traits. To open up
+future research in this area, we collect a large dataset containing various
+users' personalized images called PIS (Personalized Image Semantic
+Segmentation). We also survey some recent researches related to this problem
+and report their performance on our dataset. Furthermore, by observing the
+correlation among a user's personalized images, we propose a baseline method
+that incorporates the inter-image context when segmenting certain images.
+Extensive experiments show that our method outperforms the existing methods on
+the proposed dataset. The code and the PIS dataset will be made publicly
+available.
+
+Image normalization is a building block in medical image analysis.
+Conventional approaches are customarily utilized on a per-dataset basis. This
+strategy, however, prevents the current normalization algorithms from fully
+exploiting the complex joint information available across multiple datasets.
+Consequently, ignoring such joint information has a direct impact on the
+performance of segmentation algorithms. This paper proposes to revisit the
+conventional image normalization approach by instead learning a common
+normalizing function across multiple datasets. Jointly normalizing multiple
+datasets is shown to yield consistent normalized images as well as an improved
+image segmentation. To do so, a fully automated adversarial and task-driven
+normalization approach is employed as it facilitates the training of realistic
+and interpretable images while keeping performance on-par with the
+state-of-the-art. The adversarial training of our network aims at finding the
+optimal transfer function to improve both the segmentation accuracy and the
+generation of realistic images. We evaluated the performance of our normalizer
+on both infant and adult brains images from the iSEG, MRBrainS and ABIDE
+datasets. Results reveal the potential of our normalization approach for
+segmentation, with Dice improvements of up to 57.5% over our baseline. Our
+method can also enhance data availability by increasing the number of samples
+available when learning from multiple imaging domains.
+
+That most deep learning models are purely data driven is both a strength and
+a weakness. Given sufficient training data, the optimal model for a particular
+problem can be learned. However, this is usually not the case and so instead
+the model is either learned from scratch from a limited amount of training data
+or pre-trained on a different problem and then fine-tuned. Both of these
+situations are potentially suboptimal and limit the generalizability of the
+model. Inspired by this, we investigate methods to inform or guide deep
+learning models for geospatial image analysis to increase their performance
+when a limited amount of training data is available or when they are applied to
+scenarios other than which they were trained on. In particular, we exploit the
+fact that there are certain fundamental rules as to how things are distributed
+on the surface of the Earth and these rules do not vary substantially between
+locations. Based on this, we develop a novel feature pooling method for
+convolutional neural networks using Getis-Ord Gi* analysis from geostatistics.
+Experimental results show our proposed pooling function has significantly
+better generalization performance compared to a standard data-driven approach
+when applied to overhead image segmentation.
+
+Suppose you're on a game show, and you're given the choice of three doors:
+Behind one door is a car; behind the others, goats. You pick a door, say No. 1,
+and the host, who knows what's behind the doors, opens another door, say No. 3,
+which has a goat. He then says to you, ``Do you want to pick door No. 2?'' Is
+it to your advantage to switch your choice? The answer is ``yes'' but the
+literature offers many reasons why this is the correct answer. The present
+paper argues that the most common reasoning found in introductory statistics
+texts, depending on making a number of ``obvious'' or ``natural'' assumptions
+and then computing a conditional probability, is a classical example of
+solution driven science. The best reason to switch is to be found in von
+Neumann's minimax theorem from game theory, rather than in Bayes' theorem.
+
+In this study, a machine learning algorithm is used for disaggregation of
+SMAP brightness temperatures (T$_{\textrm{B}}$) from 36km to 9km. It uses image
+segmentation to cluster the study region based on meteorological and land cover
+similarity, followed by a support vector machine based regression that computes
+the value of the disaggregated T$_{\textrm{B}}$ at all pixels. High resolution
+remote sensing products such as land surface temperature, normalized difference
+vegetation index, enhanced vegetation index, precipitation, soil texture, and
+land-cover were used for disaggregation. The algorithm was implemented in Iowa,
+United States, from April to July 2015, and compared with the SMAP L3_SM_AP
+T$_{\textrm{B}}$ product at 9km. It was found that the disaggregated
+T$_{\textrm{B}}$ were very similar to the SMAP-T$_{\textrm{B}}$ product, even
+for vegetated areas with a mean difference $\leq$ 5K. However, the standard
+deviation of the disaggregation was lower by 7K than that of the AP product.
+The probability density functions of the disaggregated T$_{\textrm{B}}$ were
+similar to the SMAP-T$_{\textrm{B}}$. The results indicate that this algorithm
+may be used for disaggregating T$_{\textrm{B}}$ using complex non-linear
+correlations on a grid.
+
+The ability of neural networks to continuously learn and adapt to new tasks
+while retaining prior knowledge is crucial for many applications. However,
+current neural networks tend to forget previously learned tasks when trained on
+new ones, i.e., they suffer from Catastrophic Forgetting (CF). The objective of
+Continual Learning (CL) is to alleviate this problem, which is particularly
+relevant for medical applications, where it may not be feasible to store and
+access previously used sensitive patient data. In this work, we propose a
+Continual Learning approach for brain segmentation, where a single network is
+consecutively trained on samples from different domains. We build upon an
+importance driven approach and adapt it for medical image segmentation.
+Particularly, we introduce learning rate regularization to prevent the loss of
+the network's knowledge. Our results demonstrate that directly restricting the
+adaptation of important network parameters clearly reduces Catastrophic
+Forgetting for segmentation across domains.
+
+Let p be a prime. Every finite group G has a normal series each of whose
+quotients either is p-soluble or is a direct product of nonabelian simple
+groups of orders divisible by p. The non-p-soluble length of G is defined as
+the minimal number of non-p-soluble quotients in a series of this kind.
+  We deal with the question whether, for a given prime p and a given proper
+group variety V, there is a bound for the non-p-soluble length of finite groups
+whose Sylow p-subgroups belong to V. Let the word w be a multilinear
+commutator. In the present paper we answer the question in the affirmative in
+the case where p is odd and the variety is the one of groups in which the
+w-values have orders dividing a fixed number.
+
+We construct a mesoscale model of colloidal suspensions that contain solutes
+reversibly adsorbing onto the colloidal particle surfaces. The present model
+describes the coupled dynamics of the colloidal particles, the host fluid, and
+the solutes through the Newton-Euler equations of motion, the hydrodynamic
+equations, and the advection-diffusion equation, respectively. The solute
+adsorption is modeled through a square-well potential, which represents a
+short-range attractive interaction between a particle and a solute molecule.
+The present model is formulated to be solved through direct numerical
+simulations. Some numerical results are presented to validate the simulations.
+The present model enables investigations of solute adsorption effects in the
+presence of a fluid flow and an inhomogeneous solute concentration
+distribution.
+
+In the world of modern financial theory, portfolio construction has
+traditionally operated under at least one of two central assumptions: the
+constraints are derived from a utility function and/or the multivariate
+probability distribution of the underlying asset returns is fully known. In
+practice, both the performance criteria and the informational structure are
+markedly different: risk-taking agents are mandated to build portfolios by
+primarily constraining the tails of the portfolio return to satisfy VaR, stress
+testing, or expected shortfall (CVaR) conditions, and are largely ignorant
+about the remaining properties of the probability distributions. As an
+alternative, we derive the shape of portfolio distributions which have maximum
+entropy subject to real-world left-tail constraints and other expectations. Two
+consequences are (i) the left-tail constraints are sufficiently powerful to
+overide other considerations in the conventional theory, rendering individual
+portfolio components of limited relevance; and (ii) the "barbell" payoff
+(maximal certainty/low risk on one side, maximum uncertainty on the other)
+emerges naturally from this construction.
+
+The standard method of "measuring" quantum wavefunction is the technique of
+{\it indirect} quantum state tomography. Owing to conceptual novelty and
+possible advantages, an alternative {\it direct} scheme was proposed and
+demonstrated recently in quantum optics system. In this work we present a study
+on the direct scheme of measuring qubit state in the circuit QED system, based
+on weak measurement and weak value concepts. To be applied to generic parameter
+conditions, our formulation and analysis are carried out for finite strength
+weak measurement, and in particular beyond the bad-cavity and weak-response
+limits. The proposed study is accessible to the present state-of-the-art
+circuit-QED experiments.
+
+The ability to detect change-points in a dynamic network or a time series of
+graphs is an increasingly important task in many applications of the emerging
+discipline of graph signal processing. This paper formulates change-point
+detection as a hypothesis testing problem in terms of a generative latent
+position model, focusing on the special case of the Stochastic Block Model time
+series. We analyze two classes of scan statistics, based on distinct underlying
+locality statistics presented in the literature. Our main contribution is the
+derivation of the limiting distributions and power characteristics of the
+competing scan statistics. Performance is compared theoretically, on synthetic
+data, and on the Enron email corpus. We demonstrate that both statistics are
+admissible in one simple setting, while one of the statistics is inadmissible a
+second setting.
+
+In this paper we propose a vision system that performs image Super Resolution
+(SR) with selectivity. Conventional SR techniques, either by multi-image fusion
+or example-based construction, have failed to capitalize on the intrinsic
+structural and semantic context in the image, and performed "blind" resolution
+recovery to the entire image area. By comparison, we advocate example-based
+selective SR whereby selectivity is exemplified in three aspects: region
+selectivity (SR only at object regions), source selectivity (object SR with
+trained object dictionaries), and refinement selectivity (object boundaries
+refinement using matting). The proposed system takes over-segmented
+low-resolution images as inputs, assimilates recent learning techniques of
+sparse coding (SC) and grouped multi-task lasso (GMTL), and leads eventually to
+a framework for joint figure-ground separation and interest object SR. The
+efficiency of our framework is manifested in our experiments with subsets of
+the VOC2009 and MSRC datasets. We also demonstrate several interesting vision
+applications that can build on our system.
+
+Although having achieved great success in medical image segmentation, deep
+learning-based approaches usually require large amounts of well-annotated data,
+which can be extremely expensive in the field of medical image analysis.
+Unlabeled data, on the other hand, is much easier to acquire. Semi-supervised
+learning and unsupervised domain adaptation both take the advantage of
+unlabeled data, and they are closely related to each other. In this paper, we
+propose uncertainty-aware multi-view co-training (UMCT), a unified framework
+that addresses these two tasks for volumetric medical image segmentation. Our
+framework is capable of efficiently utilizing unlabeled data for better
+performance. We firstly rotate and permute the 3D volumes into multiple views
+and train a 3D deep network on each view. We then apply co-training by
+enforcing multi-view consistency on unlabeled data, where an uncertainty
+estimation of each view is utilized to achieve accurate labeling. Experiments
+on the NIH pancreas segmentation dataset and a multi-organ segmentation dataset
+show state-of-the-art performance of the proposed framework on semi-supervised
+medical image segmentation. Under unsupervised domain adaptation settings, we
+validate the effectiveness of this work by adapting our multi-organ
+segmentation model to two pathological organs from the Medical Segmentation
+Decathlon Datasets. Additionally, we show that our UMCT-DA model can even
+effectively handle the challenging situation where labeled source data is
+inaccessible, demonstrating strong potentials for real-world applications.
+
+Deep Convolutional Neural Networks (DCNNs) are used extensively in medical
+image segmentation and hence 3D navigation for robot-assisted Minimally
+Invasive Surgeries (MISs). However, current DCNNs usually use down sampling
+layers for increasing the receptive field and gaining abstract semantic
+information. These down sampling layers decrease the spatial dimension of
+feature maps, which can be detrimental to image segmentation. Atrous
+convolution is an alternative for the down sampling layer. It increases the
+receptive field whilst maintains the spatial dimension of feature maps. In this
+paper, a method for effective atrous rate setting is proposed to achieve the
+largest and fully-covered receptive field with a minimum number of atrous
+convolutional layers. Furthermore, a new and full resolution DCNN - Atrous
+Convolutional Neural Network (ACNN), which incorporates cascaded atrous
+II-blocks, residual learning and Instance Normalization (IN) is proposed.
+Application results of the proposed ACNN to Magnetic Resonance Imaging (MRI)
+and Computed Tomography (CT) image segmentation demonstrate that the proposed
+ACNN can achieve higher segmentation Intersection over Unions (IoUs) than U-Net
+and Deeplabv3+, but with reduced trainable parameters.
+
+Edge detection is a critical component of many vision systems, including
+object detectors and image segmentation algorithms. Patches of edges exhibit
+well-known forms of local structure, such as straight lines or T-junctions. In
+this paper we take advantage of the structure present in local image patches to
+learn both an accurate and computationally efficient edge detector. We
+formulate the problem of predicting local edge masks in a structured learning
+framework applied to random decision forests. Our novel approach to learning
+decision trees robustly maps the structured labels to a discrete space on which
+standard information gain measures may be evaluated. The result is an approach
+that obtains realtime performance that is orders of magnitude faster than many
+competing state-of-the-art approaches, while also achieving state-of-the-art
+edge detection results on the BSDS500 Segmentation dataset and NYU Depth
+dataset. Finally, we show the potential of our approach as a general purpose
+edge detector by showing our learned edge models generalize well across
+datasets.
+
+The interpretation of quantum mechanics is an area of increasing interest to
+many working physicists. In particular, interest has come from those involved
+in quantum computing and information theory, as there has always been a strong
+foundational element in this field. This paper introduces one interpretation of
+quantum mechanics, a modern `many-worlds' theory, from the perspective of
+quantum computation. Reasons for seeking to interpret quantum mechanics are
+discussed, then the specific `neo-Everettian' theory is introduced and its
+claim as the best available interpretation defended. The main objections to the
+interpretation, including the so-called ``problem of probability'' are shown to
+fail. The local nature of the interpretation is demonstrated, and the
+implications of this both for the interpretation and for quantum mechanics more
+generally are discussed. Finally, the consequences of the theory for quantum
+computation are investigated, and common objections to using many worlds to
+describe quantum computing are answered. We find that using this particular
+many-worlds theory as a physical foundation for quantum computation gives
+several distinct advantages over other interpretations, and over not
+interpreting quantum theory at all.
+
+Computer vision has shown promising results in medical image processing.
+Pneumothorax is a deadly condition and if not diagnosed and treated at time
+then it causes death. It can be diagnosed with chest X-ray images. We need an
+expert and experienced radiologist to predict whether a person is suffering
+from pneumothorax or not by looking at the chest X-ray images. Everyone does
+not have access to such a facility. Moreover, in some cases, we need quick
+diagnoses. So we propose an image segmentation model to predict and give the
+output a mask that will assist the doctor in taking this crucial decision. Deep
+Learning has proved their worth in many areas and outperformed man
+state-of-the-art models. We want to use the power of these deep learning model
+to solve this problem. We have used U-net [13] architecture with ResNet [17] as
+a backbone and achieved promising results. U-net [13] performs very well in
+medical image processing and semantic segmentation. Our problem falls in the
+semantic segmentation category.

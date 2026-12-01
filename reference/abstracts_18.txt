@@ -1,0 +1,300 @@
+Let $\mathbf{G}$ be a reductive group defined over $\mathbb{Q}$ and let
+$\mathfrak{S}$ be a Siegel set in $\mathbf{G}(\mathbb{R})$. The Siegel property
+tells us that there are only finitely many $\gamma \in \mathbf{G}(\mathbb{Q})$
+of bounded determinant and denominator for which the translate
+$\gamma.\mathfrak{S}$ intersects $\mathfrak{S}$. We prove a bound for the
+height of these $\gamma$ which is polynomial with respect to the determinant
+and denominator. The bound generalises a result of Habegger and Pila dealing
+with the case of $\mathbf{GL}_2$, and has applications to the Zilber--Pink
+conjecture on unlikely intersections in Shimura varieties.
+  In addition we prove that if $\mathbf{H}$ is a subgroup of $\mathbf{G}$, then
+every Siegel set for $\mathbf{H}$ is contained in a finite union of
+$\mathbf{G}(\mathbb{Q})$-translates of a Siegel set for $\mathbf{G}$).
+
+Considering the scarcity of medical data, most datasets in medical image
+analysis are an order of magnitude smaller than those of natural images.
+However, most Network Architecture Search (NAS) approaches in medical images
+focused on specific datasets and did not take into account the generalization
+ability of the learned architectures on unseen datasets as well as different
+domains. In this paper, we address this point by proposing to search for
+generalizable U-shape architectures on a composited dataset that mixes medical
+images from multiple segmentation tasks and domains creatively, which is named
+MixSearch. Specifically, we propose a novel approach to mix multiple
+small-scale datasets from multiple domains and segmentation tasks to produce a
+large-scale dataset. Then, a novel weaved encoder-decoder structure is designed
+to search for a generalized segmentation network in both cell-level and
+network-level. The network produced by the proposed MixSearch framework
+achieves state-of-the-art results compared with advanced encoder-decoder
+networks across various datasets.
+
+In this paper, we develop a loop group description of harmonic maps
+$\mathcal{F}: M \rightarrow G/K$ ``of finite uniton type", from a Riemann
+surface $M$ into inner symmetric spaces of compact or non-compact type. This
+develops work of Uhlenbeck, Segal, and Burstall-Guest to non-compact inner
+symmetric spaces. To be more concrete, we prove that every harmonic map of
+finite uniton type from any Riemann surface into any compact or non-compact
+inner symmetric space has a normalized potential taking values in some
+nilpotent Lie subalgebra, as well as a normalized frame with initial condition
+identity. This provides a straightforward way to construct all such harmonic
+maps. We also illustrate the above results exclusively by Willmore surfaces,
+since this problem is motivated by the study of Willmore two-spheres in
+spheres.
+
+In this paper, we propose spatial propagation networks for learning the
+affinity matrix for vision tasks. We show that by constructing a row/column
+linear propagation model, the spatially varying transformation matrix exactly
+constitutes an affinity matrix that models dense, global pairwise relationships
+of an image. Specifically, we develop a three-way connection for the linear
+propagation model, which (a) formulates a sparse transformation matrix, where
+all elements can be the output from a deep CNN, but (b) results in a dense
+affinity matrix that effectively models any task-specific pairwise similarity
+matrix. Instead of designing the similarity kernels according to image features
+of two points, we can directly output all the similarities in a purely
+data-driven manner. The spatial propagation network is a generic framework that
+can be applied to many affinity-related tasks, including but not limited to
+image matting, segmentation and colorization, to name a few. Essentially, the
+model can learn semantically-aware affinity values for high-level vision tasks
+due to the powerful learning capability of the deep neural network classifier.
+We validate the framework on the task of refinement for image segmentation
+boundaries. Experiments on the HELEN face parsing and PASCAL VOC-2012 semantic
+segmentation tasks show that the spatial propagation network provides a
+general, effective and efficient solution for generating high-quality
+segmentation results.
+
+Neural Architecture Search (NAS) has shown great potentials in automatically
+designing scalable network architectures for dense image predictions. However,
+existing NAS algorithms usually compromise on restricted search space and
+search on proxy task to meet the achievable computational demands. To allow as
+wide as possible network architectures and avoid the gap between target and
+proxy dataset, we propose a Densely Connected NAS (DCNAS) framework, which
+directly searches the optimal network structures for the multi-scale
+representations of visual information, over a large-scale target dataset.
+Specifically, by connecting cells with each other using learnable weights, we
+introduce a densely connected search space to cover an abundance of mainstream
+network designs. Moreover, by combining both path-level and channel-level
+sampling strategies, we design a fusion module to reduce the memory consumption
+of ample search space. We demonstrate that the architecture obtained from our
+DCNAS algorithm achieves state-of-the-art performances on public semantic image
+segmentation benchmarks, including 84.3% on Cityscapes, and 86.9% on PASCAL VOC
+2012. We also retain leading performances when evaluating the architecture on
+the more challenging ADE20K and Pascal Context dataset.
+
+In recent years, deep learning has rapidly become a method of choice for the
+segmentation of medical images. Deep Neural Network (DNN) architectures such as
+UNet have achieved state-of-the-art results on many medical datasets. To
+further improve the performance in the segmentation task, we develop an
+ensemble system which combines various deep learning architectures. We propose
+a two-layer ensemble of deep learning models for the segmentation of medical
+images. The prediction for each training image pixel made by each model in the
+first layer is used as the augmented data of the training image for the second
+layer of the ensemble. The prediction of the second layer is then combined by
+using a weights-based scheme in which each model contributes differently to the
+combined result. The weights are found by solving linear regression problems.
+Experiments conducted on two popular medical datasets namely CAMUS and
+Kvasir-SEG show that the proposed method achieves better results concerning two
+performance metrics (Dice Coefficient and Hausdorff distance) compared to some
+well-known benchmark algorithms.
+
+We theoretically examine the optomechanical interaction between a rotating
+nanoparticle and an orbital angular momentum-carrying optical cavity mode.
+Specifically, we consider a dielectric nanosphere rotating uniformly in a
+ring-shaped optical potential inside a Fabry-Perot resonator. The motion of the
+particle is probed by a weak angular lattice, created by introducing two
+additional degenerate Laguerre-Gaussian cavity modes carrying equal and
+opposite orbital angular momenta. We demonstrate that the rotation frequency of
+the nanoparticle is imprinted on the probe optical mode, via the Doppler shift,
+and thus may be sensed experimentally using homodyne detection. We show
+analytically that the effect of the optical probe on the particle rotation
+vanishes in the regime of linear response, resulting in an accurate frequency
+measurement. We also numerically characterize the degradation of the
+measurement accuracy when the system is driven in the nonlinear regime. Our
+results are relevant to rotational Doppler velocimetry and to studies of
+rotational Brownian motion in a periodic lattice.
+
+The latent block model is used to simultaneously rank the rows and columns of
+a matrix to reveal a block structure. The algorithms used for estimation are
+often time consuming. However, recent work shows that the log-likelihood ratios
+are equivalent under the complete and observed (with unknown labels) models and
+the groups posterior distribution to converge as the size of the data increases
+to a Dirac mass located at the actual groups configuration. Based on these
+observations, the algorithm $Largest$ $Gaps$ is proposed in this paper to
+perform clustering using only the marginals of the matrix, when the number of
+blocks is very small with respect to the size of the whole matrix in the case
+of binary data. In addition, a model selection method is incorporated with a
+proof of its consistency. Thus, this paper shows that studying simplistic
+configurations (few blocks compared to the size of the matrix or very
+contrasting blocks) with complex algorithms is useless since the marginals
+already give very good parameter and classification estimates.
+
+In this paper, after reviewing the main points of image encryption and
+threshold function, we introduce the methods of chaotic image encryption based
+on pseudorandom bit padding that the bits be generated by the novel generalized
+threshold function (segmentation and self-similarity) methods. These methods
+decrease periodic effect of the ergodic dynamical systems in randomness of the
+chaotic image encryption. The essential idea of this paper is that given
+threshold functions of the ergodic dynamical systems. To evaluate the security
+of the cipher image of this scheme, the key space analysis, the correlation of
+two adjacent pixels and differential attack were performed. This scheme tries
+to improve the problem of failure of encryption such as small key space and
+level of security.
+
+A Short-Baseline Neutrino (SBN) physics program of three LAr-TPC detectors
+located along the Booster Neutrino Beam (BNB) at Fermilab is presented. This
+new SBN Program will deliver a rich and compelling physics opportunity,
+including the ability to resolve a class of experimental anomalies in neutrino
+physics and to perform the most sensitive search to date for sterile neutrinos
+at the eV mass-scale through both appearance and disappearance oscillation
+channels. Using data sets of 6.6e20 protons on target (P.O.T.) in the LAr1-ND
+and ICARUS T600 detectors plus 13.2e20 P.O.T. in the MicroBooNE detector, we
+estimate that a search for muon neutrino to electron neutrino appearance can be
+performed with ~5 sigma sensitivity for the LSND allowed (99% C.L.) parameter
+region. In this proposal for the SBN Program, we describe the physics analysis,
+the conceptual design of the LAr1-ND detector, the design and refurbishment of
+the T600 detector, the necessary infrastructure required to execute the
+program, and a possible reconfiguration of the BNB target and horn system to
+improve its performance for oscillation searches.
+
+Compared with common image segmentation tasks targeted at low-resolution
+images, higher resolution detailed image segmentation receives much less
+attention. In this paper, we propose and study a task named Meticulous Object
+Segmentation (MOS), which is focused on segmenting well-defined foreground
+objects with elaborate shapes in high resolution images (e.g. 2k - 4k). To this
+end, we propose the MeticulousNet which leverages a dedicated decoder to
+capture the object boundary details. Specifically, we design a Hierarchical
+Point-wise Refining (HierPR) block to better delineate object boundaries, and
+reformulate the decoding process as a recursive coarse to fine refinement of
+the object mask. To evaluate segmentation quality near object boundaries, we
+propose the Meticulosity Quality (MQ) score considering both the mask coverage
+and boundary precision. In addition, we collect a MOS benchmark dataset
+including 600 high quality images with complex objects. We provide
+comprehensive empirical evidence showing that MeticulousNet can reveal
+pixel-accurate segmentation boundaries and is superior to state-of-the-art
+methods for high resolution object segmentation tasks.
+
+Optical mode-splitting is an efficient tool to shape and fine-tune the
+spectral response of resonant nanophotonic devices. The active control of
+mode-splitting, however, is either small or accompanied by undesired resonance
+shifts, often much larger than the resonance-splitting. We report a control
+mechanism that enables reconfigurable and widely tunable mode-splitting while
+efficiently mitigating undesired resonance shifts. This is achieved by actively
+controlling the excitation of counter-traveling modes in coupled resonators.
+The transition from a large splitting (80 GHz) to a single-notch resonance is
+demonstrated using low power microheaters (35 mW). We show that the spurious
+resonance-shift in our device is only limited by thermal crosstalk and
+resonance-shift-free splitting control may be achieved.
+
+We study monic polynomials $Q_n(x)$ generated by a high order three-term
+recursion $xQ_n(x)=Q_{n+1}(x)+a_{n-p} Q_{n-p}(x)$ with arbitrary $p\geq 1$ and
+$a_n>0$ for all $n$. The recursion is encoded by a two-diagonal Hessenberg
+operator $H$. One of our main results is that, for periodic coefficients $a_n$
+and under certain conditions, the $Q_n$ are multiple orthogonal polynomials
+with respect to a Nikishin system of orthogonality measures supported on
+star-like sets in the complex plane. This improves a recent result of
+Aptekarev-Kalyagin-Saff where a formal connection with Nikishin systems was
+obtained in the case when $\sum_{n=0}^{\infty}|a_n-a|<\infty$ for some $a>0$.
+  An important tool in this paper is the study of "Riemann-Hilbert minors", or
+equivalently, the "generalized eigenvalues" of the Hessenberg matrix $H$. We
+prove interlacing relations for the generalized eigenvalues by using totally
+positive matrices. In the case of asymptotically periodic coefficients $a_n$,
+we find weak and ratio asymptotics for the Riemann-Hilbert minors and we obtain
+a connection with a vector equilibrium problem. We anticipate that in the
+future, the study of Riemann-Hilbert minors may prove useful for more general
+classes of multiple orthogonal polynomials.
+
+An important issue with oversampled FIR analysis filter banks (FBs) is to
+determine inverse synthesis FBs, when they exist. Given any complex oversampled
+FIR analysis FB, we first provide an algorithm to determine whether there
+exists an inverse FIR synthesis system. We also provide a method to ensure the
+Hermitian symmetry property on the synthesis side, which is serviceable to
+processing real-valued signals. As an invertible analysis scheme corresponds to
+a redundant decomposition, there is no unique inverse FB. Given a particular
+solution, we parameterize the whole family of inverses through a null space
+projection. The resulting reduced parameter set simplifies design procedures,
+since the perfect reconstruction constrained optimization problem is recast as
+an unconstrained optimization problem. The design of optimized synthesis FBs
+based on time or frequency localization criteria is then investigated, using a
+simple yet efficient gradient algorithm.
+
+This is the abstract. The results of measurements of X-ray photoelectron
+spectra (XPS) of a-SiO2-host material after pulsed implantation with [Mn+] and
+[Co+, Mn+]-ions as well as DFT-calculations are presented. The low-energy shift
+is found in XPS Si 2p and O 1s core-levels of single [Mn+] and dual [Co+, Mn+]
+pulsed ion-implanted a-SiO2 (E = 30 keV, D = 2*10^17 cm^-2) with respect to
+those of untreated a-SiO2.The similar changes are found in XPS Si 2p and O 1s
+of stishovite compared to those of quartz. This means that the pulsed
+ion-implantation induces the local high pressure effect which leads to an
+appearance of SiO6-structural units in alpha-SiO2 host, forming
+"stishovite-like" local atomic structure. This process can be described within
+electronic bonding transition from the four-fold "quartz-like" to six-fold
+"stishovite-like" high-pressure phase in SiO2 host-matrix. It is found that
+such octahedral conversion depends on the fluence and starts with doses higher
+than D = 3*10^16 cm^-2.
+
+In this note, recent results of studies of semileptonic B meson decays from
+\babar are discussed and preliminary results given. In particular, a recent
+measurement of $\mathcal{B}(B \to D^{(*)}\tau \nu)$ and the ratio
+$\mathcal{B}(B \to D^{(*)}\tau \nu)/\mathcal{B}(B \to D^{(*)}\ell \nu)$ is
+presented. For the $D^*$ mode, a branching fraction of
+$1.79\pm0.13\stat\pm0.17\syst$ is found, with a ratio of
+$0.325\pm0.023\stat\pm0.027\syst$. For the $D$ mode, the results are
+$1.04\pm0.12\stat\pm0.14\syst$ and $0.456\pm0.053\stat\pm0.056\syst$,
+respectively. In addition, a study of $B_s$ production and semileptonic decays
+using data collected in a center-of-mass energy region above the \Y4S resonance
+is discussed. The semileptonic branching fraction $\mathcal{B}(B_s \to \ell \nu
+X)$ is measured to be $9.9{}^{+2.6}_{-2.1}\stat{}^{+1.3}_{-2.0}\syst$.
+
+This work presents a region-growing image segmentation approach based on
+superpixel decomposition. From an initial contour-constrained over-segmentation
+of the input image, the image segmentation is achieved by iteratively merging
+similar superpixels into regions. This approach raises two key issues: (1) how
+to compute the similarity between superpixels in order to perform accurate
+merging and (2) in which order those superpixels must be merged together. In
+this perspective, we firstly introduce a robust adaptive multi-scale superpixel
+similarity in which region comparisons are made both at content and common
+border level. Secondly, we propose a global merging strategy to efficiently
+guide the region merging process. Such strategy uses an adpative merging
+criterion to ensure that best region aggregations are given highest priorities.
+This allows to reach a final segmentation into consistent regions with strong
+boundary adherence. We perform experiments on the BSDS500 image dataset to
+highlight to which extent our method compares favorably against other
+well-known image segmentation algorithms. The obtained results demonstrate the
+promising potential of the proposed approach.
+
+Consider the normal linear regression setup when the number of covariates p
+is much larger than the sample size n, and the covariates form correlated
+groups. The response variable y is not related to an entire group of covariates
+in all or none basis, rather the sparsity assumption persists within and
+between groups. We extend the traditional g-prior setup to this framework.
+Variable selection consistency of the proposed method is shown under fairly
+general conditions, assuming the covariates to be random and allowing the true
+model to grow with both n and p. For the purpose of implementation of the
+proposed g-prior method to high-dimensional setup, we propose two procedures.
+First, a group screening procedure, termed as group SIS (GSIS), and secondly, a
+novel stochastic search variable selection algorithm, termed as group informed
+variable selection algorithm (GiVSA), which uses the known group structure
+efficiently to explore the model space without discarding any covariate based
+on an initial screening. Screening consistency of GSIS, and theoretical mixing
+time of GiVSA are studied using the canonical path ensemble approach of Yang et
+al. (2016). Performance of the proposed prior with implementation of GSIS as
+well as GiVSA are validated using various simulated examples and a real data
+related to residential buildings.
+
+Semantic segmentation has achieved significant advances in recent years.
+While deep neural networks perform semantic segmentation well, their success
+rely on pixel level supervision which is expensive and time-consuming. Further,
+training using data from one domain may not generalize well to data from a new
+domain due to a domain gap between data distributions in the different domains.
+This domain gap is particularly evident in aerial images where visual
+appearance depends on the type of environment imaged, season, weather, and time
+of day when the environment is imaged. Subsequently, this distribution gap
+leads to severe accuracy loss when using a pretrained segmentation model to
+analyze new data with different characteristics. In this paper, we propose a
+novel unsupervised domain adaptation framework to address domain shift in the
+context of aerial semantic image segmentation. To this end, we solve the
+problem of domain shift by learn the soft label distribution difference between
+the source and target domains. Further, we also apply entropy minimization on
+the target domain to produce high-confident prediction rather than using
+high-confident prediction by pseudo-labeling. We demonstrate the effectiveness
+of our domain adaptation framework using the challenge image segmentation
+dataset of ISPRS, and show improvement over state-of-the-art methods in terms
+of various metrics.

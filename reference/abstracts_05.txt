@@ -1,0 +1,300 @@
+Medical image segmentation is an important step in medical image analysis.
+With the rapid development of convolutional neural network in image processing,
+deep learning has been used for medical image segmentation, such as optic disc
+segmentation, blood vessel detection, lung segmentation, cell segmentation,
+etc. Previously, U-net based approaches have been proposed. However, the
+consecutive pooling and strided convolutional operations lead to the loss of
+some spatial information. In this paper, we propose a context encoder network
+(referred to as CE-Net) to capture more high-level information and preserve
+spatial information for 2D medical image segmentation. CE-Net mainly contains
+three major components: a feature encoder module, a context extractor and a
+feature decoder module. We use pretrained ResNet block as the fixed feature
+extractor. The context extractor module is formed by a newly proposed dense
+atrous convolution (DAC) block and residual multi-kernel pooling (RMP) block.
+We applied the proposed CE-Net to different 2D medical image segmentation
+tasks. Comprehensive results show that the proposed method outperforms the
+original U-Net method and other state-of-the-art methods for optic disc
+segmentation, vessel detection, lung segmentation, cell contour segmentation
+and retinal optical coherence tomography layer segmentation.
+
+This review presents an in-depth study of the literature on segmentation
+methods applied in dental imaging. Ten segmentation methods were studied and
+categorized according to the type of the segmentation method (region-based,
+threshold-based, cluster-based, boundary-based or watershed-based), type of
+X-ray images used (intra-oral or extra-oral) and characteristics of the dataset
+used to evaluate the methods in the state-of-the-art works. We found that the
+literature has primarily focused on threshold-based segmentation methods (54%).
+80% of the reviewed papers have used intra-oral X-ray images in their
+experiments, demonstrating preference to perform segmentation on images of
+already isolated parts of the teeth, rather than using extra-oral X-rays, which
+show tooth structure of the mouth and bones of the face. To fill a scientific
+gap in the field, a novel data set based on extra-oral X-ray images are
+proposed here. A statistical comparison of the results found with the 10 image
+segmentation methods over our proposed data set comprised of 1,500 images is
+also carried out, providing a more comprehensive source of performance
+assessment. Discussion on limitations of the methods conceived over the past
+year as well as future perspectives on exploiting learning-based segmentation
+methods to improve performance are also provided.
+
+"Background subtraction" is an old technique for finding moving objects in a
+video sequence for example, cars driving on a freeway. The idea is that
+subtracting the current image from a timeaveraged background image will leave
+only nonstationary objects. It is, however, a crude approximation to the task
+of classifying each pixel of the current image; it fails with slow-moving
+objects and does not distinguish shadows from moving objects. The basic idea of
+this paper is that we can classify each pixel using a model of how that pixel
+looks when it is part of different classes. We learn a mixture-of-Gaussians
+classification model for each pixel using an unsupervised technique- an
+efficient, incremental version of EM. Unlike the standard image-averaging
+approach, this automatically updates the mixture component for each class
+according to likelihood of membership; hence slow-moving objects are handled
+perfectly. Our approach also identifies and eliminates shadows much more
+effectively than other techniques such as thresholding. Application of this
+method as part of the Roadwatch traffic surveillance project is expected to
+result in significant improvements in vehicle identification and tracking.
+
+We consider a single component reaction-diffusion equation in one dimension
+with bistable nonlinearity and a nonlocal space-fractional diffusion operator
+of Riesz-Feller type. Our main result shows the existence, uniqueness (up to
+translations) and stability of a traveling wave solution connecting two stable
+homogeneous steady states. In particular, we provide an extension to classical
+results on traveling wave solutions involving local diffusion. This extension
+to evolution equations with Riesz-Feller operators requires several technical
+steps. These steps are based upon an integral representation for Riesz-Feller
+operators, a comparison principle, regularity theory for space-fractional
+diffusion equations, and control of the far-field behavior.
+
+Video-based eye tracking is a valuable technique in various research fields.
+Numerous open-source eye tracking algorithms have been developed in recent
+years, primarily designed for general application with many different camera
+types. These algorithms do not, however, capitalize on the high frame rate of
+eye tracking cameras often employed in psychophysical studies. We present a
+pupil detection method that utilizes this high-speed property to obtain
+reliable predictions through recursive estimation about certain pupil
+characteristics in successive camera frames. These predictions are subsequently
+used to carry out novel image segmentation and classification routines to
+improve pupil detection performance. Based on results from hand-labelled eye
+images, our approach was found to have a greater detection rate, accuracy and
+speed compared to other recently published open-source pupil detection
+algorithms. The program's source code, together with a graphical user
+interface, can be downloaded at https://github.com/tbrouns/eyestalker
+
+The Dice score and Jaccard index are commonly used metrics for the evaluation
+of segmentation tasks in medical imaging. Convolutional neural networks trained
+for image segmentation tasks are usually optimized for (weighted)
+cross-entropy. This introduces an adverse discrepancy between the learning
+optimization objective (the loss) and the end target metric. Recent works in
+computer vision have proposed soft surrogates to alleviate this discrepancy and
+directly optimize the desired metric, either through relaxations (soft-Dice,
+soft-Jaccard) or submodular optimization (Lov\'asz-softmax). The aim of this
+study is two-fold. First, we investigate the theoretical differences in a risk
+minimization framework and question the existence of a weighted cross-entropy
+loss with weights theoretically optimized to surrogate Dice or Jaccard. Second,
+we empirically investigate the behavior of the aforementioned loss functions
+w.r.t. evaluation with Dice score and Jaccard index on five medical
+segmentation tasks. Through the application of relative approximation bounds,
+we show that all surrogates are equivalent up to a multiplicative factor, and
+that no optimal weighting of cross-entropy exists to approximate Dice or
+Jaccard measures. We validate these findings empirically and show that, while
+it is important to opt for one of the target metric surrogates rather than a
+cross-entropy-based loss, the choice of the surrogate does not make a
+statistical difference on a wide range of medical segmentation tasks.
+
+Isolated objects in asymptotically flat spacetimes in general relativity are
+characterized by their conserved charges associated with the
+Bondi-Metzner-Sachs (BMS) group. These charges include total energy, linear
+momentum, intrinsic angular momentum and center-of-mass location, and, in
+addition, an infinite number of supermomentum charges associated with
+supertranslations. Recently, it has been suggested that the BMS symmetry
+algebra should be enlarged to include an infinite number of additional
+symmetries known as superrotations. We show that the corresponding charges are
+finite and well defined, and can be divided into electric parity "super
+center-of-mass" charges and magnetic parity "superspin" charges.
+  The supermomentum charges are associated with ordinary gravitational-wave
+memory, and the super center-of-mass charges are associated with total
+(ordinary plus null) gravitational-wave memory, in the terminology of Bieri and
+Garfinkle. Superspin charges are associated with the ordinary piece of spin
+memory. Some of these charges can give rise to black-hole hair, as described by
+Strominger and Zhiboedov. We clarify how this hair evades the no-hair theorems.
+
+Information Geometry generalizes to infinite dimension by modeling the
+tangent space of the relevant manifold of probability densities with
+exponential Orlicz spaces. We review here several properties of the exponential
+manifold on a suitable set $\mathcal E$ of mutually absolutely continuous
+densities. We study in particular the fine properties of the Kullback-Liebler
+divergence in this context. We also show that this setting is well-suited for
+the study of the spatially homogeneous Boltzmann equation if $\mathcal E$ is a
+set of positive densities with finite relative entropy with respect to the
+Maxwell density. More precisely, we analyse the Boltzmann operator in the
+geometric setting from the point of its Maxwell's weak form as a composition of
+elementary operations in the exponential manifold, namely tensor product,
+conditioning, marginalization and we prove in a geometric way the basic facts
+i.e., the H-theorem. We also illustrate the robustness of our method by
+discussing, besides the Kullback-Leibler divergence, also the property of
+Hyv\"arinen divergence. This requires to generalise our approach to
+Orlicz-Sobolev spaces to include derivatives.%
+
+Transverse oscillatory motions and recurrence behavior in the chromospheric
+jets observed by Hinode/SOT are studied. A comparison is considered with the
+behavior that was noticed in coronal X-ray jets observed by Hinode/XRT. A jet
+like bundle observed at the limb in Ca II H line appears to show a magnetic
+topology that is similar to X-ray jets (i.e., the Eiffel tower shape). The
+appearance of such magnetic topology is usually assumed to be caused by
+magnetic reconnection near a null point. Transverse motions of the jet axis are
+recorded but no clear evidence of twist is appearing from the highly processed
+movie. The aim is to investigate the dynamical behavior of an incompressible
+magnetic X-point occurring during the magnetic reconnection in the jet
+formation region. The viscous effect is specially considered in the closed
+line-tied magnetic X-shape nulls. We perform the MHD numerical simulation in
+2-D by solving the visco-resistive MHD equations with the tracing of velocity
+and magnetic field. A qualitative agreement with Hinode observations is found
+for the oscillatory and non-oscillatory behaviors of the observed solar jets in
+both the chromosphere and the corona. Our results suggest that the viscous
+effect contributes to the excitation of the magnetic reconnection by generating
+oscillations that we observed at least inside this Ca II H line cool solar jet
+bundle.
+
+Laser-induced magnetization precession of a thick Pt/Co/Pt film with
+perpendicular interface anisotropy was studied using time resolved
+magneto-optical Kerr effect. Although the demagnetization energy dominates the
+interface anisotropy for the Co thickness considered, and the Co layer can be
+characterized by an effective easy-plane anisotropy, we found that an
+additional $\pi$ shift in the initial phase for the magnetization precession is
+needed to describe the measured data using only the effective easy-plane
+anisotropy. The additional $\pi$ phase is rendered by the dependence on the
+phonon temperature of the interface anisotropy, in contrast to the dependence
+on the electron temperature of the demagnetization energy. Our observation that
+the precession phase is affected by both the electron and phonon temperature
+warrants a detailed knowledge about the forms of anisotropy present in the
+system under investigation for a complete description of laser-induced
+magnetization precession.
+
+Contemporary deep learning based medical image segmentation algorithms
+require hours of annotation labor by domain experts. These data hungry deep
+models perform sub-optimally in the presence of limited amount of labeled data.
+In this paper, we present a data efficient learning framework using the recent
+concept of Generative Adversarial Networks; this allows a deep neural network
+to perform significantly better than its fully supervised counterpart in low
+annotation regime. The proposed method is an extension of our previous work
+with the addition of a new unsupervised adversarial loss and a structured
+prediction based architecture. To the best of our knowledge, this work is the
+first demonstration of an adversarial framework based structured prediction
+model for medical image segmentation. Though generic, we apply our method for
+segmentation of blood vessels in retinal fundus images. We experiment with
+extreme low annotation budget (0.8 - 1.6% of contemporary annotation size). On
+DRIVE and STARE datasets, the proposed method outperforms our previous method
+and other fully supervised benchmark models by significant margins especially
+with very low number of annotated examples. In addition, our systematic
+ablation studies suggest some key recipes for successfully training GAN based
+semi-supervised algorithms with an encoder-decoder style network architecture.
+
+Modern computer vision (CV) is often based on convolutional neural networks
+(CNNs) that excel at hierarchical feature extraction. The previous generation
+of CV approaches was often based on conditional random fields (CRFs) that excel
+at modeling flexible higher order interactions. As their benefits are
+complementary they are often combined. However, these approaches generally use
+mean-field approximations and thus, arguably, did not directly optimize the
+real problem. Here we revisit dual-decomposition-based approaches to CRF
+optimization, an alternative to the mean-field approximation. These algorithms
+can efficiently and exactly solve sub-problems and directly optimize a convex
+upper bound of the real problem, providing optimality certificates on the way.
+Our approach uses a novel fixed-point iteration algorithm which enjoys
+dual-monotonicity, dual-differentiability and high parallelism. The whole
+system, CRF and CNN can thus be efficiently trained using back-propagation. We
+demonstrate the effectiveness of our system on semantic image segmentation,
+showing consistent improvement over baseline models.
+
+Seiberg-Witten geometry of mass deformed $\mathcal N=2$ superconformal ADE
+quiver gauge theories in four dimensions is determined. We solve the limit
+shape equations derived from the gauge theory and identify the space $\mathfrak
+M$ of vacua of the theory with the moduli space of the genus zero holomorphic
+(quasi)maps to the moduli space ${\rm Bun}_{\mathbf G} (\mathcal E)$ of
+holomorphic $G^{\mathbb C}$-bundles on a (possibly degenerate) elliptic curve
+$\mathcal E$ defined in terms of the microscopic gauge couplings, for the
+corresponding simple ADE Lie group $G$. The integrable systems $\mathfrak P$
+underlying the special geometry of $\mathfrak M$ are identified. The moduli
+spaces of framed $G$-instantons on ${\mathbb R}^{2} \times {\mathbb T}^{2}$, of
+$G$-monopoles with singularities on ${\mathbb R}^{2} \times {\mathbb S}^{1}$,
+the Hitchin systems on curves with punctures, as well as various spin chains
+play an important r\^ole in our story. We also comment on the
+higher-dimensional theories.
+
+This report describes the design, implementation, evaluation and original
+enhancements to the Live-Wire method for 2D and 3D image segmentation.
+Live-Wire 2D employs a semi-automatic paradigm; the user is asked to select a
+few boundary points of the object to segment, to steer the process in the right
+direction, while the result is displayed in real time. In our implementation
+segmentation is extended to three dimensions by performing this process on a
+slice-by-slice basis. User's time and involvement is further reduced by
+allowing him to specify object contours in planes orthogonal to the slices. If
+these planes are chosen strategically, Live-Wire 3D can perform 2D segmentation
+in the plane of each slice automatically. This report also proposes two
+improvements to the original method, path heating and a new graph edge feature
+function based on variance of path properties along the boundary. We show that
+these improvements lead up to a 33% reduction in interaction with the user, and
+improved delineation in presence of strong interfering edges.
+
+In this letter, we study a nonlinear interferometric setup based on
+diffraction rather than beam combining. It consists of a nonlinear analogue of
+Young's double-slit experiment where a nonlinear material is placed exactly
+after one of the slits. The presence of nonlinearity breaks the transverse
+spatial symmetry of the system and thus modifies the optical path. For moderate
+nonlinearities this leads to a self-induced shift of the intensity pattern in
+the transverse plane. A simple theoretical model is developed which is
+surprisingly accurate in predicting the intensity profile of the main lobes for
+a wide range of parameters. We discuss about possible applications of our model
+in nonlinear interferometry, for example in measuring the nonlinearities of
+optical materials.
+
+The unknotting number of a knot is the minimum number of crossings one must
+change to turn that knot into the unknot. We work with a generalization of
+unknotting number due to Mathieu-Domergue, which we call the untwisting number.
+The p-untwisting number is the minimum number (over all diagrams of a knot) of
+full twists on at most 2p strands of a knot, with half of the strands oriented
+in each direction, necessary to transform that knot into the unknot. In
+previous work, we showed that the unknotting and untwisting numbers can be
+arbitrarily different. In this paper, we show that a common route for
+obstructing low unknotting number, the Montesinos trick, does not generalize to
+the untwisting number. However, we use a different approach to get conditions
+on the Heegaard Floer correction terms of the branched double cover of a knot
+with untwisting number one. This allows us to obstruct several 10 and
+11-crossing knots from being unknotted by a single positive or negative twist.
+We also use the Ozsv\'ath-Szab\'o tau invariant and the Rasmussen s invariant
+to differentiate between the p- and q-untwisting numbers for certain p,q > 1.
+
+Image co-segmentation is important for its advantage of alleviating the
+ill-pose nature of image segmentation through exploring the correlation between
+related images. Many automatic image co-segmentation algorithms have been
+developed in the last decade, which are investigated comprehensively in this
+paper. We firstly analyze visual/semantic cues for guiding image
+co-segmentation, including object cues and correlation cues. Then we describe
+the traditional methods in three categories of object elements based, object
+regions/contours based, common object model based. In the next part, deep
+learning based methods are reviewed. Furthermore, widely used test datasets and
+evaluation criteria are introduced and the reported performances of the
+surveyed algorithms are compared with each other. Finally, we discuss the
+current challenges and possible future directions and conclude the paper.
+Hopefully, this comprehensive investigation will be helpful for the development
+of image co-segmentation technique.
+
+Most recent semantic segmentation methods adopt a U-Net framework with an
+encoder-decoder architecture. It is still challenging for U-Net with a simple
+skip connection scheme to model the global multi-scale context: 1) Not each
+skip connection setting is effective due to the issue of incompatible feature
+sets of encoder and decoder stage, even some skip connection negatively
+influence the segmentation performance; 2) The original U-Net is worse than the
+one without any skip connection on some datasets. Based on our findings, we
+propose a new segmentation framework, named UCTransNet (with a proposed CTrans
+module in U-Net), from the channel perspective with attention mechanism.
+Specifically, the CTrans module is an alternate of the U-Net skip connections,
+which consists of a sub-module to conduct the multi-scale Channel Cross fusion
+with Transformer (named CCT) and a sub-module Channel-wise Cross-Attention
+(named CCA) to guide the fused multi-scale channel-wise information to
+effectively connect to the decoder features for eliminating the ambiguity.
+Hence, the proposed connection consisting of the CCT and CCA is able to replace
+the original skip connection to solve the semantic gaps for an accurate
+automatic medical image segmentation. The experimental results suggest that our
+UCTransNet produces more precise segmentation performance and achieves
+consistent improvements over the state-of-the-art for semantic segmentation
+across different datasets and conventional architectures involving transformer
+or U-shaped framework. Code: https://github.com/McGregorWwww/UCTransNet.

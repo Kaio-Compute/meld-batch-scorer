@@ -1,0 +1,308 @@
+We give two determinantal representations for a bivariate polynomial. They
+may be used to compute the zeros of a system of two of these polynomials via
+the eigenvalues of a two-parameter eigenvalue problem. The first determinantal
+representation is suitable for polynomials with scalar or matrix coefficients,
+and consists of matrices with asymptotic order $n^2/4$, where $n$ is the degree
+of the polynomial. The second representation is useful for scalar polynomials
+and has asymptotic order $n^2/6$. The resulting method to compute the roots of
+a system of two bivariate polynomials is competitive with some existing methods
+for polynomials up to degree 10, as well as for polynomials with a small number
+of terms.
+
+In some complicated datasets, due to the presence of noisy data points and
+outliers, cluster validity indices can give conflicting results in determining
+the optimal number of clusters. This paper presents a new validity index for
+fuzzy-possibilistic c-means clustering called Fuzzy-Possibilistic (FP) index,
+which works well in the presence of clusters that vary in shape and density.
+Moreover, FPCM like most of the clustering algorithms is susceptible to some
+initial parameters. In this regard, in addition to the number of clusters, FPCM
+requires a priori selection of the degree of fuzziness and the degree of
+typicality. Therefore, we presented an efficient procedure for determining
+their optimal values. The proposed approach has been evaluated using several
+synthetic and real-world datasets. Final computational results demonstrate the
+capabilities and reliability of the proposed approach compared with several
+well-known fuzzy validity indices in the literature. Furthermore, to clarify
+the ability of the proposed method in real applications, the proposed method is
+implemented in microarray gene expression data clustering and medical image
+segmentation.
+
+Medical image segmentation is inherently an ambiguous task due to factors
+such as partial volumes and variations in anatomical definitions. While in most
+cases the segmentation uncertainty is around the border of structures of
+interest, there can also be considerable inter-rater differences. The class of
+conditional variational autoencoders (cVAE) offers a principled approach to
+inferring distributions over plausible segmentations that are conditioned on
+input images. Segmentation uncertainty estimated from samples of such
+distributions can be more informative than using pixel level probability
+scores. In this work, we propose a novel conditional generative model that is
+based on conditional Normalizing Flow (cFlow). The basic idea is to increase
+the expressivity of the cVAE by introducing a cFlow transformation step after
+the encoder. This yields improved approximations of the latent posterior
+distribution, allowing the model to capture richer segmentation variations.
+With this we show that the quality and diversity of samples obtained from our
+conditional generative model is enhanced. Performance of our model, which we
+call cFlow Net, is evaluated on two medical imaging datasets demonstrating
+substantial improvements in both qualitative and quantitative measures when
+compared to a recent cVAE based model.
+
+We consider the problem of referring image segmentation. Given an input image
+and a natural language expression, the goal is to segment the object referred
+by the language expression in the image. Existing works in this area treat the
+language expression and the input image separately in their representations.
+They do not sufficiently capture long-range correlations between these two
+modalities. In this paper, we propose a cross-modal self-attention (CMSA)
+module that effectively captures the long-range dependencies between linguistic
+and visual features. Our model can adaptively focus on informative words in the
+referring expression and important regions in the input image. In addition, we
+propose a gated multi-level fusion module to selectively integrate
+self-attentive cross-modal features corresponding to different levels in the
+image. This module controls the information flow of features at different
+levels. We validate the proposed approach on four evaluation datasets. Our
+proposed approach consistently outperforms existing state-of-the-art methods.
+
+We consider time dependent thermal fluid structure interaction. The
+respective models are the compressible Navier-Stokes equations and the
+nonlinear heat equation. A partitioned coupling approach via a
+Dirichlet-Neumann method and a fixed point iteration is employed. As a refence
+solver a previously developed efficient time adaptive higher order time
+integration scheme is used.
+  To improve upon this, we work on reducing the number of fixed point coupling
+iterations. Thus, first widely used vector extrapolation methods for
+convergence acceleration of the fixed point iteration are tested. In
+particular, Aitken relaxation, minimal polynomial extrapolation (MPE) and
+reduced rank extrapolation (RRE) are considered. Second, we explore the idea of
+extrapolation based on data given from the time integration and derive such
+methods for SDIRK2. While the vector extrapolation methods have no beneficial
+effects, the extrapolation methods allow to reduce the number of fixed point
+iterations further by up to a factor of two with linear extrapolation
+performing better than quadratic.
+
+Thesedays, Convolutional Neural Networks are widely used in semantic
+segmentation. However, since CNN-based segmentation networks produce
+low-resolution outputs with rich semantic information, it is inevitable that
+spatial details (e.g., small bjects and fine boundary information) of
+segmentation results will be lost. To address this problem, motivated by a
+variational approach to image segmentation (i.e., level set theory), we propose
+a novel loss function called the level set loss which is designed to refine
+spatial details of segmentation results. To deal with multiple classes in an
+image, we first decompose the ground truth into binary images. Note that each
+binary image consists of background and regions belonging to a class. Then we
+convert level set functions into class probability maps and calculate the
+energy for each class. The network is trained to minimize the weighted sum of
+the level set loss and the cross-entropy loss. The proposed level set loss
+improves the spatial details of segmentation results in a time and memory
+efficient way. Furthermore, our experimental results show that the proposed
+loss function achieves better performance than previous approaches.
+
+We apply generative adversarial convolutional neural networks to the problem
+of style transfer to underdrawings and ghost-images in x-rays of fine art
+paintings with a special focus on enhancing their spatial resolution. We build
+upon a neural architecture developed for the related problem of synthesizing
+high-resolution photo-realistic image from semantic label maps. Our neural
+architecture achieves high resolution through a hierarchy of generators and
+discriminator sub-networks, working throughout a range of spatial resolutions.
+This coarse-to-fine generator architecture can increase the effective
+resolution by a factor of eight in each spatial direction, or an overall
+increase in number of pixels by a factor of 64. We also show that even just a
+few examples of human-generated image segmentations can greatly improve --
+qualitatively and quantitatively -- the generated images. We demonstrate our
+method on works such as Leonardo's Madonna of the carnation and the
+underdrawing in his Virgin of the rocks, which pose several special problems in
+style transfer, including the paucity of representative works from which to
+learn and transfer style information.
+
+The paper proposes 4-dimensional equations for the proper characteristics of
+a rigid reference frame \[ {{{W}'}^{\gamma }}=\Lambda
+^{0}_{\;\;i}\frac{d\Lambda ^{\gamma i}}{d{t}}\,\,,\] \[ {{{\Omega }'}^{\gamma
+}}=-\frac{1}{2}\,{{e}^{\alpha \mu \gamma }}\Lambda _{\;\;i}^{\mu
+}\frac{d{{\Lambda }^{\alpha i}}}{d{t}}\,\,.\]
+  From these conditions follow the law of motion of the proper tetrad and the
+equations of the inverse problem of kinematics, i.e., differential equations
+that solve the problem of restoring the motion parameters of a rigid reference
+frame from known proper acceleration and angular velocity. In particular, it is
+shown that when boosted, a moving reference frame that has proper Thomas
+precession relative to the new laboratory frame will have a combination of two
+rotations: the new Thomas proper precession and the Wigner rotation, which
+together give the original frequency of Thomas precession $$
+\frac{1-\sqrt{1-v^{2}}}{v^{2}\sqrt{1-v^{2}}}\,\,e^{\beta\mu\nu}v^{\mu}\dot{v}^{\nu}=\omega'^{\beta}_{W}
++
+b^{\beta\alpha}_{W}\,\frac{1-\sqrt{1-v^{*2}}}{v^{*2}\sqrt{1-v^{*2}}}\,\,e^{\alpha\mu\nu}v^{*\mu}\dot{v}^{*\nu}\,.$$
+
+Video semantic segmentation is active in recent years benefited from the
+great progress of image semantic segmentation. For such a task, the per-frame
+image segmentation is generally unacceptable in practice due to high
+computation cost. To tackle this issue, many works use the flow-based feature
+propagation to reuse the features of previous frames. However, the optical flow
+estimation inevitably suffers inaccuracy and then causes the propagated
+features distorted. In this paper, we propose distortion-aware feature
+correction to alleviate the issue, which improves video segmentation
+performance by correcting distorted propagated features. To be specific, we
+firstly propose to transfer distortion patterns from feature into image space
+and conduct effective distortion map prediction. Benefited from the guidance of
+distortion maps, we proposed Feature Correction Module (FCM) to rectify
+propagated features in the distorted areas. Our proposed method can
+significantly boost the accuracy of video semantic segmentation at a low price.
+The extensive experimental results on Cityscapes and CamVid show that our
+method outperforms the recent state-of-the-art methods.
+
+Weakly-supervised instance segmentation, which could greatly save labor and
+time cost of pixel mask annotation, has attracted increasing attention in
+recent years. The commonly used pipeline firstly utilizes conventional image
+segmentation methods to automatically generate initial masks and then use them
+to train an off-the-shelf segmentation network in an iterative way. However,
+the initial generated masks usually contains a notable proportion of invalid
+masks which are mainly caused by small object instances. Directly using these
+initial masks to train segmentation model is harmful for the performance. To
+address this problem, we propose a hybrid network in this paper. In our
+architecture, there is a principle segmentation network which is used to handle
+the normal samples with valid generated masks. In addition, a complementary
+branch is added to handle the small and dim objects without valid masks.
+Experimental results indicate that our method can achieve significantly
+performance improvement both on the small object instances and large ones, and
+outperforms all state-of-the-art methods.
+
+Over the past decade, Deep Convolutional Neural Networks have been widely
+adopted for medical image segmentation and shown to achieve adequate
+performance. However, due to the inherent inductive biases present in the
+convolutional architectures, they lack understanding of long-range dependencies
+in the image. Recently proposed Transformer-based architectures that leverage
+self-attention mechanism encode long-range dependencies and learn
+representations that are highly expressive. This motivates us to explore
+Transformer-based solutions and study the feasibility of using
+Transformer-based network architectures for medical image segmentation tasks.
+Majority of existing Transformer-based network architectures proposed for
+vision applications require large-scale datasets to train properly. However,
+compared to the datasets for vision applications, for medical imaging the
+number of data samples is relatively low, making it difficult to efficiently
+train transformers for medical applications. To this end, we propose a Gated
+Axial-Attention model which extends the existing architectures by introducing
+an additional control mechanism in the self-attention module. Furthermore, to
+train the model effectively on medical images, we propose a Local-Global
+training strategy (LoGo) which further improves the performance. Specifically,
+we operate on the whole image and patches to learn global and local features,
+respectively. The proposed Medical Transformer (MedT) is evaluated on three
+different medical image segmentation datasets and it is shown that it achieves
+better performance than the convolutional and other related transformer-based
+architectures. Code: https://github.com/jeya-maria-jose/Medical-Transformer
+
+Proper inclusion of van der Waals (vdW) interactions in theoretical
+simulations based on standard density functional theory (DFT) is crucial to
+describe the physics and chemistry of systems such as organic and layered
+materials. Many encouraging approaches have been proposed to combine vdW
+interactions with standard approximate DFT calculations. Despite many vdW
+studies, there is no consensus on the reliability of vdW methods. To help
+further development of vdW methods, we have assessed various vdW functionals
+through the calculation of structural prop- erties at equilibrium, such as
+lattice constants, bulk moduli, and cohesive energies, for bulk solids,
+including alkali, alkali-earth, and transition metals, with BCC, FCC, and
+diamond structures as the ground state structure. These results provide
+important information for the vdW-related materials research, which is
+essential for designing and optimizing materials systems for desired physical
+and chemical properties.
+
+Computer vision has become a major source of information for autonomous
+navigation of robots of various types, self-driving cars, military robots and
+mars/lunar rovers are some examples. Nevertheless, the majority of methods
+focus on analysing images captured in visible spectrum. In this manuscript we
+elaborate on the problem of segmenting cross-country scenes captured in IR
+spectrum. For this purpose we proposed employing salient features. Salient
+features are robust to variations in scale, brightness and view angle. We
+suggest the Speeded-Up Robust Features as a basis for our salient features for
+a number of reasons discussed in the paper. We also provide a comparison of two
+SURF implementations. The SURF features are extracted from images of different
+terrain types. For every feature we estimate a terrain class membership
+function. The membership values are obtained by means of either the multi-layer
+perceptron or nearest neighbours. The features' class membership values and
+their spatial positions are then applied to estimate class membership values
+for all pixels in the image. To decrease the effect of segmentation blinking
+that is caused by rapid switching between different terrain types and to speed
+up segmentation, we are tracking camera position and predict features'
+positions. The comparison of the multi-layer perception and the nearest
+neighbour classifiers is presented in the paper. The error rate of the terrain
+segmentation using the nearest neighbours obtained on the testing set is
+16.6+-9.17%.
+
+State-of-the-art image segmentation algorithms generally consist of at least
+two successive and distinct computations: a boundary detection process that
+uses local image information to classify image locations as boundaries between
+objects, followed by a pixel grouping step such as watershed or connected
+components that clusters pixels into segments. Prior work has varied the
+complexity and approach employed in these two steps, including the
+incorporation of multi-layer neural networks to perform boundary prediction,
+and the use of global optimizations during pixel clustering. We propose a
+unified and end-to-end trainable machine learning approach, flood-filling
+networks, in which a recurrent 3d convolutional network directly produces
+individual segments from a raw image. The proposed approach robustly segments
+images with an unknown and variable number of objects as well as highly
+variable object sizes. We demonstrate the approach on a challenging 3d image
+segmentation task, connectomic reconstruction from volume electron microscopy
+data, on which flood-filling neural networks substantially improve accuracy
+over other state-of-the-art methods. The proposed approach can replace complex
+multi-step segmentation pipelines with a single neural network that is learned
+end-to-end.
+
+Convolutional neural networks (CNN) have had unprecedented success in medical
+imaging and, in particular, in medical image segmentation. However, despite the
+fact that segmentation results are closer than ever to the inter-expert
+variability, CNNs are not immune to producing anatomically inaccurate
+segmentations, even when built upon a shape prior. In this paper, we present a
+framework for producing cardiac image segmentation maps that are guaranteed to
+respect pre-defined anatomical criteria, while remaining within the
+inter-expert variability. The idea behind our method is to use a well-trained
+CNN, have it process cardiac images, identify the anatomically implausible
+results and warp these results toward the closest anatomically valid cardiac
+shape. This warping procedure is carried out with a constrained variational
+autoencoder (cVAE) trained to learn a representation of valid cardiac shapes
+through a smooth, yet constrained, latent space. With this cVAE, we can project
+any implausible shape into the cardiac latent space and steer it toward the
+closest correct shape. We tested our framework on short-axis MRI as well as
+apical two and four-chamber view ultrasound images, two modalities for which
+cardiac shapes are drastically different. With our method, CNNs can now produce
+results that are both within the inter-expert variability and always
+anatomically plausible without having to rely on a shape prior.
+
+In the context of protomodular categories, several additional conditions have
+been considered in order to obtain a closer group-like behavior. Among them are
+locally algebraic cartesian closedness and algebraic coherence. The recent
+notion of S-protomodular category, whose main examples are the category of
+monoids and, more generally, categories of monoids with operations and
+Jo\'{o}nsson-Tarski varieties, raises a similar question: how to get a
+description of S-protomodular categories with a strong monoid-like behavior. In
+this paper we consider relative versions of the conditions mentioned above, in
+order to exhibit the parallelism with the "absolute" protomodular context and
+to obtain a hierarchy among S-protomodular categories.
+
+In the high dimensional regression analysis when the number of predictors is
+much larger than the sample size, an important question is to select the
+important variable which are relevant to the response variable of interest.
+Variable selection and the multiple testing are both tools to address this
+issue. However, there is little discussion on the connection of these two
+areas. When the signal strength is strong enough such that the selection
+consistency is achievable, it seems to be unnecessary to control the false
+discovery rate. In this paper, we consider the regime where the signals are
+both rare and weak such that the selection consistency is not achievable and
+propose a method which controls the false discovery rate asymptotically. It is
+theoretically shown that the false non-discovery rate of the proposed method
+converges to zero at the optimal rate. Numerical results are provided to
+demonstrate the advantage of the proposed method.
+
+Unsupervised segmentation of large images using a Potts model Hamiltonian is
+unique in that segmentation is governed by a resolution parameter which scales
+the sensitivity to small clusters. Here, the input image is first modeled as a
+graph, which is then segmented by minimizing a Hamiltonian cost function
+defined on the graph and the respective segments. However, there exists no
+closed form solution of this optimization, and using previous iterative
+algorithmic solution techniques, the problem scales quadratically in the Input
+Length. Therefore, while Potts model segmentation gives accurate segmentation,
+it is grossly underutilized as an unsupervised learning technique. We propose a
+fast statistical down-sampling of input image pixels based on the respective
+color features, and a new iterative method to minimize the Potts model energy
+considering pixel to segment relationship. This method is generalizable and can
+be extended for image pixel texture features as well as spatial features. We
+demonstrate that this new method is highly efficient, and outperforms existing
+methods for Potts model based image segmentation. We demonstrate the
+application of our method in medical microscopy image segmentation;
+particularly, in segmenting renal glomerular micro-environment in renal
+pathology. Our method is not limited to image segmentation, and can be extended
+to any image/data segmentation/clustering task for arbitrary datasets with
+discrete features.

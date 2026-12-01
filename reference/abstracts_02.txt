@@ -1,0 +1,314 @@
+We present a new method for efficient high-quality image segmentation of
+objects and scenes. By analogizing classical computer graphics methods for
+efficient rendering with over- and undersampling challenges faced in pixel
+labeling tasks, we develop a unique perspective of image segmentation as a
+rendering problem. From this vantage, we present the PointRend (Point-based
+Rendering) neural network module: a module that performs point-based
+segmentation predictions at adaptively selected locations based on an iterative
+subdivision algorithm. PointRend can be flexibly applied to both instance and
+semantic segmentation tasks by building on top of existing state-of-the-art
+models. While many concrete implementations of the general idea are possible,
+we show that a simple design already achieves excellent results. Qualitatively,
+PointRend outputs crisp object boundaries in regions that are over-smoothed by
+previous methods. Quantitatively, PointRend yields significant gains on COCO
+and Cityscapes, for both instance and semantic segmentation. PointRend's
+efficiency enables output resolutions that are otherwise impractical in terms
+of memory or computation compared to existing approaches. Code has been made
+available at
+https://github.com/facebookresearch/detectron2/tree/master/projects/PointRend.
+
+We consider the flow of a Newtonian fluid in a three-dimensional domain,
+rotating about a vertical axis and driven by a vertically invariant horizontal
+body-force. This system admits vertically invariant solutions that satisfy the
+2D Navier-Stokes equation. At high Reynolds number and without global rotation,
+such solutions are usually unstable to three-dimensional perturbations. By
+contrast, for strong enough global rotation, we prove rigorously that the 2D
+(and possibly turbulent) solutions are stable to vertically dependent
+perturbations: the flow becomes 2D in the long-time limit.
+  These results shed some light on several fundamental questions of rotating
+turbulence: for arbitrary Reynolds number and small enough Rossby number, the
+system is attracted towards purely 2D flow solutions, which display no energy
+dissipation anomaly and no cyclone-anticyclone asymmetry. Finally, these
+results challenge the applicability of wave turbulence theory to describe
+stationary rotating turbulence in bounded domains.
+
+Ferrograph image segmentation is of significance for obtaining features of
+wear particles. However, wear particles are usually overlapped in the form of
+debris chains, which makes challenges to segment wear debris. An overlapping
+wear particle segmentation network (OWPSNet) is proposed in this study to
+segment the overlapped debris chains. The proposed deep learning model includes
+three parts: a region segmentation network, an edge detection network and a
+feature refine module. The region segmentation network is an improved U shape
+network, and it is applied to separate the wear debris form background of
+ferrograph image. The edge detection network is used to detect the edges of
+wear particles. Then, the feature refine module combines low-level features and
+high-level semantic features to obtain the final results. In order to solve the
+problem of sample imbalance, we proposed a square dice loss function to
+optimize the model. Finally, extensive experiments have been carried out on a
+ferrograph image dataset. Results show that the proposed model is capable of
+separating overlapping wear particles. Moreover, the proposed square dice loss
+function can improve the segmentation results, especially for the segmentation
+results of wear particle edge.
+
+In this work, we address the challenging task of few-shot segmentation.
+Previous few-shot segmentation methods mainly employ the information of support
+images as guidance for query image segmentation. Although some works propose to
+build cross-reference between support and query images, their extraction of
+query information still depends on the support images. We here propose to
+extract the information from the query itself independently to benefit the
+few-shot segmentation task. To this end, we first propose a prior extractor to
+learn the query information from the unlabeled images with our proposed
+global-local contrastive learning. Then, we extract a set of predetermined
+priors via this prior extractor. With the obtained priors, we generate the
+prior region maps for query images, which locate the objects, as guidance to
+perform cross interaction with support features. In such a way, the extraction
+of query information is detached from the support branch, overcoming the
+limitation by support, and could obtain more informative query clues to achieve
+better interaction. Without bells and whistles, the proposed approach achieves
+new state-of-the-art performance for the few-shot segmentation task on
+PASCAL-5$^{i}$ and COCO datasets.
+
+Neural networks are becoming more and more popular for the analysis of
+physiological time-series. The most successful deep learning systems in this
+domain combine convolutional and recurrent layers to extract useful features to
+model temporal relations. Unfortunately, these recurrent models are difficult
+to tune and optimize. In our experience, they often require task-specific
+modifications, which makes them challenging to use for non-experts. We propose
+U-Time, a fully feed-forward deep learning approach to physiological time
+series segmentation developed for the analysis of sleep data. U-Time is a
+temporal fully convolutional network based on the U-Net architecture that was
+originally proposed for image segmentation. U-Time maps sequential inputs of
+arbitrary length to sequences of class labels on a freely chosen temporal
+scale. This is done by implicitly classifying every individual time-point of
+the input signal and aggregating these classifications over fixed intervals to
+form the final predictions. We evaluated U-Time for sleep stage classification
+on a large collection of sleep electroencephalography (EEG) datasets. In all
+cases, we found that U-Time reaches or outperforms current state-of-the-art
+deep learning models while being much more robust in the training process and
+without requiring architecture or hyperparameter adaptation across tasks.
+
+Vision Transformers (ViT) have been shown to attain highly competitive
+performance for a wide range of vision applications, such as image
+classification, object detection and semantic image segmentation. In comparison
+to convolutional neural networks, the Vision Transformer's weaker inductive
+bias is generally found to cause an increased reliance on model regularization
+or data augmentation (``AugReg'' for short) when training on smaller training
+datasets. We conduct a systematic empirical study in order to better understand
+the interplay between the amount of training data, AugReg, model size and
+compute budget. As one result of this study we find that the combination of
+increased compute and AugReg can yield models with the same performance as
+models trained on an order of magnitude more training data: we train ViT models
+of various sizes on the public ImageNet-21k dataset which either match or
+outperform their counterparts trained on the larger, but not publicly available
+JFT-300M dataset.
+
+Transfer learning is widely used for training machine learning models. Here,
+we study the role of transfer learning for training fully convolutional
+networks (FCNs) for medical image segmentation. Our experiments show that
+although transfer learning reduces the training time on the target task, the
+improvement in segmentation accuracy is highly task/data-dependent. Larger
+improvements in accuracy are observed when the segmentation task is more
+challenging and the target training data is smaller. We observe that
+convolutional filters of an FCN change little during training for medical image
+segmentation, and still look random at convergence. We further show that quite
+accurate FCNs can be built by freezing the encoder section of the network at
+random values and only training the decoder section. At least for medical image
+segmentation, this finding challenges the common belief that the encoder
+section needs to learn data/task-specific representations. We examine the
+evolution of FCN representations to gain a better insight into the effects of
+transfer learning on the training dynamics. Our analysis shows that although
+FCNs trained via transfer learning learn different representations than FCNs
+trained with random initialization, the variability among FCNs trained via
+transfer learning can be as high as that among FCNs trained with random
+initialization. Moreover, feature reuse is not restricted to the early encoder
+layers; rather, it can be more significant in deeper layers. These findings
+offer new insights and suggest alternative ways of training FCNs for medical
+image segmentation.
+
+Deep learning has achieved remarkable success in medicalimage segmentation,
+but it usually requires a large numberof images labeled with fine-grained
+segmentation masks, andthe annotation of these masks can be very expensive
+andtime-consuming. Therefore, recent methods try to use un-supervised domain
+adaptation (UDA) methods to borrow in-formation from labeled data from other
+datasets (source do-mains) to a new dataset (target domain). However, due tothe
+absence of labels in the target domain, the performance ofUDA methods is much
+worse than that of the fully supervisedmethod. In this paper, we propose a
+weakly supervised do-main adaptation setting, in which we can partially label
+newdatasets with bounding boxes, which are easier and cheaperto obtain than
+segmentation masks. Accordingly, we proposea new weakly-supervised domain
+adaptation method calledBox-Adapt, which fully explores the fine-grained
+segmenta-tion mask in the source domain and the weak bounding boxin the target
+domain. Our Box-Adapt is a two-stage methodthat first performs joint training
+on the source and target do-mains, and then conducts self-training with the
+pseudo-labelsof the target domain. We demonstrate the effectiveness of
+ourmethod in the liver segmentation task. Weakly supervised do-main adaptation
+
+When mathematical/computational problems reach infinity, extending analysis
+and/or numerical computation beyond it becomes a notorious challenge. We
+suggest that, upon suitable singular transformations (that can in principle be
+computationally detected on the fly) it becomes possible to go beyond infinity
+to the other side, with the solution becoming again well behaved and the
+computations continuing normally. In our lumped, Ordinary Differential Equation
+(ODE) examples this infinity crossing can happen instantaneously; at the
+spatially distributed, Partial Differential Equation (PDE) level the crossing
+of infinity may even persist for finite time, necessitating the introduction of
+conceptual (and computational) buffer zones in which an appropriate singular
+transformation is continuously (locally) detected and performed. These
+observations (and associated tools) could set the stage for a systematic
+approach to bypassing infinity (and thus going beyond it) in a broader range of
+evolution equations; they also hold the promise of meaningfully and seamlessly
+performing the relevant computations. Along the path of our analysis, we
+present a regularization process via complexification and explore its impact on
+the dynamics; we also discuss a set of compactification transformations and
+their intuitive implications.
+
+Convolutional neural networks (CNNs) have become increasingly popular for
+solving a variety of computer vision tasks, ranging from image classification
+to image segmentation. Recently, autonomous vehicles have created a demand for
+depth information, which is often obtained using hardware sensors such as Light
+detection and ranging (LIDAR). Although it can provide precise distance
+measurements, most LIDARs are still far too expensive to sell in mass-produced
+consumer vehicles, which has motivated methods to generate depth information
+from commodity automotive sensors like cameras.
+  In this paper, we propose an approach called Deep Sensor Cloning (DSC). The
+idea is to use Convolutional Neural Networks in conjunction with inexpensive
+sensors to replicate the 3D point-clouds that are created by expensive LIDARs.
+To accomplish this, we develop a new dataset (DSDepth) and a new family of CNN
+architectures (DSCnets). While previous tasks such as KITTI depth prediction
+use an interpolated RGB-D images as ground-truth for training, we instead use
+DSCnets to directly predict LIDAR point-clouds. When we compare the output of
+our models to a $75,000 LIDAR, we find that our most accurate DSCnet achieves a
+relative error of 5.77% using a single camera and 4.69% using stereo cameras.
+
+Games such as go, chess and checkers have multiple equivalent game states,
+i.e. multiple board positions where symmetrical and opposite moves should be
+made. These equivalences are not exploited by current state of the art neural
+agents which instead must relearn similar information, thereby wasting
+computing time. Group equivariant CNNs in existing work create networks which
+can exploit symmetries to improve learning, however, they lack the
+expressiveness to correctly reflect the move embeddings necessary for games. We
+introduce Finite Group Neural Networks (FGNNs), a method for creating agents
+with an innate understanding of these board positions. FGNNs are shown to
+improve the performance of networks playing checkers (draughts), and can be
+easily adapted to other games and learning problems. Additionally, FGNNs can be
+created from existing network architectures. These include, for the first time,
+those with skip connections and arbitrary layer types. We demonstrate that an
+equivariant version of U-Net (FGNN-U-Net) outperforms the unmodified network in
+image segmentation.
+
+This work presents use of Fully Convolutional Network (FCN-8) for semantic
+segmentation of high-resolution RGB earth surface satel-lite images into land
+use land cover (LULC) categories. Specically, we propose a non-overlapping
+grid-based approach to train a Fully Convo-lutional Network (FCN-8) with vgg-16
+weights to segment satellite im-ages into four (forest, built-up, farmland and
+water) classes. The FCN-8 semantically projects the discriminating features in
+lower resolution learned by the encoder onto the pixel space in higher
+resolution to get a dense classi cation. We experimented the proposed system
+with Gaofen-2 image dataset, that contains 150 images of over 60 di erent
+cities in china. For comparison, we used available ground-truth along with
+images segmented using a widely used commeriial GIS software called
+eCogni-tion. With the proposed non-overlapping grid-based approach, FCN-8
+obtains signi cantly improved performance, than the eCognition soft-ware. Our
+model achieves average accuracy of 91.0% and average Inter-section over Union
+(IoU) of 0.84. In contrast, eCognitions average accu-racy is 74.0% and IoU is
+0.60. This paper also reports a detail analysis of errors occurred at the LULC
+boundary.
+
+Semantic image segmentation is one of the most important tasks in medical
+image analysis. Most state-of-the-art deep learning methods require a large
+number of accurately annotated examples for model training. However, accurate
+annotation is difficult to obtain especially in medical applications. In this
+paper, we propose a spatially constrained deep convolutional neural network
+(DCNN) to achieve smooth and robust image segmentation using inaccurately
+annotated labels for training. In our proposed method, image segmentation is
+formulated as a graph optimization problem that is solved by a DCNN model
+learning process. The cost function to be optimized consists of a unary term
+that is calculated by cross entropy measurement and a pairwise term that is
+based on enforcing a local label consistency. The proposed method has been
+evaluated based on corneal confocal microscopic (CCM) images for nerve fiber
+segmentation, where accurate annotations are extremely difficult to be
+obtained. Based on both the quantitative result of a synthetic dataset and
+qualitative assessment of a real dataset, the proposed method has achieved
+superior performance in producing high quality segmentation results even with
+inaccurate labels for training.
+
+We consider crossovers with respect to the weak convergence theorems from a
+discrete-time quantum walk (DTQW). We show that a continuous-time quantum walk
+(CTQW) and discrete- and continuous-time random walks can be expressed as DTQWs
+in some limit. At first we generalize our previous study [Phys. Rev. A
+\textbf{81}, 062129 (2010)] on the DTQW with position measurements. We show
+that the position measurements per each step with probability $p \sim
+1/n^\beta$ can be evaluated, where $n$ is the final time and $0<\beta<1$. We
+also give a corresponding continuous-time case. As a consequence, crossovers
+from the diffusive spreading (random walk) to the ballistic spreading (quantum
+walk) can be seen as the parameter $\beta$ shifts from 0 to 1 in both discrete-
+and continuous-time cases of the weak convergence theorems. Secondly, we
+introduce a new class of the DTQW, in which the absolute value of the diagonal
+parts of the quantum coin is proportional to a power of the inverse of the
+final time $n$. This is called a final-time-dependent DTQW (FTD-DTQW). The CTQW
+is obtained in a limit of the FTD-DTQW. We also obtain the weak convergence
+theorem for the FTD-DTQW which shows a variety of spreading properties.
+Finally, we consider the FTD-DTQW with periodic position measurements. This
+weak convergence theorem gives a phase diagram which maps sufficiently
+long-time behaviors of the discrete- and continuous-time quantum and random
+walks.
+
+We prove a number of results related to a problem of Po-Shen Loh, which is
+equivalent to a problem in Ramsey theory. Let $a=(a_1,a_2,a_3)$ and
+$b=(b_1,b_2,b_3)$ be two triples of integers. Define $a$ to be 2-less than $b$
+if $a_i<b_i$ for at least two values of $i$, and define a sequence
+$a^1,\dots,a^m$ of triples to be 2-increasing if $a^r$ is 2-less than $a^s$
+whenever $r<s$. Loh asks how long a 2-increasing sequence can be if all the
+triples take values in $\{1,2,\dots,n\}$, and gives a $\log_*$ improvement over
+the trivial upper bound of $n^2$ by using the triangle removal lemma. In the
+other direction, a simple construction gives a lower bound of $n^{3/2}$. We
+look at this problem and a collection of generalizations, improving some of the
+known bounds, pointing out connections to other well known problems in extremal
+combinatorics, and asking a number of further questions.
+
+Segmentation of 3D images is a fundamental problem in biomedical image
+analysis. Deep learning (DL) approaches have achieved state-of-the-art
+segmentation perfor- mance. To exploit the 3D contexts using neural networks,
+known DL segmentation methods, including 3D convolution, 2D convolution on
+planes orthogonal to 2D image slices, and LSTM in multiple directions, all
+suffer incompatibility with the highly anisotropic dimensions in common 3D
+biomedical images. In this paper, we propose a new DL framework for 3D image
+segmentation, based on a com- bination of a fully convolutional network (FCN)
+and a recurrent neural network (RNN), which are responsible for exploiting the
+intra-slice and inter-slice contexts, respectively. To our best knowledge, this
+is the first DL framework for 3D image segmentation that explicitly leverages
+3D image anisotropism. Evaluating using a dataset from the ISBI Neuronal
+Structure Segmentation Challenge and in-house image stacks for 3D fungus
+segmentation, our approach achieves promising results comparing to the known
+DL-based 3D segmentation approaches.
+
+We find limiting distributions of the nonparametric maximum likelihood
+estimator (MLE) of a log-concave density, that is, a density of the form
+$f_0=\exp\varphi_0$ where $\varphi_0$ is a concave function on $\mathbb{R}$.
+The pointwise limiting distributions depend on the second and third derivatives
+at 0 of $H_k$, the "lower invelope" of an integrated Brownian motion process
+minus a drift term depending on the number of vanishing derivatives of
+$\varphi_0=\log f_0$ at the point of interest. We also establish the limiting
+distribution of the resulting estimator of the mode $M(f_0)$ and establish a
+new local asymptotic minimax lower bound which shows the optimality of our mode
+estimator in terms of both rate of convergence and dependence of constants on
+population values.
+
+Electron microscopic connectomics is an ambitious research direction with the
+goal of studying comprehensive brain connectivity maps by using
+high-throughput, nano-scale microscopy. One of the main challenges in
+connectomics research is developing scalable image analysis algorithms that
+require minimal user intervention. Recently, deep learning has drawn much
+attention in computer vision because of its exceptional performance in image
+classification tasks. For this reason, its application to connectomic analyses
+holds great promise, as well. In this paper, we introduce a novel deep neural
+network architecture, FusionNet, for the automatic segmentation of neuronal
+structures in connectomics data. FusionNet leverages the latest advances in
+machine learning, such as semantic segmentation and residual neural networks,
+with the novel introduction of summation-based skip connections to allow a much
+deeper network architecture for a more accurate segmentation. We demonstrate
+the performance of the proposed method by comparing it with state-of-the-art
+electron microscopy (EM) segmentation methods from the ISBI EM segmentation
+challenge. We also show the segmentation results on two different tasks
+including cell membrane and cell body segmentation and a statistical analysis
+of cell morphology.

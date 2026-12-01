@@ -1,0 +1,24 @@
+# Deletes a pull request's branch once it's merged, like GitHub's own setting, except test, dev and main: GitHub's
+# setting would also delete test after each release into main
+name: Delete merged branch
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: write
+
+jobs:
+  delete:
+    if: >-
+      github.event.pull_request.merged &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !contains(fromJSON('["test", "dev", "main"]'), github.event.pull_request.head.ref)
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api --method DELETE "repos/$REPO/git/refs/heads/$BRANCH"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}

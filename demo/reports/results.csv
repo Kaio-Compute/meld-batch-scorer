@@ -1,0 +1,9 @@
+file,words,n_tokens,truncated,score,verdict,family_hint,task_hint,highlights,strong_highlights
+ai_01.txt,282,346,False,4.254,strong AI signal,openai_gpt,generate,1,1
+ai_02.txt,258,321,False,4.941,strong AI signal,openai_gpt,generate,1,1
+ai_03.txt,272,357,False,4.567,strong AI signal,openai_gpt,generate,1,1
+human_01.txt,234,344,False,-5.005,no signal,others,generate,0,0
+human_02.txt,162,186,False,-5.609,no signal,others,generate,0,0
+human_03.txt,187,243,False,-5.938,no signal,others,generate,0,0
+mixed_01.txt,1123,1448,False,3.771,strong AI signal,openai_gpt,generate,1,1
+mixed_02.pdf,1123,1437,False,3.112,strong AI signal,openai_gpt,generate,1,1

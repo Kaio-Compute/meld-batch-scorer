@@ -1,0 +1,299 @@
+Let $A$ be an integral domain with quotient field $K$ of characteristic $0$
+that is finitely generated as a $\mathbb{Z}$-algebra. Denote by $D(F)$ the
+discriminant of a polynomial $F\in A[X]$. Further, given a finite etale algebra
+$\Omega$, we denote by $D_{\Omega/K}(\alpha )$ the discriminant of $\alpha$
+over $K$. For non-zero $\delta\in A$, we consider equations \[ D(F)=\delta \]
+to be solved in monic polynomials $F\in A[X]$ of given degree $n\geq 2$ having
+their zeros in a given finite extension field $G$ of $K$, and \[
+D_{\Omega/K}(\alpha)=\delta\,\,\mbox{ in } \alpha\in O, \] where $O$ is an
+$A$-order of $\Omega$, i.e., a subring of the integral closure of $A$ in
+$\Omega$ that contains $A$ as well as a $K$-basis of $\Omega$.
+  In our book ``Discriminant Equations in Diophantine Number Theory, which will
+be published by Cambridge University Press we proved that if $A$ is effectively
+given in a well-defined sense and integrally closed, then up to natural notions
+of equivalence the above equations have only finitely many solutions, and that
+moreover, a full system of representatives for the equivalence classes can be
+determined effectively. In the present paper, we extend these results to
+integral domains $A$ that are not necessarily integrally closed.
+
+The machine learning community has been overwhelmed by a plethora of deep
+learning based approaches. Many challenging computer vision tasks such as
+detection, localization, recognition and segmentation of objects in
+unconstrained environment are being efficiently addressed by various types of
+deep neural networks like convolutional neural networks, recurrent networks,
+adversarial networks, autoencoders and so on. While there have been plenty of
+analytical studies regarding the object detection or recognition domain, many
+new deep learning techniques have surfaced with respect to image segmentation
+techniques. This paper approaches these various deep learning techniques of
+image segmentation from an analytical perspective. The main goal of this work
+is to provide an intuitive understanding of the major techniques that has made
+significant contribution to the image segmentation domain. Starting from some
+of the traditional image segmentation approaches, the paper progresses
+describing the effect deep learning had on the image segmentation domain.
+Thereafter, most of the major segmentation algorithms have been logically
+categorized with paragraphs dedicated to their unique contribution. With an
+ample amount of intuitive explanations, the reader is expected to have an
+improved ability to visualize the internal dynamics of these processes.
+
+There is active research targeting local image manipulations that can fool
+deep neural networks (DNNs) into producing incorrect results. This paper
+examines a type of global image manipulation that can produce similar adverse
+effects. Specifically, we explore how strong color casts caused by incorrectly
+applied computational color constancy - referred to as white balance (WB) in
+photography - negatively impact the performance of DNNs targeting image
+segmentation and classification. In addition, we discuss how existing image
+augmentation methods used to improve the robustness of DNNs are not well suited
+for modeling WB errors. To address this problem, a novel augmentation method is
+proposed that can emulate accurate color constancy degradation. We also explore
+pre-processing training and testing images with a recent WB correction
+algorithm to reduce the effects of incorrectly white-balanced images. We
+examine both augmentation and pre-processing strategies on different datasets
+and demonstrate notable improvements on the CIFAR-10, CIFAR-100, and ADE20K
+datasets.
+
+Caffrey, Egge, Michel, Rubin and Ver Steegh recently introduced snow leopard
+permutations, which are the anti-Baxter permutations that are compatible with
+the doubly alternating Baxter permutations. Among other things, they showed
+that these permutations preserve parity, and that the number of snow leopard
+permutations of length $2n-1$ is the Catalan number $C_n$. In this paper we
+investigate the permutations that the snow leopard permutations induce on their
+even and odd entries; we call these the even threads and the odd threads,
+respectively. We give recursive bijections between these permutations and
+certain families of Catalan paths. We characterize the odd (resp. even) threads
+which form the other half of a snow leopard permutation whose even (resp. odd)
+thread is layered in terms of pattern avoidance, and we give a constructive
+bijection between the set of permutations of length $n$ which are both even
+threads and odd threads and the set of peakless Motzkin paths of length $n+1$.
+
+An irreversible $k$-threshold process (also a $k$-neighbor bootstrap
+percolation) is a dynamic process on a graph where vertices change color from
+white to black if they have at least $k$ black neighbors. An irreversible
+$k$-conversion set of a graph $G$ is a subset $S$ of vertices of $G$ such that
+the irreversible $k$-threshold process starting with $S$ black eventually
+changes all vertices of $G$ to black. We show that deciding the existence of an
+irreversible 2-conversion set of a given size is NP-complete, even for graphs
+of maximum degree 4, which answers a question of Dreyer and Roberts.
+Conversely, we show that for graphs of maximum degree 3, the minimum size of an
+irreversible 2-conversion set can be computed in polynomial time. Moreover, we
+find an optimal irreversible 3-conversion set for the toroidal grid,
+simplifying constructions of Pike and Zou.
+
+We give a graph-sum algorithm that expresses any genus-$g$ Gromov-Witten
+invariant of the symmetric product orbifold
+$\mathrm{Sym}^d\mathbb{P}^r:=[(\mathbb{P}^r)^d/S_d]$ in terms of "Hurwitz-Hodge
+integrals" -- integrals over (compactified) Hurwitz spaces. We apply the
+algorithm to prove a partial mirror theorem for $\mathrm{Sym}^d\mathbb{P}^r$ in
+genus zero. The theorem states that a generating function of Gromov-Witten
+invariants of $\mathrm{Sym}^d\mathbb{P}^r$ is equal to an explicit power series
+$I_{\mathrm{Sym}^d\mathbb{P}^r},$ conditional upon a conjectural combinatorial
+identity. This is a first step towards proving Ruan's Crepant Resolution
+Conjecture for the resolution $\mathrm{Hilb}^{(d)}(\mathbb{P}^2)$ of the coarse
+moduli space of $\mathrm{Sym}^d\mathbb{P}^2.$
+
+We present an information-theoretic approach to lower bound the oracle
+complexity of nonsmooth black box convex optimization, unifying previous lower
+bounding techniques by identifying a combinatorial problem, namely string
+guessing, as a single source of hardness. As a measure of complexity we use
+distributional oracle complexity, which subsumes randomized oracle complexity
+as well as worst-case oracle complexity. We obtain strong lower bounds on
+distributional oracle complexity for the box $[-1,1]^n$, as well as for the
+$L^p$-ball for $p \geq 1$ (for both low-scale and large-scale regimes),
+matching worst-case upper bounds, and hence we close the gap between
+distributional complexity, and in particular, randomized complexity, and
+worst-case complexity. Furthermore, the bounds remain essentially the same for
+high-probability and bounded-error oracle complexity, and even for combination
+of the two, i.e., bounded-error high-probability oracle complexity. This
+considerably extends the applicability of known bounds.
+
+The development of high quality medical image segmentation algorithms depends
+on the availability of large datasets with pixel-level labels. The challenges
+of collecting such datasets, especially in case of 3D volumes, motivate to
+develop approaches that can learn from other types of labels that are cheap to
+obtain, e.g. bounding boxes. We focus on 3D medical images with their
+corresponding 3D bounding boxes which are considered as series of per-slice
+non-tight 2D bounding boxes. While current weakly-supervised approaches that
+use 2D bounding boxes as weak labels can be applied to medical image
+segmentation, we show that their success is limited in cases when the
+assumption about the tightness of the bounding boxes breaks. We propose a new
+bounding box correction framework which is trained on a small set of
+pixel-level annotations to improve the tightness of a larger set of non-tight
+bounding box annotations. The effectiveness of our solution is demonstrated by
+evaluating a known weakly-supervised segmentation approach with and without the
+proposed bounding box correction algorithm. When the tightness is improved by
+our solution, the results of the weakly-supervised segmentation become much
+closer to those of the fully-supervised one.
+
+Markov Random Fields (MRFs) are a popular model for several pattern
+recognition and reconstruction problems in robotics and computer vision.
+Inference in MRFs is intractable in general and related work resorts to
+approximation algorithms. Among those techniques, semidefinite programming
+(SDP) relaxations have been shown to provide accurate estimates while scaling
+poorly with the problem size and being typically slow for practical
+applications. Our first contribution is to design a dual ascent method to solve
+standard SDP relaxations that takes advantage of the geometric structure of the
+problem to speed up computation. This technique, named Dual Ascent Riemannian
+Staircase (DARS), is able to solve large problem instances in seconds. Our
+second contribution is to develop a second and faster approach. The backbone of
+this second approach is a novel SDP relaxation combined with a fast and
+scalable solver based on smooth Riemannian optimization. We show that this
+approach, named Fast Unconstrained SEmidefinite Solver (FUSES), can solve large
+problems in milliseconds. Contrarily to local MRF solvers, e.g., loopy belief
+propagation, our approaches do not require an initial guess. Moreover, we
+leverage recent results from optimization theory to provide per-instance
+sub-optimality guarantees. We demonstrate the proposed approaches in
+multi-class image segmentation problems. Extensive experimental evidence shows
+that (i) FUSES and DARS produce near-optimal solutions, attaining an objective
+within 0.1% of the optimum, (ii) FUSES and DARS are remarkably faster than
+general-purpose SDP solvers, and FUSES is more than two orders of magnitude
+faster than DARS while attaining similar solution quality, (iii) FUSES is
+faster than local search methods while being a global solver.
+
+The Voronoi diagram is a certain geometric data structure which has numerous
+applications in various scientific and technological fields. The theory of
+algorithms for computing 2D Euclidean Voronoi diagrams of point sites is rich
+and useful, with several different and important algorithms. However, this
+theory has been quite steady during the last few decades in the sense that no
+essentially new algorithms have entered the game. In addition, most of the
+known algorithms are serial in nature and hence cast inherent difficulties on
+the possibility to compute the diagram in parallel. In this paper we present
+the projector algorithm: a new and simple algorithm which enables the
+(combinatorial) computation of 2D Voronoi diagrams. The algorithm is
+significantly different from previous ones and some of the involved concepts in
+it are in the spirit of linear programming and optics. Parallel implementation
+is naturally supported since each Voronoi cell can be computed independently of
+the other cells. A new combinatorial structure for representing the cells (and
+any convex polytope) is described along the way and the computation of the
+induced Delaunay graph is obtained almost automatically.
+
+The $\log 3$ Theorem, proved by Culler and Shalen, states that every point in
+the hyperbolic 3-space is moved a distance at least $\log 3$ by one of the
+non-commuting isometries $\xi$ or $\eta$ provided that $\xi$ and $\eta$
+generate a torsion-free, discrete group which is not co-compact and contains no
+parabolic. This theorem lies in the foundation of many techniques that provide
+lower estimates for the volumes of orientable, closed hyperbolic 3-manifolds
+whose fundamental group has no 2-generator subgroup of finite index and, as a
+consequence, gives insights into the topological properties of these manifolds.
+  In this paper, we show that every point in the hyperbolic 3-space is moved a
+distance at least $(1/2)\log(5+3\sqrt{2})$ by one of the isometries in
+$\{\xi,\eta,\xi\eta\}$ when $\xi$ and $\eta$ satisfy the conditions given in
+the $\log 3$ Theorem.
+
+Due to the intensive cost of labor and expertise in annotating 3D medical
+images at a voxel level, most benchmark datasets are equipped with the
+annotations of only one type of organs and/or tumors, resulting in the
+so-called partially labeling issue. To address this, we propose a dynamic
+on-demand network (DoDNet) that learns to segment multiple organs and tumors on
+partially labeled datasets. DoDNet consists of a shared encoder-decoder
+architecture, a task encoding module, a controller for generating dynamic
+convolution filters, and a single but dynamic segmentation head. The
+information of the current segmentation task is encoded as a task-aware prior
+to tell the model what the task is expected to solve. Different from existing
+approaches which fix kernels after training, the kernels in dynamic head are
+generated adaptively by the controller, conditioned on both input image and
+assigned task. Thus, DoDNet is able to segment multiple organs and tumors, as
+done by multiple networks or a multi-head network, in a much efficient and
+flexible manner. We have created a large-scale partially labeled dataset,
+termed MOTS, and demonstrated the superior performance of our DoDNet over other
+competitors on seven organ and tumor segmentation tasks. We also transferred
+the weights pre-trained on MOTS to a downstream multi-organ segmentation task
+and achieved state-of-the-art performance. This study provides a general 3D
+medical image segmentation model that has been pre-trained on a large-scale
+partially labelled dataset and can be extended (after fine-tuning) to
+downstream volumetric medical data segmentation tasks. The dataset and code
+areavailableat: https://git.io/DoDNet
+
+Uncertainty estimation is important for interpreting the trustworthiness of
+machine learning models in many applications. This is especially critical in
+the data-driven active learning setting where the goal is to achieve a certain
+accuracy with minimum labeling effort. In such settings, the model learns to
+select the most informative unlabeled samples for annotation based on its
+estimated uncertainty. The highly uncertain predictions are assumed to be more
+informative for improving model performance. In this paper, we explore
+uncertainty calibration within an active learning framework for medical image
+segmentation, an area where labels often are scarce. Various uncertainty
+estimation methods and acquisition strategies (regions and full images) are
+investigated. We observe that selecting regions to annotate instead of full
+images leads to more well-calibrated models. Additionally, we experimentally
+show that annotating regions can cut 50% of pixels that need to be labeled by
+humans compared to annotating full images.
+
+We study the Brown measure of certain non-hermitian operators arising from
+Voiculescu's free probability theory. Usually those operators appear as the
+limit in *-moments of certain ensembles of non-hermitian random matrices, and
+the Brown measure gives then a canonical candidate for the limit eigenvalue
+distribution of the random matrices. A prominent class for our operators is
+given by polynomials in *-free variables. Other explicit examples include
+R-diagonal elements and elliptic elements, for which the Brown measure was
+already known, and a new class of triangular-elliptic elements. Our method for
+the calculation of the Brown measure is based on a rigorous mathematical
+treatment of the hermitian reduction method, as considered in the physical
+literature, combined with subordination ideas and the linearization trick.
+
+Delineation of line patterns in images is a basic step required in various
+applications such as blood vessel detection in medical images, segmentation of
+rivers or roads in aerial images, detection of cracks in walls or pavements,
+etc. In this paper we present trainable B-COSFIRE filters, which are a model of
+some neurons in area V1 of the primary visual cortex, and apply it to the
+delineation of line patterns in different kinds of images. B-COSFIRE filters
+are trainable as their selectivity is determined in an automatic configuration
+process given a prototype pattern of interest. They are configurable to detect
+any preferred line structure (e.g. segments, corners, cross-overs, etc.), so
+usable for automatic data representation learning. We carried out experiments
+on two data sets, namely a line-network data set from INRIA and a data set of
+retinal fundus images named IOSTAR. The results that we achieved confirm the
+robustness of the proposed approach and its effectiveness in the delineation of
+line structures in different kinds of images.
+
+Broadcast MIMO techniques can significantly increase the throughput in the
+downlink of cellular networks, at the price of channel state information (CSI)
+feedback from the mobiles, sent over the uplink. Thus, it creates a mechanism
+that can tradeoff some uplink capacity for increased downlink capacity. In this
+work we quantify this tradeoff and study the exchange ratio between the
+feedback rate (over the uplink) and the downlink rate. We study both finite and
+infinite networks, and show that for high enough (but finite) SNR, the uplink
+rate can be exchanged for increased downlink rate with a favorable exchange
+ratio. This exchange ratio is an increasing function of the channel coherence
+time, and a decreasing function of the number of measured base stations. We
+also show that devoting a constant fraction of the uplink to CSI feedback can
+increase the downlink multiplexing gain continuously from 0 to 1, in finite
+networks. On the other hand, in infinite networks (with infinite connectivity)
+our bounds can only show doubly logarithmic scaling of the rate with SNR. The
+presented results prove that the adaptation of the feedback rate can control
+the balance between the uplink and downlink rates. This capability is very
+important in modern cellular networks, where the operators need to respond to
+continuously changing user demands.
+
+Let $A$ be a subset of positive relative upper density of $\PP^d$, the
+$d$-tuples of primes. We prove that $A$ contains an affine copy of any finite
+set $F\subs\Z^d$, which provides a natural multi-dimensional extension of the
+theorem of Green and Tao on the existence of long arithmetic progressions in
+the primes. The proof uses the hypergraph approach by assigning a pseudo-random
+weight system to the pattern $F$ on a $d+1$-partite hypergraph; a novel feature
+being that the hypergraph is no longer uniform with weights attached to lower
+dimensional edges. Then, instead of using a transference principle, we proceed
+by extending the proof of the so-called hypergraph removal lemma to our
+settings, relying only on the linear forms condition of Green and Tao.
+
+Driven by recent vision and graphics applications such as image segmentation
+and object recognition, computing pixel-accurate saliency values to uniformly
+highlight foreground objects becomes increasingly important. In this paper, we
+propose a unified framework called PISA, which stands for Pixelwise Image
+Saliency Aggregating various bottom-up cues and priors. It generates spatially
+coherent yet detail-preserving, pixel-accurate and fine-grained saliency, and
+overcomes the limitations of previous methods which use homogeneous
+superpixel-based and color only treatment. PISA aggregates multiple saliency
+cues in a global context such as complementary color and structure contrast
+measures with their spatial priors in the image domain. The saliency confidence
+is further jointly modeled with a neighborhood consistence constraint into an
+energy minimization formulation, in which each pixel will be evaluated with
+multiple hypothetical saliency levels. Instead of using global discrete
+optimization methods, we employ the cost-volume filtering technique to solve
+our formulation, assigning the saliency levels smoothly while preserving the
+edge-aware structure details. In addition, a faster version of PISA is
+developed using a gradient-driven image sub-sampling strategy to greatly
+improve the runtime efficiency while keeping comparable detection accuracy.
+Extensive experiments on a number of public datasets suggest that PISA
+convincingly outperforms other state-of-the-art approaches. In addition, with
+this work we also create a new dataset containing $800$ commodity images for
+evaluating saliency detection. The dataset and source code of PISA can be
+downloaded at http://vision.sysu.edu.cn/project/PISA/

@@ -1,0 +1,21 @@
+kind,score,file,text
+phrase,5.19,ai_02.txt,develop practical implementations using
+phrase,4.77,mixed_01.txt,measurements or rely on
+phrase,4.73,ai_02.txt,does not permit straightforward
+phrase,4.73,mixed_01.txt,process is inherently nonlinear
+phrase,4.61,mixed_01.txt,measurement functions and accommodating
+phrase,4.52,ai_02.txt,requiring explicit assignment between
+phrase,4.34,ai_03.txt,investigate how it reflects
+phrase,4.25,ai_03.txt,beyond regularity: languages with
+phrase,4.24,ai_03.txt,standard Boolean operations preserving
+phrase,4.09,ai_01.txt,analysis distinguishes among major
+phrase,4.04,mixed_02.pdf,process is inherently nonlinear
+phrase,3.96,mixed_02.pdf,data with separable measurements
+phrase,3.95,ai_01.txt,remained smaller but relatively
+phrase,3.88,mixed_02.pdf,framework provides a unified
+phrase,3.87,ai_01.txt,reveals a strong concentration
+sentence,3.47,mixed_01.txt,"Across these experiments, the proposed approach consistently outperforms methods that approximate superpositional data with separable measurements or rely on ad hoc association heuristics, particularly in regimes with closely spaced targets and severe measurement overlap."
+sentence,3.32,ai_03.txt,"Our results show that height captures a fine-grained notion of complexity beyond regularity: languages with identical state complexity may have substantially different heights, and small changes in subword constraints can lead to large increases in height."
+sentence,3.16,ai_02.txt,"This setting is challenging because the measurement process is inherently nonlinear and does not permit straightforward data association, yet it is common in applications such as radar, sonar, and dense object monitoring."
+sentence,2.8,mixed_02.pdf,These results demonstrate that accurate multi-target tracking is achievable directly from superpositional measurements using a principled probabilistic formulation.
+sentence,2.71,ai_01.txt,"The analysis distinguishes among major domain categories, including commercial, educational, governmental, and other organizational uses, to assess how the UK web presence evolved in response to broader digital expansion."

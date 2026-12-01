@@ -1,0 +1,296 @@
+We develop normalisation by evaluation (NBE) for dependent types based on
+presheaf categories. Our construction is formulated in the metalanguage of type
+theory using quotient inductive types. We use a typed presentation hence there
+are no preterms or realizers in our construction, and every construction
+respects the conversion relation. NBE for simple types uses a logical relation
+between the syntax and the presheaf interpretation. In our construction, we
+merge the presheaf interpretation and the logical relation into a
+proof-relevant logical predicate. We prove normalisation, completeness,
+stability and decidability of definitional equality. Most of the constructions
+were formalized in Agda.
+
+Histopathological prognostication of neoplasia including most tumor grading
+systems are based upon a number of criteria. Probably the most important is the
+number of mitotic figures which are most commonly determined as the mitotic
+count (MC), i.e. number of mitotic figures within 10 consecutive high power
+fields. Often the area with the highest mitotic activity is to be selected for
+the MC. However, since mitotic activity is not known in advance, an arbitrary
+choice of this region is considered one important cause for high variability in
+the prognostication and grading.
+  In this work, we present an algorithmic approach that first calculates a
+mitotic cell map based upon a deep convolutional network. This map is in a
+second step used to construct a mitotic activity estimate. Lastly, we select
+the image segment representing the size of ten high power fields with the
+overall highest mitotic activity as a region proposal for an expert MC
+determination. We evaluate the approach using a dataset of 32 completely
+annotated whole slide images, where 22 were used for training of the network
+and 10 for test. We find a correlation of r=0.936 in mitotic count estimate.
+
+We consider two interacting Bose-Einstein condensates (BEC's) with different
+kind of the potential energy of interaction of the condensates: (a) the
+standard potential; (b) the potential has a positive three-body and a negative
+two-body scattering terms and (c) the potential has a positive four-body and a
+negative three-body scattering terms for the first BEC and a positive
+three-body and a negative two-body scattering terms for the second BEC. It is
+shown that in these cases there exist regular spherically symmetric solutions.
+Physically such solution is either a defect or a droplet created by the
+condensates. The defect is a cavity filled with one BEC on the background of
+another BEC. The droplet is an object on the background of the empty space. For
+(a) and (b) cases the obtained objects are supported by a constant external
+trapping potential and for (c) case the droplet is a self-maintaining object
+without any external potential. The possibility of construction of an
+elementary logic qubit device on the basis of this droplet is discussed.
+
+In this paper, we propose several novel deep learning methods for object
+saliency detection based on the powerful convolutional neural networks. In our
+approach, we use a gradient descent method to iteratively modify an input image
+based on the pixel-wise gradients to reduce a cost function measuring the
+class-specific objectness of the image. The pixel-wise gradients can be
+efficiently computed using the back-propagation algorithm. The discrepancy
+between the modified image and the original one may be used as a saliency map
+for the image. Moreover, we have further proposed several new training methods
+to learn saliency-specific convolutional nets for object saliency detection, in
+order to leverage the available pixel-wise segmentation information. Our
+methods are extremely computationally efficient (processing 20-40 images per
+second in one GPU). In this work, we use the computed saliency maps for image
+segmentation. Experimental results on two benchmark tasks, namely Microsoft
+COCO and Pascal VOC 2012, have shown that our proposed methods can generate
+high-quality salience maps, clearly outperforming many existing methods. In
+particular, our approaches excel in handling many difficult images, which
+contain complex background, highly-variable salient objects, multiple objects,
+and/or very small salient objects.
+
+One popular approach to interactively segment the foreground object of
+interest from an image is to annotate a bounding box that covers the foreground
+object. Then, a binary labeling is performed to achieve a refined segmentation.
+One major issue of the existing algorithms for such interactive image
+segmentation is their preference of an input bounding box that tightly encloses
+the foreground object. This increases the annotation burden, and prevents these
+algorithms from utilizing automatically detected bounding boxes. In this paper,
+we develop a new LooseCut algorithm that can handle cases where the input
+bounding box only loosely covers the foreground object. We propose a new Markov
+Random Fields (MRF) model for segmentation with loosely bounded boxes,
+including a global similarity constraint to better distinguish the foreground
+and background, and an additional energy term to encourage consistent labeling
+of similar-appearance pixels. This MRF model is then solved by an iterated
+max-flow algorithm. In the experiments, we evaluate LooseCut in three
+publicly-available image datasets, and compare its performance against several
+state-of-the-art interactive image segmentation algorithms. We also show that
+LooseCut can be used for enhancing the performance of unsupervised video
+segmentation and image saliency detection.
+
+In a well generated triangulated category T, given a regular cardinal a, we
+consider the following problems: given a functor from the category of a-compact
+objects to abelian groups that preserves products of <a objects and takes exact
+triangles to exact sequences, is it the restriction of a representable functor
+in T? Is every natural transformation between two such restricted representable
+functors induced by a map between the representatives? If the answer to both
+questions is positive we say that T satisfies a-Adams representability. A
+classical result going back to Brown and Adams shows that the stable homotopy
+category satisfies Adams representability for the first infinite cardinal. For
+that cardinal, Adams representability is well understood thanks to the work of
+Christensen, Keller and Neeman. In this paper, we develop an obstruction theory
+to decide when T satisfies a-Adams representability. We derive necessary and
+sufficient conditions of homological nature, and we compute several examples.
+In particular, we show that there are rings satisfying a-Adams representability
+for all non-countable cardinals a and rings which do not satisfy a-Adams
+representability for any infinite cardinal a. Moreover, we exhibit rings for
+which the answer to both questions is no for infinite many cardinals. As a side
+result, we give an example of an infinite phantom map.
+
+A b-coloring of a graph is a proper coloring such that every color class
+contains a vertex that is adjacent to all other color classes. The b-chromatic
+number of a graph G, denoted by \chi_b(G), is the maximum number t such that G
+admits a b-coloring with t colors. A graph G is called b-continuous if it
+admits a b-coloring with t colors, for every t = \chi(G),\ldots,\chi_b(G), and
+b-monotonic if \chi_b(H_1) \geq \chi_b(H_2) for every induced subgraph H_1 of
+G, and every induced subgraph H_2 of H_1.
+  We investigate the b-chromatic number of graphs with stability number two.
+These are exactly the complements of triangle-free graphs, thus including all
+complements of bipartite graphs. The main results of this work are the
+following:
+  - We characterize the b-colorings of a graph with stability number two in
+terms of matchings with no augmenting paths of length one or three. We derive
+that graphs with stability number two are b-continuous and b-monotonic.
+  - We prove that it is NP-complete to decide whether the b-chromatic number of
+co-bipartite graph is at most a given threshold.
+  - We describe a polynomial time dynamic programming algorithm to compute the
+b-chromatic number of co-trees.
+  - Extending several previous results, we show that there is a polynomial time
+dynamic programming algorithm for computing the b-chromatic number of
+tree-cographs. Moreover, we show that tree-cographs are b-continuous and
+b-monotonic.
+
+We consider the wave equation on a manifold $(\Omega,g)$ of dimension $d\geq
+2$ with smooth strictly convex boundary $\partial\Omega\neq\emptyset$, with
+Dirichlet boundary conditions. We construct a sharp local in time parametrix
+and then proceed to obtain dispersion estimates: our fixed time decay rate for
+the Green function exhibits a $t^{1/4}$ loss with respect to the boundary less
+case. We precisely describe where and when these losses occur and relate them
+to swallowtail type singularities in the wave front set, proving that our decay
+is optimal. Moreover, we derive better than expected Strichartz estimates,
+balancing lossy long time estimates at a given incidence with short time ones
+with no loss: for $d=3$, it heuristically means that, on average the decay loss
+is only $t^{1/6}$.
+
+Recent advances in AI technology have made the forgery of digital images and
+videos easier, and it has become significantly more difficult to identify such
+forgeries. These forgeries, if disseminated with malicious intent, can
+negatively impact social and political stability, and pose significant ethical
+and legal challenges as well. Deepfake is a variant of auto-encoders that use
+deep learning techniques to identify and exchange images of a person's face in
+a picture or film. Deepfake can result in an erosion of public trust in digital
+images and videos, which has far-reaching effects on political and social
+stability. This study therefore proposes a solution for facial forgery
+detection to determine if a picture or film has ever been processed by
+Deepfake. The proposed solution reaches detection efficiency by using the
+recently proposed separable convolutional neural network (CNN) and image
+segmentation. In addition, this study also examined how different image
+segmentation methods affect detection results. Finally, the ensemble model is
+used to improve detection capabilities. Experiment results demonstrated the
+excellent performance of the proposed solution.
+
+Interactive image segmentation algorithms rely on the user to provide
+annotations as the guidance. When the task of interactive segmentation is
+performed on a small touchscreen device, the requirement of providing precise
+annotations could be cumbersome to the user. We design an efficient seed
+proposal method that actively proposes annotation seeds for the user to label.
+The user only needs to check which ones of the query seeds are inside the
+region of interest (ROI). We enforce the sparsity and diversity criteria on the
+selection of the query seeds. At each round of interaction the user is only
+presented with a small number of informative query seeds that are far apart
+from each other. As a result, we are able to derive a user friendly interaction
+mechanism for annotation on small touchscreen devices. The user merely has to
+swipe through on the ROI-relevant query seeds, which should be easy since those
+gestures are commonly used on a touchscreen. The performance of our algorithm
+is evaluated on six publicly available datasets. The evaluation results show
+that our algorithm achieves high segmentation accuracy, with short response
+time and less user feedback.
+
+Size uniformity is one of the main criteria of superpixel methods. But size
+uniformity rarely conforms to the varying content of an image. The chosen size
+of the superpixels therefore represents a compromise - how to obtain the fewest
+superpixels without losing too much important detail. We propose that a more
+appropriate criterion for creating image segments is information uniformity. We
+introduce a novel method for segmenting an image based on this criterion. Since
+information is a natural way of measuring image complexity, our proposed
+algorithm leads to image segments that are smaller and denser in areas of high
+complexity and larger in homogeneous regions, thus simplifying the image while
+preserving its details. Our algorithm is simple and requires just one input
+parameter - a threshold on the information content. On segmentation comparison
+benchmarks it proves to be superior to the state-of-the-art. In addition, our
+method is computationally very efficient, approaching real-time performance,
+and is easily extensible to three-dimensional image stacks and video volumes.
+
+We investigate the computational power and unified resource use of hybrid
+quantum-classical computations, such as teleportation and measurement-based
+computing. We introduce a physically causal and local graphical calculus for
+quantum information theory, which enables high-level intuitive reasoning about
+quantum information processes. The graphical calculus defines a local
+information flow in a computation which satisfies conditions for physical
+causality. We show how quantum and classical processing units can now be
+formally integrated, and give an analysis of the joint resources used in a
+typical measurement-based computation. Finally, we discuss how this picture may
+be used to give a high-level unified model for hybrid quantum computing.
+
+Semantic Segmentation using deep convolutional neural network pose more
+complex challenge for any GPU intensive task. As it has to compute million of
+parameters, it results to huge memory consumption. Moreover, extracting finer
+features and conducting supervised training tends to increase the complexity.
+With the introduction of Fully Convolutional Neural Network, which uses finer
+strides and utilizes deconvolutional layers for upsampling, it has been a go to
+for any image segmentation task. In this paper, we propose two segmentation
+architecture which not only needs one-third the parameters to compute but also
+gives better accuracy than the similar architectures. The model weights were
+transferred from the popular neural net like VGG19 and VGG16 which were trained
+on Imagenet classification data-set. Then we transform all the fully connected
+layers to convolutional layers and use dilated convolution for decreasing the
+parameters. Lastly, we add finer strides and attach four skip architectures
+which are element-wise summed with the deconvolutional layers in steps. We
+train and test on different sparse and fine data-sets like Pascal VOC2012,
+Pascal-Context and NYUDv2 and show how better our model performs in this tasks.
+On the other hand our model has a faster inference time and consumes less
+memory for training and testing on NVIDIA Pascal GPUs, making it more efficient
+and less memory consuming architecture for pixel-wise segmentation.
+
+This paper develops a method to carry out the large-$N$ asymptotic analysis
+of a class of $N$-dimensional integrals arising in the context of the so-called
+quantum separation of variables method. We push further ideas developed in the
+context of random matrices of size $N$, but in the present problem, two scales
+$1/N^{\alpha}$ and $1/N$ naturally occur. In our case, the equilibrium measure
+is $N^{\alpha}$-dependent and characterised by means of the solution to a
+$2\times 2$ Riemann--Hilbert problem, whose large-$N$ behavior is analysed in
+detail. Combining these results with techniques of concentration of measures
+and an asymptotic analysis of the Schwinger-Dyson equations at the
+distributional level, we obtain the large-$N$ behavior of the free energy
+explicitly up to $o(1)$. The use of distributional Schwinger-Dyson is a novelty
+that allows us treating sufficiently differentiable interactions and the mixing
+of scales $1/N^{\alpha}$ and $1/N$, thus waiving the analyticity assumptions
+often used in random matrix theory.
+
+This paper proposes a novel approach for uncertainty quantification in dense
+Conditional Random Fields (CRFs). The presented approach, called
+Perturb-and-MPM, enables efficient, approximate sampling from dense multi-label
+CRFs via random perturbations. An analytic error analysis was performed which
+identified the main cause of approximation error as well as showed that the
+error is bounded. Spatial uncertainty maps can be derived from the
+Perturb-and-MPM model, which can be used to visualize uncertainty in image
+segmentation results. The method is validated on synthetic and clinical
+Magnetic Resonance Imaging data. The effectiveness of the approach is
+demonstrated on the challenging problem of segmenting the tumor core in
+glioblastoma. We found that areas of high uncertainty correspond well to
+wrongly segmented image regions. Furthermore, we demonstrate the potential use
+of uncertainty maps to refine imaging biomarkers in the case of extent of
+resection and residual tumor volume in brain tumor patients.
+
+Convolutional neural networks (CNNs) have achieved state-of-the-art
+performance for automatic medical image segmentation. However, they have not
+demonstrated sufficiently accurate and robust results for clinical use. In
+addition, they are limited by the lack of image-specific adaptation and the
+lack of generalizability to previously unseen object classes. To address these
+problems, we propose a novel deep learning-based framework for interactive
+segmentation by incorporating CNNs into a bounding box and scribble-based
+segmentation pipeline. We propose image-specific fine-tuning to make a CNN
+model adaptive to a specific test image, which can be either unsupervised
+(without additional user interactions) or supervised (with additional
+scribbles). We also propose a weighted loss function considering network and
+interaction-based uncertainty for the fine-tuning. We applied this framework to
+two applications: 2D segmentation of multiple organs from fetal MR slices,
+where only two types of these organs were annotated for training; and 3D
+segmentation of brain tumor core (excluding edema) and whole brain tumor
+(including edema) from different MR sequences, where only tumor cores in one MR
+sequence were annotated for training. Experimental results show that 1) our
+model is more robust to segment previously unseen objects than state-of-the-art
+CNNs; 2) image-specific fine-tuning with the proposed weighted loss function
+significantly improves segmentation accuracy; and 3) our method leads to
+accurate results with fewer user interactions and less user time than
+traditional interactive segmentation methods.
+
+The impact of Bi implantation on the conductivity and the thermopower of
+GeTe, Ge-Sb-Te, and Ga- La-S films is investigated. The enhanced conductivity
+appears to be notably sensitive to a dose of an implant. Incorporation of Bi in
+amorphous chalcogenide films at doses up to 1x1015 cm-2 is seen not to change
+the majority carrier type and activation energy for the conduction process.
+Higher implantation doses may reverse the majority carrier type in the studied
+films. Electron conductivity was observed in GeTe films implanted with Bi at a
+dose of 2x1016 cm-2. These studies indicate that native coordination defects
+present in amorphous chalcogenide semiconductors can be deactivated by means of
+ion implantation. A substantial density of implantation-induced traps in the
+studied films and their interfaces with silicon is inferred from analysis of
+the space-charge limited current and capacitance-voltage characteristics taken
+on Au/amorphous chalcogenide/Si structures.
+
+A novel multi-focus image fusion algorithm performed in spatial domain based
+on similarity characteristics is proposed incorporating with region
+segmentation. In this paper, a new similarity measure is developed based on the
+structural similarity (SSIM) index, which is more suitable for multi-focus
+image segmentation. Firstly, the SSNSIM map is calculated between two input
+images. Then we segment the SSNSIM map using watershed method, and merge the
+small homogeneous regions with fuzzy c-means clustering algorithm (FCM). For
+three source images, a joint region segmentation method based on segmentation
+of two images is used to obtain the final segmentation result. Finally, the
+corresponding segmented regions of the source images are fused according to
+their average gradient. The performance of the image fusion method is evaluated
+by several criteria including spatial frequency, average gradient, entropy,
+edge retention etc. The evaluation results indicate that the proposed method is
+effective and has good visual perception.
