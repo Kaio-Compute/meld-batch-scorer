@@ -21,7 +21,7 @@ MELD's own code is a research tool. It scores plain text or JSONL, fits document
 
 The model's judgement is untouched: the repo runs MELD's released weights and `meld.py` unchanged, pinned and checked, and its per-token path reproduces MELD's own document score. Run locally, documents never leave the machine; without a GPU, a batch can run as a [Kaio](https://kaion5.com) job instead.
 
-**So far:** the pipeline works end to end. Span confidence is calibrated on a stand-in, 80 human MELD-eval documents in `reference/`, until known-human papers like the ones being scored are available.
+**So far:** the pipeline works end to end. Span confidence is calibrated on a stand-in, 80 human MELD-eval documents in `reference/`, until known-human papers like the ones being scored are available. None of its 40 held-out documents gets a highlight, so both highlight cuts sit at zero and every highlight shows as strong until it's recalibrated.
 
 ## How MELD works
 
@@ -37,6 +37,8 @@ We ran the scorer over about 9,600 texts from [DACTYL](https://huggingface.co/da
 
 **How it matches the labels.** MELD flagged 99% of the AI texts and 7% of the human ones. The human texts it flagged were mostly formal essays and abstracts, and few of them strongly. The Llama models were the hardest to catch.
 
+**Reading the score.** A document's score is how much nearer its most AI-like quarter sits to an AI model's style than to human writing. Below zero leans human, above zero leans AI, and in practice it runs from about −8 to +6. Above 1.38 is a strong AI signal, a score 1% of MELD's human student essays reach; above −1.87 is a possible one, reached by 5%. Here the human texts had a median of −5.9 and the AI texts +4.9. 99% of the texts with a strong signal were AI, while 4 in 5 with only a possible one were human, so a possible signal on its own says little.
+
 **What it picks up.** Almost all of an AI text reads as AI, and almost none of a human text does, but no phrase gives a text away on its own. We took the 100 phrases the AI texts use far more often than the human ones, such as "plays a crucial role in" and "insights into". 1 in 5 AI texts uses none of them, and MELD still flags almost all of those, while 1 in 8 human texts uses at least one. MELD scores every word in context, so a report can show which passages, phrases and sentence drive a score. It can't be turned into a rule a person could check.
 
 **What gets human writing flagged.** Formal, polished prose with long, balanced sentences, as in academic essays. The scorer's cut-offs come from MELD's own student essays, so a reviewer can recalibrate them on their writers' work with `calibrate.py`.
@@ -49,7 +51,7 @@ These results hold for DACTYL's texts and 2024 models; other writing and newer m
 
 1. Read each PDF, DOCX, TXT or MD file page by page; skip files under 100 words.
 2. Normalise with `meld.py`, then score 2,048-token windows to get a score per token.
-3. Compare the document score with MELD's student-essay thresholds. Above the 1% false-positive cut is `strong AI signal`, above the 5% cut is `possible AI signal`.
+3. Compare the document score with MELD's student-essay thresholds. Above the 1% false-positive cut (1.38) is `strong AI signal`, above the 5% cut (−1.87) is `possible AI signal`.
 4. Decode AI runs with the paper's two-state Viterbi decoder (switch cost 4). Widen them to whole sentences, merge runs one sentence apart, and drop any under 2 sentences or 40 tokens.
 5. A span's confidence is the share of human passages of similar length in `calibration.json` that score lower. Its level comes from cuts that leave at most 5% of held-out human documents with any highlight, and 1% with a strong one.
 6. Explain each span from the same token scores: the share of its tokens that lean AI (some family's centre nearer than every human anchor), its 3 most AI-like 4-word phrases within a sentence, by mean word score, and its most AI-like sentence of 8 or more tokens, by mean token score.
