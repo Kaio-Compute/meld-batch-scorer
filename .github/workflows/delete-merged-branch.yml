@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   delete:
@@ -16,9 +17,14 @@ jobs:
       github.event.pull_request.head.repo.full_name == github.repository &&
       !contains(fromJSON('["test", "dev", "main"]'), github.event.pull_request.head.ref)
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+      BASE: ${{ github.event.pull_request.base.ref }}
     steps:
+      # Move PRs stacked on this branch to its base first: GitHub only does that itself when its own setting deletes the branch
+      - run: |
+          gh pr list --repo "$REPO" --base "$BRANCH" --state open --json number --jq '.[].number' |
+            while read -r n; do gh pr edit "$n" --repo "$REPO" --base "$BASE"; done
       - run: gh api --method DELETE "repos/$REPO/git/refs/heads/$BRANCH"
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          BRANCH: ${{ github.event.pull_request.head.ref }}
